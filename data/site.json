@@ -1589,8 +1589,8 @@
     "tokens": 357695298191,
     "sessions": 15362,
     "messages": 2254636,
-    "avg_30d": 3483023327,
-    "as_of": "2026-11-29 02:02 IST",
+    "avg_30d": 3473506011,
+    "as_of": "2026-11-29 04:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2527,7 +2527,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-11-29 02:17 IST"
+    "as_of": "2026-11-29 04:17 IST"
   },
   "counts": {
     "contributions": 130,
