@@ -330,8 +330,9 @@
       "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
       "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
       "date": "2026-11-18",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-11-27",
+      "landed": true
     },
     {
       "id": "asvs-3361-proposal",
@@ -1585,11 +1586,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 357559149362,
-    "sessions": 15329,
-    "messages": 2252609,
-    "avg_30d": 3487507693,
-    "as_of": "2026-11-29 00:09 IST",
+    "tokens": 357695298191,
+    "sessions": 15362,
+    "messages": 2254636,
+    "avg_30d": 3483023327,
+    "as_of": "2026-11-29 02:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -1765,6 +1766,42 @@
         "date": "2026-11-17"
       },
       {
+        "key": "google",
+        "name": "Google",
+        "sub": "github.com/google",
+        "logo": "assets/home/img/achievements/org-google.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
+            "date": "2026-11-18",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          },
+          {
+            "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
+            "date": "2026-11-16",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          },
+          {
+            "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
+            "date": "2026-11-15",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          }
+        ],
+        "merged": 3,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-18"
+      },
+      {
         "key": "opensetlabs",
         "name": "Open Set Labs",
         "sub": "github.com/opensetlabs",
@@ -1823,35 +1860,6 @@
         "accepted": 1,
         "recognised": 0,
         "date": "2026-11-18"
-      },
-      {
-        "key": "google",
-        "name": "Google",
-        "sub": "github.com/google",
-        "logo": "assets/home/img/achievements/org-google.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
-            "date": "2026-11-16",
-            "kind": "merged",
-            "project": "cybernetic-agent-governance-engine"
-          },
-          {
-            "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
-            "date": "2026-11-15",
-            "kind": "merged",
-            "project": "cybernetic-agent-governance-engine"
-          }
-        ],
-        "merged": 2,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-16"
       },
       {
         "key": "nasa",
@@ -2519,16 +2527,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-11-29 01:34 IST"
+    "as_of": "2026-11-29 02:17 IST"
   },
   "counts": {
     "contributions": 130,
-    "accepted": 40,
-    "merged": 33,
+    "accepted": 41,
+    "merged": 34,
     "issues_accepted": 7,
     "recognised": 1,
     "projects": 93,
-    "in_review": 89,
+    "in_review": 88,
     "organisations": 31
   },
   "updated": "2026-11-29"
