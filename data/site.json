@@ -1539,8 +1539,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 32,
+    "published": 33,
     "latest": [
+      {
+        "edition": 45,
+        "date": "2026-11-29",
+        "title": "Just-in-time admin shrinks the hours, not the access. Here's where the risk still hides",
+        "subtitle": "Why just-in-time shrinks the hours not the admin, why break-glass needs a written exception, and where unused admin rights hide",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 44,
         "date": "2026-11-28",
@@ -1575,22 +1582,15 @@
         "title": "Supplier risk without the spreadsheet theatre: tier by reach, not by spend",
         "subtitle": "Why your riskiest supplier might be fixing the fridges, why \"do you have MFA?\" is the wrong question, and why an annual review is only a calendar",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 39,
-        "date": "2026-11-23",
-        "title": "Every 'not applicable' in your Statement of Applicability is a claim someone can check",
-        "subtitle": "Exclusions that hold, justifications that survive an auditor, and keeping the document alive between audits",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 357721860043,
-    "sessions": 15368,
-    "messages": 2255043,
-    "avg_30d": 3465058044,
-    "as_of": "2026-11-29 06:02 IST",
+    "tokens": 357739927371,
+    "sessions": 15370,
+    "messages": 2255254,
+    "avg_30d": 3456302850,
+    "as_of": "2026-11-29 08:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2492,13 +2492,13 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2458
+        "views": 2459
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2384
+        "views": 2385
       },
       {
         "id": "yo4xZccg940",
@@ -2527,7 +2527,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-11-29 06:17 IST"
+    "as_of": "2026-11-29 08:18 IST"
   },
   "counts": {
     "contributions": 130,
