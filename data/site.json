@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "prowler-13612",
+      "project": "prowler",
+      "org": "prowler-cloud",
+      "area": "AI governance / privacy",
+      "title": "Proposed an India DPDP Act compliance framework for Prowler (15.3k stars), the most-used open-source cloud security scanner",
+      "url": "https://github.com/prowler-cloud/prowler/issues/13612",
+      "date": "2026-11-30",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "app-store-compliance-2435",
       "project": "app-store-compliance",
       "org": "mjmirza",
@@ -2560,16 +2571,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-11-30 10:13 IST"
+    "as_of": "2026-11-30 10:26 IST"
   },
   "counts": {
-    "contributions": 130,
+    "contributions": 131,
     "accepted": 43,
     "merged": 36,
     "issues_accepted": 7,
     "recognised": 1,
     "projects": 93,
-    "in_review": 86,
+    "in_review": 87,
     "organisations": 32
   },
   "updated": "2026-11-30"
