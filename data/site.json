@@ -1635,11 +1635,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 364262879523,
-    "sessions": 15860,
-    "messages": 2303329,
-    "avg_30d": 3250258598,
-    "as_of": "2026-11-30 16:02 IST",
+    "tokens": 364651045256,
+    "sessions": 15886,
+    "messages": 2306238,
+    "avg_30d": 3217967689,
+    "as_of": "2026-12-01 00:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -1697,8 +1697,8 @@
           "prerelease": false,
           "url": "https://github.com/Johnbjoseph-cybersec/rewindagents/releases/tag/v1.2.0"
         },
-        "last_commit": "2026-11-25",
-        "as_of": "2026-11-25 19:18 IST",
+        "last_commit": "2026-11-30",
+        "as_of": "2026-12-01 01:42 IST",
         "source": "GitHub API"
       }
     }
@@ -2592,7 +2592,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2478
+        "views": 2480
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2627,7 +2627,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-11-30 23:51 IST"
+    "as_of": "2026-12-01 01:42 IST"
   },
   "counts": {
     "contributions": 134,
@@ -2639,5 +2639,5 @@
     "in_review": 89,
     "organisations": 33
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
