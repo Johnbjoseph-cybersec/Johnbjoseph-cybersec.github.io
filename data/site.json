@@ -38,8 +38,9 @@
       "title": "Fixed the App Store Compliance guard (7k stars) so a Google Play target API below the floor, set with targetSdkVersion(35), is no longer passed as clear",
       "url": "https://github.com/mjmirza/app-store-compliance/pull/2435",
       "date": "2026-11-29",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-11-30",
+      "landed": true
     },
     {
       "id": "cybernetic-agent-governance-engine-962",
@@ -410,8 +411,11 @@
       "title": "Stopped Google ADK's AutoTracingPlugin from writing secret_key, aws_secret_access_key and passwd argument values into OpenTelemetry spans, with a drift guard against the debug logger's redaction list",
       "url": "https://github.com/google/adk-python/pull/8237",
       "date": "2026-11-18",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-11-30",
+      "note": "Merged into google/adk-python main via Google's Copybara import as commit e3dbdc1 (2026-11-24), authored by John B Joseph.",
+      "merge_commit": "https://github.com/google/adk-python/commit/e3dbdc1726bed0bfc3d2e3f335fc7c0dcdf6b9c5",
+      "landed": true
     },
     {
       "id": "trivy-11014",
@@ -1586,11 +1590,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 357739927371,
-    "sessions": 15370,
-    "messages": 2255254,
-    "avg_30d": 3456302850,
-    "as_of": "2026-11-29 08:02 IST",
+    "tokens": 357867418995,
+    "sessions": 15391,
+    "messages": 2256611,
+    "avg_30d": 3101333544,
+    "as_of": "2026-11-30 10:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -1723,6 +1727,49 @@
         "date": "2026-11-19"
       },
       {
+        "key": "google",
+        "name": "Google",
+        "sub": "github.com/google",
+        "logo": "assets/home/img/achievements/org-google.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
+            "date": "2026-11-18",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          },
+          {
+            "title": "Stopped Google ADK's AutoTracingPlugin from writing secret_key, aws_secret_access_key and passwd argument values into OpenTelemetry spans, with a drift guard against the debug logger's redaction list",
+            "url": "https://github.com/google/adk-python/pull/8237",
+            "date": "2026-11-18",
+            "kind": "merged",
+            "project": "adk-python"
+          },
+          {
+            "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
+            "date": "2026-11-16",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          },
+          {
+            "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
+            "date": "2026-11-15",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          }
+        ],
+        "merged": 4,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-18"
+      },
+      {
         "key": "owasp",
         "name": "OWASP",
         "sub": "github.com/OWASP",
@@ -1764,42 +1811,6 @@
         "accepted": 0,
         "recognised": 0,
         "date": "2026-11-17"
-      },
-      {
-        "key": "google",
-        "name": "Google",
-        "sub": "github.com/google",
-        "logo": "assets/home/img/achievements/org-google.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
-            "date": "2026-11-18",
-            "kind": "merged",
-            "project": "cybernetic-agent-governance-engine"
-          },
-          {
-            "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
-            "date": "2026-11-16",
-            "kind": "merged",
-            "project": "cybernetic-agent-governance-engine"
-          },
-          {
-            "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
-            "date": "2026-11-15",
-            "kind": "merged",
-            "project": "cybernetic-agent-governance-engine"
-          }
-        ],
-        "merged": 3,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-18"
       },
       {
         "key": "opensetlabs",
@@ -1978,6 +1989,28 @@
         "accepted": 1,
         "recognised": 0,
         "date": "2026-11-11"
+      },
+      {
+        "key": "mjmirza",
+        "name": "app-store-compliance",
+        "sub": "by mjmirza on GitHub",
+        "logo": "assets/home/img/achievements/org-mjmirza.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed the App Store Compliance guard (7k stars) so a Google Play target API below the floor, set with targetSdkVersion(35), is no longer passed as clear",
+            "url": "https://github.com/mjmirza/app-store-compliance/pull/2435",
+            "date": "2026-11-29",
+            "kind": "merged",
+            "project": "app-store-compliance"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-29"
       },
       {
         "key": "google-labs-code",
@@ -2527,17 +2560,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-11-30 09:43 IST"
+    "as_of": "2026-11-30 10:09 IST"
   },
   "counts": {
     "contributions": 130,
-    "accepted": 41,
-    "merged": 34,
+    "accepted": 43,
+    "merged": 36,
     "issues_accepted": 7,
     "recognised": 1,
     "projects": 93,
-    "in_review": 88,
-    "organisations": 31
+    "in_review": 86,
+    "organisations": 32
   },
   "updated": "2026-11-30"
 }
