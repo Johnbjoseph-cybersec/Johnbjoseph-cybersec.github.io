@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "specification-1263",
+      "project": "specification",
+      "org": "CycloneDX",
+      "area": "Developer tooling",
+      "title": "[FEATURE]: Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
+      "url": "https://github.com/CycloneDX/specification/issues/1263",
+      "date": "2026-12-01",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "prowler-13612",
       "project": "prowler",
       "org": "prowler-cloud",
@@ -1638,11 +1649,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 365216448227,
-    "sessions": 15971,
-    "messages": 2311434,
-    "avg_30d": 3246810308,
-    "as_of": "2026-12-01 10:04 IST",
+    "tokens": 366406727247,
+    "sessions": 16184,
+    "messages": 2323921,
+    "avg_30d": 3276947266,
+    "as_of": "2026-12-01 12:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2608,7 +2619,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2403
+        "views": 2406
       },
       {
         "id": "yo4xZccg940",
@@ -2637,16 +2648,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-01 10:41 IST"
+    "as_of": "2026-12-01 12:41 IST"
   },
   "counts": {
-    "contributions": 134,
+    "contributions": 135,
     "accepted": 45,
     "merged": 38,
     "issues_accepted": 7,
     "recognised": 1,
     "projects": 94,
-    "in_review": 88,
+    "in_review": 89,
     "organisations": 33
   },
   "updated": "2026-12-01"
