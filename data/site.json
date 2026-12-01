@@ -830,7 +830,9 @@
       "title": "Fixed the risk reference in NIST's IFA POA&M example (bug John reported in #356)",
       "url": "https://github.com/usnistgov/oscal-content/pull/358",
       "date": "2026-11-13",
-      "status": "proposed",
+      "status": "approved",
+      "approved": "2026-11-30",
+      "note": "NIST reviewer selenaxiao-nist approved: \"Validates with oscal-cli. risk-uuid is fixed.\" Awaiting merge.",
       "landed": false
     },
     {
@@ -2635,7 +2637,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-01 10:27 IST"
+    "as_of": "2026-12-01 10:41 IST"
   },
   "counts": {
     "contributions": 134,
