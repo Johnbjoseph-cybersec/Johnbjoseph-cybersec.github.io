@@ -42,6 +42,17 @@
       "landed": false
     },
     {
+      "id": "specification-1264",
+      "project": "specification",
+      "org": "CycloneDX",
+      "area": "Developer tooling",
+      "title": "Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
+      "url": "https://github.com/CycloneDX/specification/pull/1264",
+      "date": "2026-12-01",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "prowler-13612",
       "project": "prowler",
       "org": "prowler-cloud",
@@ -2648,16 +2659,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-01 12:41 IST"
+    "as_of": "2026-12-01 12:45 IST"
   },
   "counts": {
-    "contributions": 135,
+    "contributions": 136,
     "accepted": 45,
     "merged": 38,
     "issues_accepted": 7,
     "recognised": 1,
     "projects": 94,
-    "in_review": 89,
+    "in_review": 90,
     "organisations": 33
   },
   "updated": "2026-12-01"
