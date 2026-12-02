@@ -1613,8 +1613,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 35,
+    "published": 36,
     "latest": [
+      {
+        "edition": 48,
+        "date": "2026-12-02",
+        "title": "A signature is not oversight: how to prove a human really reviews your AI decisions",
+        "subtitle": "What the AI Act wants on the reviewer's screen, why your override rate needs a floor and a ceiling, and who owns the stop button",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 47,
         "date": "2026-12-01",
@@ -1649,22 +1656,15 @@
         "title": "Your risk register asks what can hurt you. The AI impact assessment asks whom.",
         "subtitle": "What ISO/IEC 42001 asks for, who should run it, and the evidence an auditor will sample",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 42,
-        "date": "2026-11-26",
-        "title": "A green backup job proves the job ran, not that the business comes back",
-        "subtitle": "A business impact analysis in plain English, recovery times the business signs, and a restore test that counts",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 369532158529,
-    "sessions": 16524,
-    "messages": 2348571,
-    "avg_30d": 3360521806,
-    "as_of": "2026-12-01 16:03 IST",
+    "tokens": 370164039445,
+    "sessions": 16546,
+    "messages": 2353004,
+    "avg_30d": 3371977219,
+    "as_of": "2026-12-01 18:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2604,7 +2604,7 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 216
+        "views": 220
       },
       {
         "id": "K5dwdPedoMA",
@@ -2624,13 +2624,13 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2482
+        "views": 2491
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2407
+        "views": 2411
       },
       {
         "id": "yo4xZccg940",
@@ -2642,24 +2642,24 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1338
+        "views": 1344
       },
       {
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 980
+        "views": 983
       },
       {
         "id": "_8DzH-mjYug",
         "title": "GRC Practice Lab Has Been Acquired! Here's What It Means For You",
         "date": "2026-08-06",
-        "views": 951
+        "views": 952
       }
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-01 17:58 IST"
+    "as_of": "2026-12-02 09:17 IST"
   },
   "counts": {
     "contributions": 136,
@@ -2671,5 +2671,5 @@
     "in_review": 90,
     "organisations": 33
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
