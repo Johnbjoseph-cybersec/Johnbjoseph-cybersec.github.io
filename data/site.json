@@ -116,8 +116,9 @@
       "title": "Fixed IBAN redaction in Google's CAGE agent-governance engine so bank account numbers written in print form no longer reach the audit ledger unredacted",
       "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/962",
       "date": "2026-11-29",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-01",
+      "landed": true
     },
     {
       "id": "stitch-skills-115",
@@ -246,8 +247,9 @@
       "title": "Fixed Zeek's DNP3 analyzer so device attributes (configuration ID, position, operator and owner names) reach scripts instead of silently corrupting the rest of the response",
       "url": "https://github.com/zeek/zeek/pull/6128",
       "date": "2026-11-24",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-01",
+      "landed": true
     },
     {
       "id": "awesome-claude-code-subagents-344",
@@ -1806,6 +1808,13 @@
         ],
         "items": [
           {
+            "title": "Fixed IBAN redaction in Google's CAGE agent-governance engine so bank account numbers written in print form no longer reach the audit ledger unredacted",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/962",
+            "date": "2026-11-29",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          },
+          {
             "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
             "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
             "date": "2026-11-18",
@@ -1834,10 +1843,10 @@
             "project": "cybernetic-agent-governance-engine"
           }
         ],
-        "merged": 4,
+        "merged": 5,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-18"
+        "date": "2026-11-29"
       },
       {
         "key": "owasp",
@@ -1911,6 +1920,35 @@
         "accepted": 1,
         "recognised": 0,
         "date": "2026-11-27"
+      },
+      {
+        "key": "zeek",
+        "name": "Zeek Network Monitoring Project",
+        "sub": "github.com/zeek",
+        "logo": "assets/home/img/achievements/org-zeek.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed Zeek's DNP3 analyzer so device attributes (configuration ID, position, operator and owner names) reach scripts instead of silently corrupting the rest of the response",
+            "url": "https://github.com/zeek/zeek/pull/6128",
+            "date": "2026-11-24",
+            "kind": "merged",
+            "project": "zeek"
+          },
+          {
+            "title": "Listed the SLMP analyzer in the Zeek package index",
+            "url": "https://github.com/zeek/packages/pull/285",
+            "date": "2026-11-13",
+            "kind": "merged",
+            "project": "packages"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-24"
       },
       {
         "key": "wshobson",
@@ -2420,28 +2458,6 @@
         "date": "2026-11-13"
       },
       {
-        "key": "zeek",
-        "name": "Zeek Network Monitoring Project",
-        "sub": "github.com/zeek",
-        "logo": "assets/home/img/achievements/org-zeek.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Listed the SLMP analyzer in the Zeek package index",
-            "url": "https://github.com/zeek/packages/pull/285",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "packages"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-13"
-      },
-      {
         "key": "cisco-ai-defense",
         "name": "Cisco AI Defense",
         "sub": "github.com/cisco-ai-defense",
@@ -2659,16 +2675,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-02 09:17 IST"
+    "as_of": "2026-12-02 09:21 IST"
   },
   "counts": {
     "contributions": 136,
-    "accepted": 45,
-    "merged": 38,
+    "accepted": 47,
+    "merged": 40,
     "issues_accepted": 7,
     "recognised": 1,
     "projects": 94,
-    "in_review": 90,
+    "in_review": 88,
     "organisations": 33
   },
   "updated": "2026-12-02"
