@@ -1674,11 +1674,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 371979603130,
-    "sessions": 16729,
-    "messages": 2368563,
-    "avg_30d": 3179901673,
-    "as_of": "2026-12-04 02:02 IST",
+    "tokens": 372803526131,
+    "sessions": 16776,
+    "messages": 2373980,
+    "avg_30d": 3198029171,
+    "as_of": "2026-12-04 04:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2646,7 +2646,7 @@
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
-        "views": 199
+        "views": 201
       },
       {
         "id": "jJhbZxygi1Q",
@@ -2660,42 +2660,42 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2501
+        "views": 2507
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2423
+        "views": 2426
       },
       {
         "id": "yo4xZccg940",
         "title": "Why GRC Jobs Are Recession-Proof (Even During Layoffs)",
         "date": "2025-12-19",
-        "views": 1475
+        "views": 1478
       },
       {
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1357
+        "views": 1361
       },
       {
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 988
+        "views": 992
       },
       {
         "id": "_8DzH-mjYug",
         "title": "GRC Practice Lab Has Been Acquired! Here's What It Means For You",
         "date": "2026-08-06",
-        "views": 954
+        "views": 956
       }
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-04 02:37 IST"
+    "as_of": "2026-12-04 04:37 IST"
   },
   "counts": {
     "contributions": 137,
