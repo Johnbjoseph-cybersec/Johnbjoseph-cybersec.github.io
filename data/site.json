@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "webhook-777",
+      "project": "webhook",
+      "org": "adnanh",
+      "area": "PQC / TLS",
+      "title": "Turned on hybrid post-quantum key exchange (X25519MLKEM768) in webhook's HTTPS mode, which had pinned classical NIST curves and rejected PQ and X25519 clients",
+      "url": "https://github.com/adnanh/webhook/pull/777",
+      "date": "2026-12-03",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "specification-1263",
       "project": "specification",
       "org": "CycloneDX",
@@ -2675,16 +2686,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-03 22:18 IST"
+    "as_of": "2026-12-03 23:14 IST"
   },
   "counts": {
-    "contributions": 136,
+    "contributions": 137,
     "accepted": 47,
     "merged": 40,
     "issues_accepted": 7,
     "recognised": 1,
-    "projects": 94,
-    "in_review": 88,
+    "projects": 95,
+    "in_review": 89,
     "organisations": 33
   },
   "updated": "2026-12-03"
