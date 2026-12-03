@@ -1054,8 +1054,9 @@
       "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
       "url": "https://github.com/CycloneDX/specification/issues/1214",
       "date": "2026-11-13",
-      "status": "proposed",
-      "landed": false
+      "status": "accepted",
+      "status_changed": "2026-12-03",
+      "landed": true
     },
     {
       "id": "zeek-slmp",
@@ -1673,11 +1674,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 370654339711,
-    "sessions": 16601,
-    "messages": 2357535,
-    "avg_30d": 3351780031,
-    "as_of": "2026-12-02 10:02 IST",
+    "tokens": 371104061302,
+    "sessions": 16677,
+    "messages": 2362281,
+    "avg_30d": 3139359443,
+    "as_of": "2026-12-04 00:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2021,6 +2022,36 @@
         "date": "2026-11-16"
       },
       {
+        "key": "cyclonedx",
+        "name": "CycloneDX BOM Standard",
+        "sub": "github.com/CycloneDX",
+        "logo": "assets/home/img/achievements/org-cyclonedx.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
+            "url": "https://github.com/CycloneDX/specification/pull/1219",
+            "date": "2026-11-16",
+            "kind": "merged",
+            "project": "specification"
+          },
+          {
+            "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
+            "url": "https://github.com/CycloneDX/specification/issues/1214",
+            "date": "2026-11-13",
+            "kind": "accepted",
+            "project": "specification"
+          }
+        ],
+        "merged": 1,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-11-16"
+      },
+      {
         "key": "nasa",
         "name": "NASA",
         "sub": "github.com/nasa",
@@ -2329,28 +2360,6 @@
             "date": "2026-11-16",
             "kind": "merged",
             "project": "SkillSpector"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-16"
-      },
-      {
-        "key": "cyclonedx",
-        "name": "CycloneDX BOM Standard",
-        "sub": "github.com/CycloneDX",
-        "logo": "assets/home/img/achievements/org-cyclonedx.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
-            "url": "https://github.com/CycloneDX/specification/pull/1219",
-            "date": "2026-11-16",
-            "kind": "merged",
-            "project": "specification"
           }
         ],
         "merged": 1,
@@ -2686,17 +2695,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-03 23:24 IST"
+    "as_of": "2026-12-04 00:37 IST"
   },
   "counts": {
     "contributions": 137,
-    "accepted": 47,
+    "accepted": 48,
     "merged": 40,
-    "issues_accepted": 7,
+    "issues_accepted": 8,
     "recognised": 1,
     "projects": 95,
-    "in_review": 89,
+    "in_review": 88,
     "organisations": 33
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
