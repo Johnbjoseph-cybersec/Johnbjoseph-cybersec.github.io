@@ -1676,11 +1676,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 374198405708,
-    "sessions": 16914,
-    "messages": 2387355,
-    "avg_30d": 2954475721,
-    "as_of": "2026-12-04 18:02 IST",
+    "tokens": 375784511805,
+    "sessions": 17206,
+    "messages": 2407639,
+    "avg_30d": 2962512000,
+    "as_of": "2026-12-04 20:08 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2656,7 +2656,7 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 227
+        "views": 230
       },
       {
         "id": "K5dwdPedoMA",
@@ -2682,7 +2682,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2432
+        "views": 2433
       },
       {
         "id": "yo4xZccg940",
@@ -2711,7 +2711,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-04 19:42 IST"
+    "as_of": "2026-12-04 21:42 IST"
   },
   "counts": {
     "contributions": 137,
