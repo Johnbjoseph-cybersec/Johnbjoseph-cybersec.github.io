@@ -49,8 +49,9 @@
       "title": "[FEATURE]: Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
       "url": "https://github.com/CycloneDX/specification/issues/1263",
       "date": "2026-12-01",
-      "status": "proposed",
-      "landed": false
+      "status": "accepted",
+      "status_changed": "2026-12-04",
+      "landed": true
     },
     {
       "id": "specification-1264",
@@ -60,8 +61,9 @@
       "title": "Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
       "url": "https://github.com/CycloneDX/specification/pull/1264",
       "date": "2026-12-01",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-04",
+      "landed": true
     },
     {
       "id": "prowler-13612",
@@ -1674,11 +1676,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 373601349233,
-    "sessions": 16804,
-    "messages": 2379942,
-    "avg_30d": 3215214746,
-    "as_of": "2026-12-04 06:02 IST",
+    "tokens": 374198405708,
+    "sessions": 16914,
+    "messages": 2387355,
+    "avg_30d": 2954475721,
+    "as_of": "2026-12-04 18:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -1861,6 +1863,50 @@
         "date": "2026-11-29"
       },
       {
+        "key": "cyclonedx",
+        "name": "CycloneDX BOM Standard",
+        "sub": "github.com/CycloneDX",
+        "logo": "assets/home/img/achievements/org-cyclonedx.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "[FEATURE]: Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
+            "url": "https://github.com/CycloneDX/specification/issues/1263",
+            "date": "2026-12-01",
+            "kind": "accepted",
+            "project": "specification"
+          },
+          {
+            "title": "Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
+            "url": "https://github.com/CycloneDX/specification/pull/1264",
+            "date": "2026-12-01",
+            "kind": "merged",
+            "project": "specification"
+          },
+          {
+            "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
+            "url": "https://github.com/CycloneDX/specification/pull/1219",
+            "date": "2026-11-16",
+            "kind": "merged",
+            "project": "specification"
+          },
+          {
+            "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
+            "url": "https://github.com/CycloneDX/specification/issues/1214",
+            "date": "2026-11-13",
+            "kind": "accepted",
+            "project": "specification"
+          }
+        ],
+        "merged": 2,
+        "accepted": 2,
+        "recognised": 0,
+        "date": "2026-12-01"
+      },
+      {
         "key": "owasp",
         "name": "OWASP",
         "sub": "github.com/OWASP",
@@ -2018,36 +2064,6 @@
         ],
         "merged": 2,
         "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-16"
-      },
-      {
-        "key": "cyclonedx",
-        "name": "CycloneDX BOM Standard",
-        "sub": "github.com/CycloneDX",
-        "logo": "assets/home/img/achievements/org-cyclonedx.png",
-        "kinds": [
-          "merged",
-          "accepted"
-        ],
-        "items": [
-          {
-            "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
-            "url": "https://github.com/CycloneDX/specification/pull/1219",
-            "date": "2026-11-16",
-            "kind": "merged",
-            "project": "specification"
-          },
-          {
-            "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
-            "url": "https://github.com/CycloneDX/specification/issues/1214",
-            "date": "2026-11-13",
-            "kind": "accepted",
-            "project": "specification"
-          }
-        ],
-        "merged": 1,
-        "accepted": 1,
         "recognised": 0,
         "date": "2026-11-16"
       },
@@ -2695,16 +2711,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-04 17:29 IST"
+    "as_of": "2026-12-04 18:15 IST"
   },
   "counts": {
     "contributions": 137,
-    "accepted": 48,
-    "merged": 40,
-    "issues_accepted": 8,
+    "accepted": 50,
+    "merged": 41,
+    "issues_accepted": 9,
     "recognised": 1,
     "projects": 95,
-    "in_review": 88,
+    "in_review": 86,
     "organisations": 33
   },
   "updated": "2026-12-04"
