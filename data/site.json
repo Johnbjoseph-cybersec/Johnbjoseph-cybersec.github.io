@@ -84,8 +84,9 @@
       "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
       "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
       "date": "2026-11-30",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-05",
+      "landed": true
     },
     {
       "id": "PeakCut-137",
@@ -95,8 +96,9 @@
       "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
       "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
       "date": "2026-11-30",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-05",
+      "landed": true
     },
     {
       "id": "AI-Infra-Guard-845",
@@ -447,8 +449,9 @@
       "title": "Added threat T6 (hardware key stores limited to classical cryptosuites, post-quantum migration) to the W3C VC Data Integrity threat model, at the editor's request (#340)",
       "url": "https://github.com/w3c/vc-data-integrity/pull/382",
       "date": "2026-11-18",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-05",
+      "landed": true
     },
     {
       "id": "w3c-did-resolution-360",
@@ -1950,6 +1953,35 @@
         "date": "2026-11-17"
       },
       {
+        "key": "haziqahmedqasmi",
+        "name": "PeakCut",
+        "sub": "by haziqahmedqasmi on GitHub",
+        "logo": "assets/home/img/achievements/org-haziqahmedqasmi.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
+            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
+            "date": "2026-11-30",
+            "kind": "merged",
+            "project": "PeakCut"
+          },
+          {
+            "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
+            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
+            "date": "2026-11-30",
+            "kind": "merged",
+            "project": "PeakCut"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-30"
+      },
+      {
         "key": "opensetlabs",
         "name": "Open Set Labs",
         "sub": "github.com/opensetlabs",
@@ -2035,6 +2067,35 @@
         ],
         "merged": 1,
         "accepted": 1,
+        "recognised": 0,
+        "date": "2026-11-18"
+      },
+      {
+        "key": "w3c",
+        "name": "World Wide Web Consortium",
+        "sub": "github.com/w3c",
+        "logo": "assets/home/img/achievements/org-w3c.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Added threat T6 (hardware key stores limited to classical cryptosuites, post-quantum migration) to the W3C VC Data Integrity threat model, at the editor's request (#340)",
+            "url": "https://github.com/w3c/vc-data-integrity/pull/382",
+            "date": "2026-11-18",
+            "kind": "merged",
+            "project": "vc-data-integrity"
+          },
+          {
+            "title": "Scoped the W3C DID Resolution HTTPS-binding conformance requirement to network-based resolvers, the fix agreed in #360",
+            "url": "https://github.com/w3c/did-resolution/pull/406",
+            "date": "2026-11-18",
+            "kind": "merged",
+            "project": "did-resolution"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
         "recognised": 0,
         "date": "2026-11-18"
       },
@@ -2294,28 +2355,6 @@
         "accepted": 0,
         "recognised": 0,
         "date": "2026-11-19"
-      },
-      {
-        "key": "w3c",
-        "name": "World Wide Web Consortium",
-        "sub": "github.com/w3c",
-        "logo": "assets/home/img/achievements/org-w3c.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Scoped the W3C DID Resolution HTTPS-binding conformance requirement to network-based resolvers, the fix agreed in #360",
-            "url": "https://github.com/w3c/did-resolution/pull/406",
-            "date": "2026-11-18",
-            "kind": "merged",
-            "project": "did-resolution"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-18"
       },
       {
         "key": "tencent",
@@ -2711,17 +2750,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-06 17:59 IST"
+    "as_of": "2026-12-06 18:10 IST"
   },
   "counts": {
     "contributions": 137,
-    "accepted": 50,
-    "merged": 41,
+    "accepted": 53,
+    "merged": 44,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 95,
-    "in_review": 86,
-    "organisations": 33
+    "in_review": 83,
+    "organisations": 34
   },
   "updated": "2026-12-06"
 }
