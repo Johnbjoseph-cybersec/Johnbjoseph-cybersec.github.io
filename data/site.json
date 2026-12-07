@@ -42,6 +42,17 @@
       "landed": false
     },
     {
+      "id": "MCP-Security-Testing-Guide-71",
+      "project": "MCP-Security-Testing-Guide",
+      "org": "OWASP",
+      "area": "Developer tooling",
+      "title": "05 Taxonomy: three MITRE ATLAS rows use a superseded or too-broad technique, and resource exhaustion has no ATLAS id (checked against ATLAS v2026.11)",
+      "url": "https://github.com/OWASP/MCP-Security-Testing-Guide/issues/71",
+      "date": "2026-12-07",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "webhook-777",
       "project": "webhook",
       "org": "adnanh",
@@ -2761,16 +2772,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-07 10:30 IST"
+    "as_of": "2026-12-07 11:12 IST"
   },
   "counts": {
-    "contributions": 138,
+    "contributions": 139,
     "accepted": 53,
     "merged": 44,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 96,
-    "in_review": 84,
+    "projects": 97,
+    "in_review": 85,
     "organisations": 34
   },
   "updated": "2026-12-07"
