@@ -1643,8 +1643,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 40,
+    "published": 41,
     "latest": [
+      {
+        "edition": 34,
+        "date": "2026-12-07",
+        "title": "Moving into GRC: stop reciting controls in interviews and start working one",
+        "subtitle": "What the hiring research rewards, a portfolio page built from public audit material, and how to answer a control question as a skill",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 52,
         "date": "2026-12-06",
@@ -1679,22 +1686,15 @@
         "title": "A signature is not oversight: how to prove a human really reviews your AI decisions",
         "subtitle": "What the AI Act wants on the reviewer's screen, why your override rate needs a floor and a ceiling, and who owns the stop button",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 47,
-        "date": "2026-12-01",
-        "title": "Switch logging on after a breach and you get the future, not the past",
-        "subtitle": "What to log before you need it, how long to keep it, and how to prove nobody changed it",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 380396464066,
-    "sessions": 18114,
-    "messages": 2467418,
-    "avg_30d": 2723520251,
-    "as_of": "2026-12-07 06:04 IST",
+    "tokens": 380443828391,
+    "sessions": 18130,
+    "messages": 2468272,
+    "avg_30d": 2717772659,
+    "as_of": "2026-12-07 08:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2726,13 +2726,13 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2517
+        "views": 2519
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2452
+        "views": 2454
       },
       {
         "id": "yo4xZccg940",
@@ -2744,7 +2744,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1375
+        "views": 1376
       },
       {
         "id": "4ftBGaUufA8",
@@ -2761,7 +2761,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-07 06:13 IST"
+    "as_of": "2026-12-07 08:11 IST"
   },
   "counts": {
     "contributions": 138,
