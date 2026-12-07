@@ -1701,11 +1701,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 380554825944,
-    "sessions": 18162,
-    "messages": 2469891,
-    "avg_30d": 2712722969,
-    "as_of": "2026-12-07 12:02 IST",
+    "tokens": 380556386141,
+    "sessions": 18164,
+    "messages": 2469930,
+    "avg_30d": 2720105087,
+    "as_of": "2026-12-07 14:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2737,7 +2737,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2519
+        "views": 2520
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2755,7 +2755,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1378
+        "views": 1376
       },
       {
         "id": "4ftBGaUufA8",
@@ -2772,7 +2772,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-07 12:31 IST"
+    "as_of": "2026-12-07 14:31 IST"
   },
   "counts": {
     "contributions": 139,
