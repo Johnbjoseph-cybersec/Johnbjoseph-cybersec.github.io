@@ -1701,11 +1701,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 380679239790,
-    "sessions": 18229,
-    "messages": 2472165,
-    "avg_30d": 2716225197,
-    "as_of": "2026-12-07 20:04 IST",
+    "tokens": 380778291937,
+    "sessions": 18333,
+    "messages": 2474576,
+    "avg_30d": 2993401099,
+    "as_of": "2026-12-07 22:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2717,13 +2717,13 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 235
+        "views": 238
       },
       {
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
-        "views": 205
+        "views": 206
       },
       {
         "id": "jJhbZxygi1Q",
@@ -2772,7 +2772,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-07 20:04 IST"
+    "as_of": "2026-12-07 22:05 IST"
   },
   "counts": {
     "contributions": 139,
