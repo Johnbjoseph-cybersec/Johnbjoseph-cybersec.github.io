@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "nuclei-templates-18298",
+      "project": "nuclei-templates",
+      "org": "projectdiscovery",
+      "area": "OT / ICS",
+      "title": "Added IEC 60870-5-104, OPC UA, HART-IP and Omron FINS network detection templates to nuclei-templates (13.5k stars)",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/pull/18298",
+      "date": "2026-12-07",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "webhook-777",
       "project": "webhook",
       "org": "adnanh",
@@ -2750,16 +2761,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-07 06:11 IST"
+    "as_of": "2026-12-07 06:13 IST"
   },
   "counts": {
-    "contributions": 137,
+    "contributions": 138,
     "accepted": 53,
     "merged": 44,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 95,
-    "in_review": 83,
+    "projects": 96,
+    "in_review": 84,
     "organisations": 34
   },
   "updated": "2026-12-07"
