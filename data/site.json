@@ -1734,11 +1734,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 381379014780,
-    "sessions": 18583,
-    "messages": 2485268,
-    "avg_30d": 2953406530,
-    "as_of": "2026-12-08 12:02 IST",
+    "tokens": 381567327695,
+    "sessions": 18606,
+    "messages": 2487009,
+    "avg_30d": 2950110184,
+    "as_of": "2026-12-08 14:20 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2788,7 +2788,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1389
+        "views": 1391
       },
       {
         "id": "4ftBGaUufA8",
@@ -2805,7 +2805,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-08 12:22 IST"
+    "as_of": "2026-12-08 14:23 IST"
   },
   "counts": {
     "contributions": 142,
