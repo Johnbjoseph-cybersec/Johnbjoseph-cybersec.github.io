@@ -1665,8 +1665,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 41,
+    "published": 42,
     "latest": [
+      {
+        "edition": 33,
+        "date": "2026-12-08",
+        "title": "ENISA: compliance drives security investment for 70% of critical-sector firms",
+        "subtitle": "The law sets the budget, so make sure it buys controls that work. Plus 15 more stories from GRC, AI security and privacy",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 34,
         "date": "2026-12-07",
@@ -1701,22 +1708,15 @@
         "title": "Green dashboard, rising risk: build a metrics pack a board can act on",
         "subtitle": "Pair leading with lagging indicators, give the board five numbers with a tolerance and a decision, and drop the vanity metrics",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 48,
-        "date": "2026-12-02",
-        "title": "A signature is not oversight: how to prove a human really reviews your AI decisions",
-        "subtitle": "What the AI Act wants on the reviewer's screen, why your override rate needs a floor and a ceiling, and who owns the stop button",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 381155029046,
-    "sessions": 18555,
-    "messages": 2482525,
-    "avg_30d": 2971524651,
-    "as_of": "2026-12-08 06:02 IST",
+    "tokens": 381167185298,
+    "sessions": 18560,
+    "messages": 2482747,
+    "avg_30d": 2963254658,
+    "as_of": "2026-12-08 08:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2766,7 +2766,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1382
+        "views": 1384
       },
       {
         "id": "4ftBGaUufA8",
@@ -2783,7 +2783,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-08 06:07 IST"
+    "as_of": "2026-12-08 08:07 IST"
   },
   "counts": {
     "contributions": 140,
