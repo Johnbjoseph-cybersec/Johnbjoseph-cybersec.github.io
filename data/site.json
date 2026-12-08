@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "mitmproxy-6655",
+      "project": "mitmproxy",
+      "org": "mitmproxy",
+      "area": "Post-quantum cryptography",
+      "title": "Showed that mitmproxy already negotiates hybrid ML-KEM by default and proposed recording the key-exchange group on each connection",
+      "url": "https://github.com/mitmproxy/mitmproxy/issues/6655#issuecomment-7500852276",
+      "date": "2026-12-08",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "nuclei-templates-18298",
       "project": "nuclei-templates",
       "org": "projectdiscovery",
@@ -1701,11 +1712,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 381053106510,
-    "sessions": 18508,
-    "messages": 2480545,
-    "avg_30d": 2976672083,
-    "as_of": "2026-12-08 04:02 IST",
+    "tokens": 381155029046,
+    "sessions": 18555,
+    "messages": 2482525,
+    "avg_30d": 2971524651,
+    "as_of": "2026-12-08 06:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2737,7 +2748,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2523
+        "views": 2524
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2772,16 +2783,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-08 04:06 IST"
+    "as_of": "2026-12-08 06:05 IST"
   },
   "counts": {
-    "contributions": 139,
+    "contributions": 140,
     "accepted": 53,
     "merged": 44,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 97,
-    "in_review": 85,
+    "projects": 98,
+    "in_review": 86,
     "organisations": 34
   },
   "updated": "2026-12-08"
