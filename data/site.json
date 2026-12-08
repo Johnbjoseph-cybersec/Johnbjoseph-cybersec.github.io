@@ -1734,11 +1734,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 382818063337,
-    "sessions": 18711,
-    "messages": 2498491,
-    "avg_30d": 2968954021,
-    "as_of": "2026-12-08 20:04 IST",
+    "tokens": 383072909936,
+    "sessions": 18723,
+    "messages": 2500658,
+    "avg_30d": 2969280812,
+    "as_of": "2026-12-08 22:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2750,7 +2750,7 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 239
+        "views": 240
       },
       {
         "id": "K5dwdPedoMA",
@@ -2805,7 +2805,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-08 20:46 IST"
+    "as_of": "2026-12-08 22:46 IST"
   },
   "counts": {
     "contributions": 142,
