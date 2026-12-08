@@ -53,6 +53,17 @@
       "landed": false
     },
     {
+      "id": "PeakCut-151",
+      "project": "PeakCut",
+      "org": "haziqahmedqasmi",
+      "area": "Developer tooling",
+      "title": "Live verdict line: a check skipped because the AI is busy reads \"Skipped: AI busy",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/151",
+      "date": "2026-12-08",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "nuclei-templates-18298",
       "project": "nuclei-templates",
       "org": "projectdiscovery",
@@ -2794,16 +2805,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-08 10:22 IST"
+    "as_of": "2026-12-08 10:27 IST"
   },
   "counts": {
-    "contributions": 141,
+    "contributions": 142,
     "accepted": 53,
     "merged": 44,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 99,
-    "in_review": 87,
+    "in_review": 88,
     "organisations": 34
   },
   "updated": "2026-12-08"
