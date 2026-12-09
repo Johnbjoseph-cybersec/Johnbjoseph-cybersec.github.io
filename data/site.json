@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "AI-Infra-Guard-873",
+      "project": "AI-Infra-Guard",
+      "org": "Tencent",
+      "area": "AI security",
+      "title": "Added an India regulation evaluation set (IT Rules 2021 rule 3(1)(b) and 3(3), DPDP Act section 9(3)) to the generative AI compliance self-check in Tencent's A.I.G (7.9k stars)",
+      "url": "https://github.com/Tencent/AI-Infra-Guard/pull/873",
+      "date": "2026-12-09",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "mitmproxy-6655",
       "project": "mitmproxy",
       "org": "mitmproxy",
@@ -2805,16 +2816,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-09 17:07 IST"
+    "as_of": "2026-12-09 17:40 IST"
   },
   "counts": {
-    "contributions": 142,
+    "contributions": 143,
     "accepted": 53,
     "merged": 44,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 99,
-    "in_review": 88,
+    "in_review": 89,
     "organisations": 34
   },
   "updated": "2026-12-09"
