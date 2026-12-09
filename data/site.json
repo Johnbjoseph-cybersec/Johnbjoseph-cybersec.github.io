@@ -1734,11 +1734,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 383970471024,
-    "sessions": 18838,
-    "messages": 2510948,
-    "avg_30d": 2974507397,
-    "as_of": "2026-12-09 04:04 IST",
+    "tokens": 384629665622,
+    "sessions": 18914,
+    "messages": 2517920,
+    "avg_30d": 2988572750,
+    "as_of": "2026-12-09 06:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2756,13 +2756,13 @@
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
-        "views": 207
+        "views": 208
       },
       {
         "id": "jJhbZxygi1Q",
         "title": "CSAT Nigeria: Know Your Gap Before the CBN Does | MitigateIT × Purplecop Security",
         "date": "2026-09-28",
-        "views": 150
+        "views": 151
       }
     ],
     "top": [
@@ -2770,7 +2770,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2531
+        "views": 2532
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2805,7 +2805,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-09 04:47 IST"
+    "as_of": "2026-12-09 06:48 IST"
   },
   "counts": {
     "contributions": 142,
