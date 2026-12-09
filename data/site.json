@@ -1687,8 +1687,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 42,
+    "published": 43,
     "latest": [
+      {
+        "edition": 30,
+        "date": "2026-12-09",
+        "title": "A post-quantum key file names its own strength. My fix teaches one open-source scanner to read it",
+        "subtitle": "My first code contribution to qrp-mcp, merged by Stanimir Tenev, and what it means for your post-quantum inventory",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 33,
         "date": "2026-12-08",
@@ -1723,22 +1730,15 @@
         "title": "'Ransomware' is not a risk: statements, scores and sign-offs that survive an audit",
         "subtitle": "Write the full sentence, score it the same way twice, and get the acceptance signed by the right person",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 49,
-        "date": "2026-12-03",
-        "title": "Green dashboard, rising risk: build a metrics pack a board can act on",
-        "subtitle": "Pair leading with lagging indicators, give the board five numbers with a tolerance and a decision, and drop the vanity metrics",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 384629665622,
-    "sessions": 18914,
-    "messages": 2517920,
-    "avg_30d": 2988572750,
-    "as_of": "2026-12-09 06:03 IST",
+    "tokens": 385191579494,
+    "sessions": 18940,
+    "messages": 2522980,
+    "avg_30d": 2999187877,
+    "as_of": "2026-12-09 08:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2805,7 +2805,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-09 06:48 IST"
+    "as_of": "2026-12-09 08:48 IST"
   },
   "counts": {
     "contributions": 142,
