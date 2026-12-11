@@ -1746,11 +1746,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 396822788620,
-    "sessions": 20446,
-    "messages": 2651743,
-    "avg_30d": 2978316082,
-    "as_of": "2026-12-12 02:03 IST",
+    "tokens": 396927522447,
+    "sessions": 20454,
+    "messages": 2653485,
+    "avg_30d": 2930592269,
+    "as_of": "2026-12-12 04:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2784,7 +2784,7 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 248
+        "views": 249
       },
       {
         "id": "K5dwdPedoMA",
@@ -2834,12 +2834,12 @@
         "id": "_8DzH-mjYug",
         "title": "GRC Practice Lab Has Been Acquired! Here's What It Means For You",
         "date": "2026-08-06",
-        "views": 959
+        "views": 960
       }
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-12 02:06 IST"
+    "as_of": "2026-12-12 04:06 IST"
   },
   "counts": {
     "contributions": 143,
