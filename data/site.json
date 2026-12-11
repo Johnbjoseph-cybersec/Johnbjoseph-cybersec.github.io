@@ -1746,11 +1746,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 393450462488,
-    "sessions": 19716,
-    "messages": 2607243,
-    "avg_30d": 3097760963,
-    "as_of": "2026-12-11 06:05 IST",
+    "tokens": 393926938102,
+    "sessions": 19957,
+    "messages": 2616886,
+    "avg_30d": 3108599239,
+    "as_of": "2026-12-11 08:06 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2810,7 +2810,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2486
+        "views": 2487
       },
       {
         "id": "yo4xZccg940",
@@ -2839,7 +2839,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-11 06:55 IST"
+    "as_of": "2026-12-11 08:55 IST"
   },
   "counts": {
     "contributions": 143,
