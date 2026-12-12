@@ -1746,11 +1746,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 397266345199,
-    "sessions": 20555,
-    "messages": 2659654,
-    "avg_30d": 2874722502,
-    "as_of": "2026-12-12 10:03 IST",
+    "tokens": 397272827252,
+    "sessions": 20560,
+    "messages": 2659763,
+    "avg_30d": 2826445124,
+    "as_of": "2026-12-12 12:02 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
