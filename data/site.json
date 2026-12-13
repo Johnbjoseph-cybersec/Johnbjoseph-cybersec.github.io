@@ -130,6 +130,17 @@
       "landed": false
     },
     {
+      "id": "pie-826",
+      "project": "pie",
+      "org": "php",
+      "area": "Supply chain security",
+      "title": "Answered PIE's question on verifying pie.phar without the gh CLI, with tested curl + cosign and sigstore-python commands against the 1.6.1 release attestations",
+      "url": "https://github.com/php/pie/discussions/826#discussioncomment-20365271",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "AI-Infra-Guard-873",
       "project": "AI-Infra-Guard",
       "org": "Tencent",
@@ -2961,16 +2972,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 19:24 IST"
+    "as_of": "2026-12-13 19:25 IST"
   },
   "counts": {
-    "contributions": 152,
+    "contributions": 153,
     "accepted": 55,
     "merged": 46,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 107,
-    "in_review": 96,
+    "projects": 108,
+    "in_review": 97,
     "organisations": 36
   },
   "updated": "2026-12-13"
