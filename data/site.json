@@ -141,6 +141,17 @@
       "landed": false
     },
     {
+      "id": "ai-atlas-nexus-356",
+      "project": "ai-atlas-nexus",
+      "org": "IBM",
+      "area": "AI governance",
+      "title": "Added India's national AI principles (the seven sutras of MeitY's India AI Governance Guidelines) to IBM's AI Atlas Nexus knowledge graph, next to RBI FREE-AI, OECD, UN and Australia",
+      "url": "https://github.com/IBM/ai-atlas-nexus/pull/356",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "AI-Infra-Guard-873",
       "project": "AI-Infra-Guard",
       "org": "Tencent",
@@ -2972,16 +2983,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 19:25 IST"
+    "as_of": "2026-12-13 19:29 IST"
   },
   "counts": {
-    "contributions": 153,
+    "contributions": 154,
     "accepted": 55,
     "merged": 46,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 108,
-    "in_review": 97,
+    "in_review": 98,
     "organisations": 36
   },
   "updated": "2026-12-13"
