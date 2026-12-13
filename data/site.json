@@ -1699,8 +1699,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 44,
+    "published": 45,
     "latest": [
+      {
+        "edition": 57,
+        "date": "2026-12-13",
+        "title": "Your AI agent's log says what it did. Not how much, for whom, or why",
+        "subtitle": "What an agent action record needs, what the AI Act really says about keeping logs, and why the model's own explanation is not evidence",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 56,
         "date": "2026-12-12",
@@ -1734,13 +1741,6 @@
         "date": "2026-12-06",
         "title": "India's breach rules put customer notices in the Data Protection Board report",
         "subtitle": "What India's DPDP Rules ask of a breach notice, an access request and a grievance desk",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 51,
-        "date": "2026-12-05",
-        "title": "Your compliance score is an average. Your board needs the worst three open items",
-        "subtitle": "Why averages hide failing controls, which open items to report, and what a board page should show",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
@@ -2804,7 +2804,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2559
+        "views": 2560
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2839,7 +2839,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 07:24 IST"
+    "as_of": "2026-12-13 09:16 IST"
   },
   "counts": {
     "contributions": 143,
