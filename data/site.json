@@ -64,6 +64,72 @@
       "landed": false
     },
     {
+      "id": "PyRIT-5174",
+      "project": "PyRIT",
+      "org": "microsoft",
+      "area": "AI security",
+      "title": "FEAT: RomanizedHindiConverter - Devanagari Hindi to chat-style romanized Hindi",
+      "url": "https://github.com/microsoft/PyRIT/issues/5174",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "agent-framework-10681",
+      "project": "agent-framework",
+      "org": "microsoft",
+      "area": "AI security / agent session isolation",
+      "title": "Reproduced the cross-caller session isolation regression in Microsoft Agent Framework hosting (#10681) as two failing in-repo unit tests, and set out a fix direction that keeps the background-run path safe",
+      "url": "https://github.com/microsoft/agent-framework/issues/10681#issuecomment-7673524171",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "phoenix-18740",
+      "project": "phoenix",
+      "org": "Arize-ai",
+      "area": "Developer tooling",
+      "title": "[ENHANCEMENT]: pre-built prompt injection evaluator in phoenix-evals (Python + TypeScript)",
+      "url": "https://github.com/Arize-ai/phoenix/issues/18740",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "ai-security-baseline-52",
+      "project": "ai-security-baseline",
+      "org": "IBM",
+      "area": "AI governance",
+      "title": "Proposed (with a ready, tested branch) the first framework mappings for IBM's AI Security Baseline - all AIGS controls mapped to NIST AI RMF 1.0, so its crosswalk output is no longer empty",
+      "url": "https://github.com/IBM/ai-security-baseline/issues/52",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "consul-24259",
+      "project": "consul",
+      "org": "hashicorp",
+      "area": "PQC / TLS key exchange (Consul agent RPC, HTTPS and gRPC listeners)",
+      "title": "Let Consul (30k stars) agents use the NIST-curve post-quantum hybrids SecP256r1MLKEM768 and SecP384r1MLKEM1024 for TLS key exchange",
+      "url": "https://github.com/hashicorp/consul/pull/24259",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "pydantic-ai-17732",
+      "project": "pydantic-ai",
+      "org": "pydantic",
+      "area": "Developer tooling",
+      "title": "Opt-in Aadhaar and PAN patterns for `personal_data()` in harness guardrails",
+      "url": "https://github.com/pydantic/pydantic-ai/issues/17732",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "AI-Infra-Guard-873",
       "project": "AI-Infra-Guard",
       "org": "Tencent",
@@ -2895,16 +2961,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 19:23 IST"
+    "as_of": "2026-12-13 19:24 IST"
   },
   "counts": {
-    "contributions": 146,
+    "contributions": 152,
     "accepted": 55,
     "merged": 46,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 101,
-    "in_review": 90,
+    "projects": 107,
+    "in_review": 96,
     "organisations": 36
   },
   "updated": "2026-12-13"
