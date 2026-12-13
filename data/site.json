@@ -42,6 +42,28 @@
       "landed": false
     },
     {
+      "id": "litellm-58470",
+      "project": "litellm",
+      "org": "BerriAI",
+      "area": "Developer tooling",
+      "title": "feat(guardrails): add India personal identifier patterns and DPDP policy template",
+      "url": "https://github.com/BerriAI/litellm/pull/58470",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "cpex-plugins-230",
+      "project": "cpex-plugins",
+      "org": "IBM",
+      "area": "AI governance / privacy",
+      "title": "Added opt-in India Aadhaar (Verhoeff-validated) and PAN detection to the Rust PII filter that ships in IBM's ContextForge MCP gateway",
+      "url": "https://github.com/IBM/cpex-plugins/pull/230",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "AI-Infra-Guard-873",
       "project": "AI-Infra-Guard",
       "org": "Tencent",
@@ -2873,16 +2895,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 19:14 IST"
+    "as_of": "2026-12-13 19:23 IST"
   },
   "counts": {
-    "contributions": 144,
+    "contributions": 146,
     "accepted": 55,
     "merged": 46,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 100,
-    "in_review": 88,
+    "projects": 101,
+    "in_review": 90,
     "organisations": 36
   },
   "updated": "2026-12-13"
