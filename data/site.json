@@ -152,6 +152,28 @@
       "landed": false
     },
     {
+      "id": "specification-1271",
+      "project": "specification",
+      "org": "CycloneDX",
+      "area": "Post-quantum cryptography",
+      "title": "Answered CycloneDX's CBOM question on parallel signatures and composite algorithm parts with a schema-validated model (dependsOn plus compositions), and what the 1.7 schema rejects",
+      "url": "https://github.com/CycloneDX/specification/discussions/1271#discussioncomment-20365958",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "trivy-10943",
+      "project": "trivy",
+      "org": "aquasecurity",
+      "area": "Developer tooling",
+      "title": "Answered Trivy's EUVD datasource question with the maintainers' last stated criterion, an unauthenticated access test of the EUVD API, and a 300-record measurement of what EUVD data would add",
+      "url": "https://github.com/aquasecurity/trivy/discussions/10943#discussioncomment-20365960",
+      "date": "2026-12-13",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "AI-Infra-Guard-873",
       "project": "AI-Infra-Guard",
       "org": "Tencent",
@@ -1868,11 +1890,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 397501157427,
-    "sessions": 20583,
-    "messages": 2661342,
-    "avg_30d": 2765730970,
-    "as_of": "2026-12-12 16:03 IST",
+    "tokens": 398787611097,
+    "sessions": 20851,
+    "messages": 2680477,
+    "avg_30d": 10174833196,
+    "as_of": "2026-12-13 20:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2983,16 +3005,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 19:29 IST"
+    "as_of": "2026-12-13 20:03 IST"
   },
   "counts": {
-    "contributions": 154,
+    "contributions": 156,
     "accepted": 55,
     "merged": 46,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 108,
-    "in_review": 98,
+    "in_review": 100,
     "organisations": 36
   },
   "updated": "2026-12-13"
