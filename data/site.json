@@ -340,8 +340,9 @@
       "title": "Corrected the CCPA business thresholds in VoltAgent's GDPR/CCPA compliance subagent against Cal. Civ. Code 1798.140(d)(1)",
       "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/pull/344",
       "date": "2026-11-21",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-13",
+      "landed": true
     },
     {
       "id": "utexas-hof-2026",
@@ -2402,6 +2403,28 @@
         "date": "2026-11-24"
       },
       {
+        "key": "voltagent",
+        "name": "VoltAgent",
+        "sub": "github.com/VoltAgent",
+        "logo": "assets/home/img/achievements/org-voltagent.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Corrected the CCPA business thresholds in VoltAgent's GDPR/CCPA compliance subagent against Cal. Civ. Code 1798.140(d)(1)",
+            "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/pull/344",
+            "date": "2026-11-21",
+            "kind": "merged",
+            "project": "awesome-claude-code-subagents"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-21"
+      },
+      {
         "key": "ibm",
         "name": "International Business Machines",
         "sub": "github.com/IBM",
@@ -2839,17 +2862,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-13 09:16 IST"
+    "as_of": "2026-12-13 09:34 IST"
   },
   "counts": {
     "contributions": 143,
-    "accepted": 54,
-    "merged": 45,
+    "accepted": 55,
+    "merged": 46,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 99,
-    "in_review": 88,
-    "organisations": 35
+    "in_review": 87,
+    "organisations": 36
   },
   "updated": "2026-12-13"
 }
