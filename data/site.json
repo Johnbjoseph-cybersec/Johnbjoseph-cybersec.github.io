@@ -148,8 +148,9 @@
       "title": "Added India's national AI principles (the seven sutras of MeitY's India AI Governance Guidelines) to IBM's AI Atlas Nexus knowledge graph, next to RBI FREE-AI, OECD, UN and Australia",
       "url": "https://github.com/IBM/ai-atlas-nexus/pull/356",
       "date": "2026-12-13",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-14",
+      "landed": true
     },
     {
       "id": "specification-1271",
@@ -1890,11 +1891,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 402169062104,
-    "sessions": 21186,
-    "messages": 2714677,
-    "avg_30d": 10107930265,
-    "as_of": "2026-12-14 12:10 IST",
+    "tokens": 403603366778,
+    "sessions": 21139,
+    "messages": 2723495,
+    "avg_30d": 2276802590,
+    "as_of": "2026-12-14 15:20 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2162,6 +2163,35 @@
         "accepted": 0,
         "recognised": 0,
         "date": "2026-11-17"
+      },
+      {
+        "key": "ibm",
+        "name": "International Business Machines",
+        "sub": "github.com/IBM",
+        "logo": "assets/home/img/achievements/org-ibm.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Added India's national AI principles (the seven sutras of MeitY's India AI Governance Guidelines) to IBM's AI Atlas Nexus knowledge graph, next to RBI FREE-AI, OECD, UN and Australia",
+            "url": "https://github.com/IBM/ai-atlas-nexus/pull/356",
+            "date": "2026-12-13",
+            "kind": "merged",
+            "project": "ai-atlas-nexus"
+          },
+          {
+            "title": "Added India's RBI FREE-AI Seven Sutras to IBM's AI Atlas Nexus knowledge graph, next to the Australian, OECD and UN AI principles",
+            "url": "https://github.com/IBM/ai-atlas-nexus/pull/335",
+            "date": "2026-11-19",
+            "kind": "merged",
+            "project": "ai-atlas-nexus"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-12-13"
       },
       {
         "key": "haziqahmedqasmi",
@@ -2568,28 +2598,6 @@
         "date": "2026-11-21"
       },
       {
-        "key": "ibm",
-        "name": "International Business Machines",
-        "sub": "github.com/IBM",
-        "logo": "assets/home/img/achievements/org-ibm.jpg",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Added India's RBI FREE-AI Seven Sutras to IBM's AI Atlas Nexus knowledge graph, next to the Australian, OECD and UN AI principles",
-            "url": "https://github.com/IBM/ai-atlas-nexus/pull/335",
-            "date": "2026-11-19",
-            "kind": "merged",
-            "project": "ai-atlas-nexus"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-19"
-      },
-      {
         "key": "tencent",
         "name": "Tencent",
         "sub": "github.com/Tencent",
@@ -2976,7 +2984,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2509
+        "views": 2510
       },
       {
         "id": "yo4xZccg940",
@@ -3005,16 +3013,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-14 14:59 IST"
+    "as_of": "2026-12-14 15:30 IST"
   },
   "counts": {
     "contributions": 156,
-    "accepted": 55,
-    "merged": 46,
+    "accepted": 56,
+    "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 108,
-    "in_review": 100,
+    "in_review": 99,
     "organisations": 36
   },
   "updated": "2026-12-14"
