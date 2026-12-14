@@ -1891,11 +1891,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 403603366778,
-    "sessions": 21139,
-    "messages": 2723495,
-    "avg_30d": 2276802590,
-    "as_of": "2026-12-14 15:20 IST",
+    "tokens": 404985351135,
+    "sessions": 21223,
+    "messages": 2737132,
+    "avg_30d": 2303046539,
+    "as_of": "2026-12-14 16:24 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -1953,8 +1953,8 @@
           "prerelease": false,
           "url": "https://github.com/Johnbjoseph-cybersec/rewindagents/releases/tag/v1.2.0"
         },
-        "last_commit": "2026-11-30",
-        "as_of": "2026-12-01 01:42 IST",
+        "last_commit": "2026-12-14",
+        "as_of": "2026-12-14 17:05 IST",
         "source": "GitHub API"
       }
     }
@@ -3013,7 +3013,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-14 15:30 IST"
+    "as_of": "2026-12-14 17:05 IST"
   },
   "counts": {
     "contributions": 156,
