@@ -1962,6 +1962,13 @@
   "achievements": {
     "badges": [
       {
+        "slug": "pull-shark",
+        "name": "Pull Shark",
+        "tier": "x3",
+        "img": "assets/home/img/achievements/gh-pull-shark-silver-0643f87ac9fd.png",
+        "blurb": "Pull requests merged by maintainers"
+      },
+      {
         "slug": "pair-extraordinaire",
         "name": "Pair Extraordinaire",
         "tier": "",
@@ -1995,13 +2002,6 @@
         "tier": "",
         "img": "assets/home/img/achievements/gh-starstruck-default-b6610abad518.png",
         "blurb": "A repository that people starred"
-      },
-      {
-        "slug": "pull-shark",
-        "name": "Pull Shark",
-        "tier": "x2",
-        "img": "assets/home/img/achievements/gh-pull-shark-bronze-a37accb528d1.png",
-        "blurb": "Pull requests merged by maintainers"
       }
     ],
     "tiles": [
@@ -3013,7 +3013,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-15 02:46 IST"
+    "as_of": "2026-12-15 04:26 IST"
   },
   "counts": {
     "contributions": 156,
