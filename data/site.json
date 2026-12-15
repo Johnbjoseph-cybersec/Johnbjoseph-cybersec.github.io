@@ -1844,8 +1844,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 46,
+    "published": 47,
     "latest": [
+      {
+        "edition": 59,
+        "date": "2026-12-15",
+        "title": "A clean SOC report can still leave you a finding: scope, exceptions, your controls",
+        "subtitle": "Dates and scope first, every deviation analysed, and the controls your vendor assumes you run",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 58,
         "date": "2026-12-14",
@@ -1880,22 +1887,15 @@
         "title": "ENISA: compliance drives security investment for 70% of critical-sector firms",
         "subtitle": "The law sets the budget, so make sure it buys controls that work. Plus 15 more stories from GRC, AI security and privacy",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 34,
-        "date": "2026-12-07",
-        "title": "Moving into GRC: stop reciting controls in interviews and start working one",
-        "subtitle": "What the hiring research rewards, a portfolio page built from public audit material, and how to answer a control question as a skill",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 411444972581,
-    "sessions": 21715,
-    "messages": 2810378,
-    "avg_30d": 2388436104,
-    "as_of": "2026-12-15 06:16 IST",
+    "tokens": 412130631597,
+    "sessions": 21789,
+    "messages": 2819027,
+    "avg_30d": 2405739381,
+    "as_of": "2026-12-15 08:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3013,7 +3013,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-15 06:49 IST"
+    "as_of": "2026-12-15 08:49 IST"
   },
   "counts": {
     "contributions": 156,
