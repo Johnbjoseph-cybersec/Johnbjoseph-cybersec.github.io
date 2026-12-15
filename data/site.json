@@ -1891,11 +1891,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 418653128224,
-    "sessions": 22279,
-    "messages": 2873843,
-    "avg_30d": 2559592837,
-    "as_of": "2026-12-15 22:04 IST",
+    "tokens": 419027731830,
+    "sessions": 22307,
+    "messages": 2878519,
+    "avg_30d": 2569371909,
+    "as_of": "2026-12-16 00:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2964,7 +2964,7 @@
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
-        "views": 215
+        "views": 216
       },
       {
         "id": "jJhbZxygi1Q",
@@ -2978,7 +2978,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2577
+        "views": 2581
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2996,7 +2996,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1443
+        "views": 1446
       },
       {
         "id": "4ftBGaUufA8",
@@ -3013,7 +3013,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-15 23:34 IST"
+    "as_of": "2026-12-16 01:35 IST"
   },
   "counts": {
     "contributions": 156,
@@ -3025,5 +3025,5 @@
     "in_review": 99,
     "organisations": 36
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
