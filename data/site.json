@@ -1891,11 +1891,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 413764889490,
-    "sessions": 21847,
-    "messages": 2827331,
-    "avg_30d": 2439381422,
-    "as_of": "2026-12-15 12:10 IST",
+    "tokens": 415933156048,
+    "sessions": 22026,
+    "messages": 2839535,
+    "avg_30d": 2503042682,
+    "as_of": "2026-12-15 14:05 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2958,7 +2958,7 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 256
+        "views": 257
       },
       {
         "id": "K5dwdPedoMA",
@@ -2978,7 +2978,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2575
+        "views": 2576
       },
       {
         "id": "BGTiXGaMhLU",
@@ -2990,7 +2990,7 @@
         "id": "yo4xZccg940",
         "title": "Why GRC Jobs Are Recession-Proof (Even During Layoffs)",
         "date": "2025-12-19",
-        "views": 1481
+        "views": 1483
       },
       {
         "id": "NG2w4D6VPDw",
@@ -3013,7 +3013,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-15 12:22 IST"
+    "as_of": "2026-12-15 14:22 IST"
   },
   "counts": {
     "contributions": 156,
