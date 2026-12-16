@@ -115,8 +115,9 @@
       "title": "[FR] Opt-in `aadhaar` and `pan` PII types for the `PIIDetection` scorer",
       "url": "https://github.com/mlflow/mlflow/issues/28956",
       "date": "2026-12-16",
-      "status": "proposed",
-      "landed": false
+      "status": "accepted",
+      "status_changed": "2026-12-16",
+      "landed": true
     },
     {
       "id": "AISVS-1278",
@@ -2609,6 +2610,28 @@
         "date": "2026-11-11"
       },
       {
+        "key": "mlflow",
+        "name": "MLflow",
+        "sub": "github.com/mlflow",
+        "logo": "assets/home/img/achievements/org-mlflow.png",
+        "kinds": [
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "[FR] Opt-in `aadhaar` and `pan` PII types for the `PIIDetection` scorer",
+            "url": "https://github.com/mlflow/mlflow/issues/28956",
+            "date": "2026-12-16",
+            "kind": "accepted",
+            "project": "mlflow"
+          }
+        ],
+        "merged": 0,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-12-16"
+      },
+      {
         "key": "mjmirza",
         "name": "app-store-compliance",
         "sub": "by mjmirza on GitHub",
@@ -3134,17 +3157,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 19:01 IST"
+    "as_of": "2026-12-16 19:25 IST"
   },
   "counts": {
     "contributions": 167,
-    "accepted": 56,
+    "accepted": 57,
     "merged": 47,
-    "issues_accepted": 9,
+    "issues_accepted": 10,
     "recognised": 1,
     "projects": 117,
-    "in_review": 110,
-    "organisations": 36
+    "in_review": 109,
+    "organisations": 37
   },
   "updated": "2026-12-16"
 }
