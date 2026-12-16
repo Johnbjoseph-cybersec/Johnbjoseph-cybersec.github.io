@@ -119,6 +119,17 @@
       "landed": false
     },
     {
+      "id": "AISVS-1278",
+      "project": "AISVS",
+      "org": "OWASP",
+      "area": "Developer tooling",
+      "title": "[1.02] C4: add a requirement for the token-length side channel in streamed model output",
+      "url": "https://github.com/OWASP/AISVS/issues/1278",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "A2A-2618",
       "project": "A2A",
       "org": "a2aproject",
@@ -3101,16 +3112,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 16:10 IST"
+    "as_of": "2026-12-16 16:19 IST"
   },
   "counts": {
-    "contributions": 164,
+    "contributions": 165,
     "accepted": 56,
     "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 115,
-    "in_review": 107,
+    "projects": 116,
+    "in_review": 108,
     "organisations": 36
   },
   "updated": "2026-12-16"
