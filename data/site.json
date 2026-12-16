@@ -71,8 +71,9 @@
       "title": "AI gateway: built-in India PII presets (PAN and Aadhaar) for the regex guardrail",
       "url": "https://github.com/langfuse/langfuse/issues/22230",
       "date": "2026-12-16",
-      "status": "proposed",
-      "landed": false
+      "status": "accepted",
+      "status_changed": "2026-12-16",
+      "landed": true
     },
     {
       "id": "mastra-33650",
@@ -138,8 +139,9 @@
       "title": "Added India PAN and Aadhaar PII presets to the Langfuse AI gateway's regex guardrail",
       "url": "https://github.com/langfuse/langfuse/pull/22246",
       "date": "2026-12-16",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-16",
+      "landed": true
     },
     {
       "id": "wg-readiness-tracking-81",
@@ -2013,11 +2015,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 424663643531,
-    "sessions": 22594,
-    "messages": 2926364,
-    "avg_30d": 2706177066,
-    "as_of": "2026-12-16 18:03 IST",
+    "tokens": 425950259406,
+    "sessions": 22633,
+    "messages": 2933543,
+    "avg_30d": 2729995597,
+    "as_of": "2026-12-16 20:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2285,6 +2287,36 @@
         "accepted": 0,
         "recognised": 0,
         "date": "2026-11-17"
+      },
+      {
+        "key": "langfuse",
+        "name": "Langfuse",
+        "sub": "github.com/langfuse",
+        "logo": "assets/home/img/achievements/org-langfuse.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "AI gateway: built-in India PII presets (PAN and Aadhaar) for the regex guardrail",
+            "url": "https://github.com/langfuse/langfuse/issues/22230",
+            "date": "2026-12-16",
+            "kind": "accepted",
+            "project": "langfuse"
+          },
+          {
+            "title": "Added India PAN and Aadhaar PII presets to the Langfuse AI gateway's regex guardrail",
+            "url": "https://github.com/langfuse/langfuse/pull/22246",
+            "date": "2026-12-16",
+            "kind": "merged",
+            "project": "langfuse"
+          }
+        ],
+        "merged": 1,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-12-16"
       },
       {
         "key": "ibm",
@@ -3157,17 +3189,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 19:25 IST"
+    "as_of": "2026-12-16 20:16 IST"
   },
   "counts": {
     "contributions": 167,
-    "accepted": 57,
-    "merged": 47,
-    "issues_accepted": 10,
+    "accepted": 59,
+    "merged": 48,
+    "issues_accepted": 11,
     "recognised": 1,
     "projects": 117,
-    "in_review": 109,
-    "organisations": 37
+    "in_review": 107,
+    "organisations": 38
   },
   "updated": "2026-12-16"
 }
