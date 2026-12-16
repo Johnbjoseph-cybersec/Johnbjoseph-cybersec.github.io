@@ -2012,11 +2012,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 423597533568,
-    "sessions": 22571,
-    "messages": 2919505,
-    "avg_30d": 2693393621,
-    "as_of": "2026-12-16 16:29 IST",
+    "tokens": 424663643531,
+    "sessions": 22594,
+    "messages": 2926364,
+    "avg_30d": 2706177066,
+    "as_of": "2026-12-16 18:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3117,13 +3117,13 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1450
+        "views": 1451
       },
       {
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 1087
+        "views": 1089
       },
       {
         "id": "_8DzH-mjYug",
@@ -3134,7 +3134,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 17:57 IST"
+    "as_of": "2026-12-16 19:01 IST"
   },
   "counts": {
     "contributions": 167,
