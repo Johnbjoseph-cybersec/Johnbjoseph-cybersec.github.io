@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "smolagents-3477",
+      "project": "smolagents",
+      "org": "huggingface",
+      "area": "AI security",
+      "title": "Corrected smolagents' secure code execution tutorial on which imports the local executor allows by default",
+      "url": "https://github.com/huggingface/smolagents/issues/3477",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "A2A-2618",
       "project": "A2A",
       "org": "a2aproject",
@@ -3016,13 +3027,13 @@
     "as_of": "2026-12-16 10:38 IST"
   },
   "counts": {
-    "contributions": 156,
+    "contributions": 157,
     "accepted": 56,
     "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 108,
-    "in_review": 99,
+    "projects": 109,
+    "in_review": 100,
     "organisations": 36
   },
   "updated": "2026-12-16"
