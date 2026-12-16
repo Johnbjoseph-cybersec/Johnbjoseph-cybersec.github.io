@@ -42,6 +42,17 @@
       "landed": false
     },
     {
+      "id": "agent-control-standard-856",
+      "project": "agent-control-standard",
+      "org": "GenAI-Security-Project",
+      "area": "AI security",
+      "title": "Built the normative-requirement ledger and its CI guard for the OWASP Agent Control Standard's ACS-Core conformance baseline",
+      "url": "https://github.com/GenAI-Security-Project/agent-control-standard/pull/856",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "A2A-2618",
       "project": "A2A",
       "org": "a2aproject",
@@ -3024,16 +3035,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 14:39 IST"
+    "as_of": "2026-12-16 15:27 IST"
   },
   "counts": {
-    "contributions": 157,
+    "contributions": 158,
     "accepted": 56,
     "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 109,
-    "in_review": 100,
+    "in_review": 101,
     "organisations": 36
   },
   "updated": "2026-12-16"
