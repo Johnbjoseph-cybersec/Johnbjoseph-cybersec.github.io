@@ -53,6 +53,61 @@
       "landed": false
     },
     {
+      "id": "langchain-42496",
+      "project": "langchain",
+      "org": "langchain-ai",
+      "area": "AI governance / privacy guardrails (PIIMiddleware)",
+      "title": "Built-in `aadhaar` and `pan` PII types for `PIIMiddleware`",
+      "url": "https://github.com/langchain-ai/langchain/issues/42496",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "langfuse-22230",
+      "project": "langfuse",
+      "org": "langfuse",
+      "area": "Developer tooling",
+      "title": "AI gateway: built-in India PII presets (PAN and Aadhaar) for the regex guardrail",
+      "url": "https://github.com/langfuse/langfuse/issues/22230",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "mastra-33650",
+      "project": "mastra",
+      "org": "mastra-ai",
+      "area": "Developer tooling",
+      "title": "[BUG] PIIDetector streams custom detectionTypes (e.g. 'aadhaar') unredacted; redact/block only act after the stream ends",
+      "url": "https://github.com/mastra-ai/mastra/issues/33650",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "ApplicationInspector-671",
+      "project": "ApplicationInspector",
+      "org": "microsoft",
+      "area": "PQC readiness / crypto inventory",
+      "title": "Post-quantum rules miss hybrid TLS/SSH names, fused parameter-set names and stateful hash-based signatures",
+      "url": "https://github.com/microsoft/ApplicationInspector/issues/671",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "ntopng-11442",
+      "project": "ntopng",
+      "org": "ntop",
+      "area": "OT / industrial protocol monitoring (rogue OT server detection)",
+      "title": "Unexpected (Rogue) OT Server never fires for IEC 60870-5-104 or DNP3, which ntopng already detects",
+      "url": "https://github.com/ntop/ntopng/issues/11442",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "A2A-2618",
       "project": "A2A",
       "org": "a2aproject",
@@ -1913,11 +1968,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 422275093364,
-    "sessions": 22516,
-    "messages": 2909548,
-    "avg_30d": 2662333043,
-    "as_of": "2026-12-16 14:03 IST",
+    "tokens": 423360941921,
+    "sessions": 22552,
+    "messages": 2917250,
+    "avg_30d": 2687314159,
+    "as_of": "2026-12-16 16:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3035,16 +3090,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 15:27 IST"
+    "as_of": "2026-12-16 16:06 IST"
   },
   "counts": {
-    "contributions": 158,
+    "contributions": 163,
     "accepted": 56,
     "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 109,
-    "in_review": 101,
+    "projects": 114,
+    "in_review": 106,
     "organisations": 36
   },
   "updated": "2026-12-16"
