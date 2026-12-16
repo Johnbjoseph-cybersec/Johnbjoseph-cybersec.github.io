@@ -1902,11 +1902,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 421298986248,
-    "sessions": 22480,
-    "messages": 2903195,
-    "avg_30d": 2635414535,
-    "as_of": "2026-12-16 12:03 IST",
+    "tokens": 422275093364,
+    "sessions": 22516,
+    "messages": 2909548,
+    "avg_30d": 2662333043,
+    "as_of": "2026-12-16 14:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2989,31 +2989,31 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2587
+        "views": 2589
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2531
+        "views": 2532
       },
       {
         "id": "yo4xZccg940",
         "title": "Why GRC Jobs Are Recession-Proof (Even During Layoffs)",
         "date": "2025-12-19",
-        "views": 1483
+        "views": 1485
       },
       {
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1447
+        "views": 1449
       },
       {
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 1085
+        "views": 1087
       },
       {
         "id": "_8DzH-mjYug",
@@ -3024,7 +3024,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 10:38 IST"
+    "as_of": "2026-12-16 14:39 IST"
   },
   "counts": {
     "contributions": 157,
