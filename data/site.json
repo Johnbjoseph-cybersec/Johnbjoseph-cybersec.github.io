@@ -130,6 +130,17 @@
       "landed": false
     },
     {
+      "id": "langfuse-22246",
+      "project": "langfuse",
+      "org": "langfuse",
+      "area": "AI security / privacy",
+      "title": "Added India PAN and Aadhaar PII presets to the Langfuse AI gateway's regex guardrail",
+      "url": "https://github.com/langfuse/langfuse/pull/22246",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "A2A-2618",
       "project": "A2A",
       "org": "a2aproject",
@@ -3077,13 +3088,13 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2589
+        "views": 2591
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2532
+        "views": 2535
       },
       {
         "id": "yo4xZccg940",
@@ -3095,7 +3106,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1449
+        "views": 1450
       },
       {
         "id": "4ftBGaUufA8",
@@ -3112,16 +3123,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 17:24 IST"
+    "as_of": "2026-12-16 17:51 IST"
   },
   "counts": {
-    "contributions": 165,
+    "contributions": 166,
     "accepted": 56,
     "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
     "projects": 116,
-    "in_review": 108,
+    "in_review": 109,
     "organisations": 36
   },
   "updated": "2026-12-16"
