@@ -108,6 +108,17 @@
       "landed": false
     },
     {
+      "id": "mlflow-28956",
+      "project": "mlflow",
+      "org": "mlflow",
+      "area": "Developer tooling",
+      "title": "[FR] Opt-in `aadhaar` and `pan` PII types for the `PIIDetection` scorer",
+      "url": "https://github.com/mlflow/mlflow/issues/28956",
+      "date": "2026-12-16",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "A2A-2618",
       "project": "A2A",
       "org": "a2aproject",
@@ -3090,16 +3101,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-16 16:06 IST"
+    "as_of": "2026-12-16 16:10 IST"
   },
   "counts": {
-    "contributions": 163,
+    "contributions": 164,
     "accepted": 56,
     "merged": 47,
     "issues_accepted": 9,
     "recognised": 1,
-    "projects": 114,
-    "in_review": 106,
+    "projects": 115,
+    "in_review": 107,
     "organisations": 36
   },
   "updated": "2026-12-16"
