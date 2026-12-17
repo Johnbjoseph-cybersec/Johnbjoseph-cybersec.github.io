@@ -1968,8 +1968,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 48,
+    "published": 49,
     "latest": [
+      {
+        "edition": 61,
+        "date": "2026-12-17",
+        "title": "Your email agent's \\\"ReadWrite\\\" includes delete: least privilege for AI agents",
+        "subtitle": "Read the verbs behind every grant, give the agent its own name, and bind each approval to the exact action",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 60,
         "date": "2026-12-16",
@@ -2003,13 +2010,6 @@
         "date": "2026-12-12",
         "title": "Your vendor's security level is not your plant's: IEC 62443 levels explained",
         "subtitle": "Target, capability and achieved levels, who signs off each zone, and where real attackers get in",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 30,
-        "date": "2026-12-09",
-        "title": "A post-quantum key file names its own strength. My fix teaches one open-source scanner to read it",
-        "subtitle": "My first code contribution to qrp-mcp, merged by Stanimir Tenev, and what it means for your post-quantum inventory",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
@@ -3189,7 +3189,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-17 07:06 IST"
+    "as_of": "2026-12-17 09:14 IST"
   },
   "counts": {
     "contributions": 167,
