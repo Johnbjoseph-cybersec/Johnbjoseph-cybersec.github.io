@@ -2015,11 +2015,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 425950259406,
-    "sessions": 22633,
-    "messages": 2933543,
-    "avg_30d": 2729995597,
-    "as_of": "2026-12-16 20:03 IST",
+    "tokens": 432100457174,
+    "sessions": 22885,
+    "messages": 2969529,
+    "avg_30d": 2860315646,
+    "as_of": "2026-12-17 12:03 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
