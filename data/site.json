@@ -2016,11 +2016,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 432489195116,
-    "sessions": 22905,
-    "messages": 2971692,
-    "avg_30d": 2847011789,
-    "as_of": "2026-12-17 14:04 IST",
+    "tokens": 433663859719,
+    "sessions": 22929,
+    "messages": 2978670,
+    "avg_30d": 2870815260,
+    "as_of": "2026-12-17 16:04 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3177,13 +3177,13 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2594
+        "views": 2595
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2538
+        "views": 2539
       },
       {
         "id": "yo4xZccg940",
@@ -3195,24 +3195,24 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1466
+        "views": 1467
       },
       {
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 1101
+        "views": 1102
       },
       {
         "id": "_8DzH-mjYug",
         "title": "GRC Practice Lab Has Been Acquired! Here's What It Means For You",
         "date": "2026-08-06",
-        "views": 964
+        "views": 965
       }
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-17 15:24 IST"
+    "as_of": "2026-12-17 18:49 IST"
   },
   "counts": {
     "contributions": 167,
