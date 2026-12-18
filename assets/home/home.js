@@ -409,7 +409,7 @@
       var split = SplitText.create(h1, { type: 'lines,words', mask: 'lines' });
       gsap.from(split.lines, { yPercent: 110, duration: 1.05, ease: 'expo.out', stagger: 0.08, delay: 0.1 });
     }
-    gsap.from('.hero__lede, .hero__cta, .hero__meta', { y: 16, autoAlpha: 0, duration: 0.9, ease: 'expo.out', stagger: 0.07, delay: 0.4, clearProps: 'all' });
+    gsap.from('.hero__lede, .hero__cta, .hero__meta, .hero__author', { y: 16, autoAlpha: 0, duration: 0.9, ease: 'expo.out', stagger: 0.07, delay: 0.4, clearProps: 'all' });
     gsap.from('.stage__me', { y: 24, autoAlpha: 0, duration: 1.3, ease: 'expo.out', delay: 0.1, clearProps: 'opacity,visibility,transform' });
     gsap.from('.proof__i', { y: 14, autoAlpha: 0, duration: 0.8, ease: 'expo.out', stagger: 0.06, delay: 0.55, clearProps: 'all' });
   }

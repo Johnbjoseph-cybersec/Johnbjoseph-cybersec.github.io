@@ -899,3 +899,13 @@ a.tile:hover, .tile:hover { border-color: var(--line-2); }
 .book__cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 .book__src { margin-top: 14px; font: 500 11.5px/1.5 var(--mono); color: var(--dim); }
 @media (max-width: 720px) { .book { grid-template-columns: 1fr; gap: 28px; } .book__cover { max-width: 240px; } }
+
+/* Hero author line (2026-12-19) */
+.hero__author { margin-top: 18px; display: flex; width: fit-content; align-items: center; gap: 14px; padding: 8px 16px 8px 8px; border-radius: var(--r-sm); border: 1px solid var(--line-2); background: var(--s1); transition: border-color .3s, transform .4s var(--ease); }
+.hero__author:hover { border-color: var(--accent); transform: translateY(-2px); }
+.hero__author img { width: 44px; height: auto; border-radius: 4px; box-shadow: 0 6px 16px -6px rgba(0,0,0,.6); }
+.hero__author span { display: flex; flex-direction: column; gap: 2px; }
+.hero__author small { font: 500 10.5px/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
+.hero__author b { font-size: 15px; font-weight: 650; color: var(--text); letter-spacing: -.01em; }
+.hero__author em { font-style: normal; font-size: 12.5px; color: var(--accent); }
+.hero__author svg { width: 16px; height: 16px; color: var(--accent); margin-left: 4px; }
