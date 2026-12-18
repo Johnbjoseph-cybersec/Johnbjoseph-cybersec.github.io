@@ -1,8 +1,12 @@
 # John B Joseph
 
-> Personal site of John Bommeraveni Joseph (John B Joseph) is Co-founder and Chief Product and Technology Officer of Purplecop Security, working across cybersecurity, GRC, AI security and post-quantum cryptography. He built the GRC Practice Lab: 12,000+ active users across 34 countries, acquired by Purplecop Security in August 2026. He publishes the GRC Made Simple Daily newsletter and leads the Dubai chapter of the GRC Engineering Club.
+> Personal site of John Bommeraveni Joseph (John B Joseph) is Co-founder and Chief Product and Technology Officer of Purplecop Security, working across cybersecurity, GRC, AI security and post-quantum cryptography. He built the GRC Practice Lab: 12,000+ active users across 34 countries, acquired by Purplecop Security in August 2026. He is the author of the book I Knew Nothing About Quantum (2026), publishes the GRC Made Simple Daily newsletter and leads the Dubai chapter of the GRC Engineering Club.
 
 This file lists the pages on this site and the public records behind it.
+
+## Book
+
+- [I Knew Nothing About Quantum](https://johnbjoseph-cybersec.github.io/book/): a book by John Bommeraveni Joseph (John B Joseph). Subtitle: A plain-English guide to quantum computers, the threat to today's encryption, and the new locks that replace it. Kindle edition, published 18 December 2026, ASIN B0HW68F6DV. On [Amazon.in](https://www.amazon.in/dp/B0HW68F6DV) and [Amazon.com](https://www.amazon.com/dp/B0HW68F6DV). Covers qubits, Shor's algorithm, why AES survives while RSA and elliptic curves don't, lattice cryptography under ML-KEM and ML-DSA, and a bank's post-quantum migration plan.
 
 ## This site
 
