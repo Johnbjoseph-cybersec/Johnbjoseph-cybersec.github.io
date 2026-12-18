@@ -1969,8 +1969,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 49,
+    "published": 50,
     "latest": [
+      {
+        "edition": 62,
+        "date": "2026-12-18",
+        "title": "Evidence that collects itself: prove the system, not the screenshot",
+        "subtitle": "NIST's six-field record, the US court test for a system-generated record, and the pointer, hash and retention clock that show where the original lives",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 61,
         "date": "2026-12-17",
@@ -2004,13 +2011,6 @@
         "date": "2026-12-13",
         "title": "Your AI agent's log says what it did. Not how much, for whom, or why",
         "subtitle": "What an agent action record needs, what the AI Act really says about keeping logs, and why the model's own explanation is not evidence",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 56,
-        "date": "2026-12-12",
-        "title": "Your vendor's security level is not your plant's: IEC 62443 levels explained",
-        "subtitle": "Target, capability and achieved levels, who signs off each zone, and where real attackers get in",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
@@ -3177,7 +3177,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2596
+        "views": 2597
       },
       {
         "id": "BGTiXGaMhLU",
@@ -3212,7 +3212,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-18 06:52 IST"
+    "as_of": "2026-12-18 08:53 IST"
   },
   "counts": {
     "contributions": 167,
