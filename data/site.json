@@ -152,8 +152,9 @@
       "title": "Fixed broken source links in the PQCA PQC readiness tracker",
       "url": "https://github.com/PQCA/wg-readiness-tracking/pull/81",
       "date": "2026-12-16",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-18",
+      "landed": true
     },
     {
       "id": "A2A-2618",
@@ -2687,6 +2688,28 @@
         "date": "2026-12-16"
       },
       {
+        "key": "pqca",
+        "name": "Post-Quantum Cryptography Alliance",
+        "sub": "github.com/PQCA",
+        "logo": "assets/home/img/achievements/org-pqca.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed broken source links in the PQCA PQC readiness tracker",
+            "url": "https://github.com/PQCA/wg-readiness-tracking/pull/81",
+            "date": "2026-12-16",
+            "kind": "merged",
+            "project": "wg-readiness-tracking"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-12-16"
+      },
+      {
         "key": "mjmirza",
         "name": "app-store-compliance",
         "sub": "by mjmirza on GitHub",
@@ -3212,17 +3235,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-18 09:48 IST"
+    "as_of": "2026-12-18 10:46 IST"
   },
   "counts": {
     "contributions": 167,
-    "accepted": 60,
-    "merged": 48,
+    "accepted": 61,
+    "merged": 49,
     "issues_accepted": 12,
     "recognised": 1,
     "projects": 117,
-    "in_review": 106,
-    "organisations": 39
+    "in_review": 105,
+    "organisations": 40
   },
   "updated": "2026-12-18"
 }
