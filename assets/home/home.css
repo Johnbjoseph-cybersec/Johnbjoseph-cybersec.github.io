@@ -884,3 +884,18 @@ a.tile:hover, .tile:hover { border-color: var(--line-2); }
 .bio__k { display: block; font: 500 11.5px/1 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 12px; }
 .bio__txt .bio__col p { margin: 0; font-size: 14.5px; line-height: 1.6; text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 7 3 3; text-wrap: wrap; }
 @media (max-width: 1000px) { .bio__cols { grid-template-columns: minmax(0, 1fr); gap: 0; } .bio__col { padding: 20px 0 22px; } .bio__col + .bio__col { border-top: 1px solid var(--line); } }
+
+/* Book (added 2026-12-19): cover left, copy right; stacks under 720px */
+.book { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 56px; align-items: center; }
+.book__cover { display: block; border-radius: var(--r-sm); overflow: hidden; box-shadow: 0 30px 60px -20px rgba(0,0,0,.6), 0 0 0 1px var(--line-2); transition: transform .5s var(--ease), box-shadow .5s var(--ease); }
+.book__cover:hover { transform: translateY(-4px); box-shadow: 0 40px 70px -20px rgba(0,0,0,.65), 0 0 0 1px var(--line-3); }
+.book__cover img { display: block; width: 100%; height: auto; }
+.book__body h2 { font-size: clamp(30px, 4vw, 46px); line-height: 1.08; letter-spacing: -.03em; font-weight: 700; margin-top: 10px; }
+.book__sub { color: var(--accent); font-size: 17px; line-height: 1.45; margin-top: 12px; max-width: 60ch; }
+.book__p { color: var(--muted); font-size: 15.5px; line-height: 1.6; margin-top: 18px; max-width: 64ch; }
+.book__list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 8px; max-width: 64ch; }
+.book__list li { position: relative; padding-left: 20px; color: var(--text); font-size: 14.5px; line-height: 1.5; }
+.book__list li::before { content: ""; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; border-radius: 2px; background: var(--accent); }
+.book__cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.book__src { margin-top: 14px; font: 500 11.5px/1.5 var(--mono); color: var(--dim); }
+@media (max-width: 720px) { .book { grid-template-columns: 1fr; gap: 28px; } .book__cover { max-width: 240px; } }
