@@ -347,7 +347,6 @@
     // the lab screens settle in with a slow scrubbed parallax; the hero portrait drifts as the hero hands over
     gsap.fromTo('.labstage', { y: 50, rotateX: 8, transformPerspective: 1200 }, { y: 0, rotateX: 0, ease: 'none', scrollTrigger: { trigger: '.lab__top', start: 'top bottom', end: 'top 25%', scrub: 0.6 } });
     gsap.to('.stage__me', { yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: 0.5 } });
-    gsap.to('.hero__field', { yPercent: 18, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
     // failsafe: anything that never met its trigger (short viewport, print) is shown
     setTimeout(function () { els.forEach(function (n) { if (getComputedStyle(n).visibility === 'hidden' && n.getBoundingClientRect().top < innerHeight) gsap.to(n, { autoAlpha: 1, y: 0, duration: 0.4, clearProps: 'transform,opacity,visibility' }); }); }, 3000);
     window.addEventListener('beforeprint', function () { gsap.set(els, { clearProps: 'all' }); });
@@ -645,7 +644,6 @@
     safe('growth', initGrowth);
     safe('globe', initGlobe);
     safe('graph', initGraph);
-    safe('field', initField);
     safe('labSlides', initLabSlides);
     safe('journey', initJourney);
     safe('videoPreviews', initVideoPreviews);
