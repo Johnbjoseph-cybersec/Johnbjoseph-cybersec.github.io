@@ -2018,11 +2018,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 437477360968,
-    "sessions": 23243,
-    "messages": 3017749,
-    "avg_30d": 10708233954,
-    "as_of": "2026-12-19 16:04 IST",
+    "tokens": 437720312491,
+    "sessions": 23273,
+    "messages": 3020286,
+    "avg_30d": 2846119980,
+    "as_of": "2026-12-19 22:06 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3189,13 +3189,13 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 265
+        "views": 266
       },
       {
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
-        "views": 221
+        "views": 222
       },
       {
         "id": "jJhbZxygi1Q",
@@ -3218,22 +3218,22 @@
         "views": 2549
       },
       {
+        "id": "NG2w4D6VPDw",
+        "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
+        "date": "2026-03-24",
+        "views": 1489
+      },
+      {
         "id": "yo4xZccg940",
         "title": "Why GRC Jobs Are Recession-Proof (Even During Layoffs)",
         "date": "2025-12-19",
         "views": 1487
       },
       {
-        "id": "NG2w4D6VPDw",
-        "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
-        "date": "2026-03-24",
-        "views": 1484
-      },
-      {
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 1113
+        "views": 1114
       },
       {
         "id": "_8DzH-mjYug",
@@ -3244,7 +3244,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-19 17:02 IST"
+    "as_of": "2026-12-19 23:03 IST"
   },
   "counts": {
     "contributions": 167,
