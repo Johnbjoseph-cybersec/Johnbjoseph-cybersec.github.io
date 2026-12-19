@@ -1982,7 +1982,7 @@
       {
         "edition": 61,
         "date": "2026-12-17",
-        "title": "Your email agent's \\\"ReadWrite\\\" includes delete: least privilege for AI agents",
+        "title": "Your email agent's \"ReadWrite\" includes delete: least privilege for AI agents",
         "subtitle": "Read the verbs behind every grant, give the agent its own name, and bind each approval to the exact action",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       },
@@ -2017,11 +2017,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 435723099111,
-    "sessions": 23039,
-    "messages": 2994589,
-    "avg_30d": 10698667974,
-    "as_of": "2026-12-19 02:03 IST",
+    "tokens": 436373064475,
+    "sessions": 23106,
+    "messages": 3002259,
+    "avg_30d": 10710514568,
+    "as_of": "2026-12-19 04:10 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3180,7 +3180,7 @@
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 263
+        "views": 264
       },
       {
         "id": "K5dwdPedoMA",
@@ -3200,7 +3200,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2599
+        "views": 2602
       },
       {
         "id": "BGTiXGaMhLU",
@@ -3218,7 +3218,7 @@
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1476
+        "views": 1477
       },
       {
         "id": "4ftBGaUufA8",
@@ -3235,7 +3235,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-19 03:49 IST"
+    "as_of": "2026-12-19 05:50 IST"
   },
   "counts": {
     "contributions": 167,
