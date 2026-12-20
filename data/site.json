@@ -1972,8 +1972,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 51,
+    "published": 52,
     "latest": [
+      {
+        "edition": 65,
+        "date": "2026-12-20",
+        "title": "Retention schedules that actually run: a trigger, a hold switch, a deletion record",
+        "subtitle": "Why \"keep it three years\" can't be run, why a legal hold belongs in the system, and what proves deletion",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 63,
         "date": "2026-12-19",
@@ -2008,22 +2015,15 @@
         "title": "A clean SOC report can still leave you a finding: scope, exceptions, your controls",
         "subtitle": "Dates and scope first, every deviation analysed, and the controls your vendor assumes you run",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 58,
-        "date": "2026-12-14",
-        "title": "Your badge readers are operational technology, says NIST's OT security guide",
-        "subtitle": "What SP 800-82 Rev. 3 changed, what its control overlay adds, and what an asset owner updates first",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 439359025296,
-    "sessions": 23359,
-    "messages": 3035690,
-    "avg_30d": 2883939372,
-    "as_of": "2026-12-20 06:05 IST",
+    "tokens": 439547348645,
+    "sessions": 23369,
+    "messages": 3036661,
+    "avg_30d": 2878157003,
+    "as_of": "2026-12-20 08:06 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3223,13 +3223,13 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2553
+        "views": 2554
       },
       {
         "id": "NG2w4D6VPDw",
         "title": "I Built a Free GRC AI Agent for My GRC Practice Lab Using WebGPU + WebLLM",
         "date": "2026-03-24",
-        "views": 1492
+        "views": 1493
       },
       {
         "id": "yo4xZccg940",
@@ -3252,7 +3252,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-20 07:05 IST"
+    "as_of": "2026-12-20 09:16 IST"
   },
   "counts": {
     "contributions": 167,
