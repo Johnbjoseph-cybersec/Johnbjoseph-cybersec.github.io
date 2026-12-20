@@ -1787,10 +1787,11 @@
       "title": "Reported that changing an element's opacity or colour in Obscura's renderer forces a full page relayout on the next size read, while a transform change does not",
       "url": "https://github.com/h4ckf0r0day/obscura/issues/1530",
       "date": "2026-11-11",
-      "status": "proposed",
+      "status": "accepted",
       "area_was": "AI governance",
       "title_raw": "perf(render): opacity and color inline style writes force a full relayout on the next read, transform writes do not",
-      "landed": false
+      "status_changed": "2026-12-20",
+      "landed": true
     },
     {
       "id": "obscura-1531",
@@ -2292,6 +2293,43 @@
         "date": "2026-11-17"
       },
       {
+        "key": "h4ckf0r0day",
+        "name": "obscura",
+        "sub": "by h4ckf0r0day on GitHub",
+        "logo": "assets/home/img/achievements/org-h4ckf0r0day.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "Corrected Obscura's documented SSRF deny-set against the engine's is_forbidden_ip, adding the CGNAT, IPv6 link-local and special-purpose ranges it actually blocks",
+            "url": "https://github.com/h4ckf0r0day/obscura/pull/1513",
+            "date": "2026-11-11",
+            "kind": "merged",
+            "project": "obscura"
+          },
+          {
+            "title": "Reported that changing an element's opacity or colour in Obscura's renderer forces a full page relayout on the next size read, while a transform change does not",
+            "url": "https://github.com/h4ckf0r0day/obscura/issues/1530",
+            "date": "2026-11-11",
+            "kind": "accepted",
+            "project": "obscura"
+          },
+          {
+            "title": "Reported that Obscura's fetch command crashes with exit code 1 when its output is piped to a command that stops reading early, such as head or grep -q",
+            "url": "https://github.com/h4ckf0r0day/obscura/issues/1531",
+            "date": "2026-11-11",
+            "kind": "accepted",
+            "project": "obscura"
+          }
+        ],
+        "merged": 1,
+        "accepted": 2,
+        "recognised": 0,
+        "date": "2026-11-11"
+      },
+      {
         "key": "langfuse",
         "name": "Langfuse",
         "sub": "github.com/langfuse",
@@ -2643,36 +2681,6 @@
         "accepted": 2,
         "recognised": 0,
         "date": "2026-11-13"
-      },
-      {
-        "key": "h4ckf0r0day",
-        "name": "obscura",
-        "sub": "by h4ckf0r0day on GitHub",
-        "logo": "assets/home/img/achievements/org-h4ckf0r0day.png",
-        "kinds": [
-          "merged",
-          "accepted"
-        ],
-        "items": [
-          {
-            "title": "Corrected Obscura's documented SSRF deny-set against the engine's is_forbidden_ip, adding the CGNAT, IPv6 link-local and special-purpose ranges it actually blocks",
-            "url": "https://github.com/h4ckf0r0day/obscura/pull/1513",
-            "date": "2026-11-11",
-            "kind": "merged",
-            "project": "obscura"
-          },
-          {
-            "title": "Reported that Obscura's fetch command crashes with exit code 1 when its output is piped to a command that stops reading early, such as head or grep -q",
-            "url": "https://github.com/h4ckf0r0day/obscura/issues/1531",
-            "date": "2026-11-11",
-            "kind": "accepted",
-            "project": "obscura"
-          }
-        ],
-        "merged": 1,
-        "accepted": 1,
-        "recognised": 0,
-        "date": "2026-11-11"
       },
       {
         "key": "ntop",
@@ -3244,16 +3252,16 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-20 06:22 IST"
+    "as_of": "2026-12-20 07:05 IST"
   },
   "counts": {
     "contributions": 167,
-    "accepted": 62,
+    "accepted": 63,
     "merged": 49,
-    "issues_accepted": 13,
+    "issues_accepted": 14,
     "recognised": 1,
     "projects": 117,
-    "in_review": 104,
+    "in_review": 103,
     "organisations": 40
   },
   "updated": "2026-12-20"
