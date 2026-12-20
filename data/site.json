@@ -83,8 +83,9 @@
       "title": "[BUG] PIIDetector streams custom detectionTypes (e.g. 'aadhaar') unredacted; redact/block only act after the stream ends",
       "url": "https://github.com/mastra-ai/mastra/issues/33650",
       "date": "2026-12-16",
-      "status": "proposed",
-      "landed": false
+      "status": "accepted",
+      "status_changed": "2026-12-20",
+      "landed": true
     },
     {
       "id": "ApplicationInspector-671",
@@ -2019,11 +2020,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 439547348645,
-    "sessions": 23369,
-    "messages": 3036661,
-    "avg_30d": 2878157003,
-    "as_of": "2026-12-20 08:06 IST",
+    "tokens": 439776504237,
+    "sessions": 23390,
+    "messages": 3038927,
+    "avg_30d": 2877941083,
+    "as_of": "2026-12-20 10:04 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2683,6 +2684,28 @@
         "date": "2026-11-13"
       },
       {
+        "key": "mastra-ai",
+        "name": "Mastra",
+        "sub": "github.com/mastra-ai",
+        "logo": "assets/home/img/achievements/org-mastra-ai.png",
+        "kinds": [
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "[BUG] PIIDetector streams custom detectionTypes (e.g. 'aadhaar') unredacted; redact/block only act after the stream ends",
+            "url": "https://github.com/mastra-ai/mastra/issues/33650",
+            "date": "2026-12-16",
+            "kind": "accepted",
+            "project": "mastra"
+          }
+        ],
+        "merged": 0,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-12-16"
+      },
+      {
         "key": "ntop",
         "name": "ntop",
         "sub": "github.com/ntop",
@@ -3223,7 +3246,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2554
+        "views": 2555
       },
       {
         "id": "NG2w4D6VPDw",
@@ -3252,17 +3275,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-20 09:16 IST"
+    "as_of": "2026-12-20 10:35 IST"
   },
   "counts": {
     "contributions": 167,
-    "accepted": 63,
+    "accepted": 64,
     "merged": 49,
-    "issues_accepted": 14,
+    "issues_accepted": 15,
     "recognised": 1,
     "projects": 117,
-    "in_review": 103,
-    "organisations": 40
+    "in_review": 102,
+    "organisations": 41
   },
   "updated": "2026-12-20"
 }
