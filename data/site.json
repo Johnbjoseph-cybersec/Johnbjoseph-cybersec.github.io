@@ -1070,22 +1070,24 @@
       "project": "liboqs",
       "org": "open-quantum-safe",
       "area": "Post-quantum cryptography",
-      "title": "Proposed a fix to restore NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
+      "title": "Restored NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
       "url": "https://github.com/open-quantum-safe/liboqs/pull/2706",
       "date": "2026-11-15",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-22",
+      "landed": true
     },
     {
       "id": "liboqs-2707",
       "project": "liboqs",
       "org": "open-quantum-safe",
       "area": "Post-quantum cryptography",
-      "title": "Proposed a fix to liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
+      "title": "Fixed liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
       "url": "https://github.com/open-quantum-safe/liboqs/pull/2707",
       "date": "2026-11-15",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-22",
+      "landed": true
     },
     {
       "id": "wstg-1680",
@@ -2021,11 +2023,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 460713230793,
-    "sessions": 24509,
-    "messages": 3188356,
-    "avg_30d": 3767358837,
-    "as_of": "2026-12-22 22:14 IST",
+    "tokens": 461684993756,
+    "sessions": 24561,
+    "messages": 3196043,
+    "avg_30d": 3790526831,
+    "as_of": "2026-12-23 00:13 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2632,6 +2634,35 @@
         "accepted": 1,
         "recognised": 0,
         "date": "2026-11-16"
+      },
+      {
+        "key": "open-quantum-safe",
+        "name": "Open Quantum Safe",
+        "sub": "github.com/open-quantum-safe",
+        "logo": "assets/home/img/achievements/org-open-quantum-safe.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Restored NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
+            "url": "https://github.com/open-quantum-safe/liboqs/pull/2706",
+            "date": "2026-11-15",
+            "kind": "merged",
+            "project": "liboqs"
+          },
+          {
+            "title": "Fixed liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
+            "url": "https://github.com/open-quantum-safe/liboqs/pull/2707",
+            "date": "2026-11-15",
+            "kind": "merged",
+            "project": "liboqs"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-15"
       },
       {
         "key": "balanov",
@@ -3283,17 +3314,17 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-22 23:17 IST"
+    "as_of": "2026-12-23 01:18 IST"
   },
   "counts": {
     "contributions": 167,
-    "accepted": 65,
-    "merged": 50,
+    "accepted": 67,
+    "merged": 52,
     "issues_accepted": 15,
     "recognised": 1,
     "projects": 117,
-    "in_review": 101,
-    "organisations": 41
+    "in_review": 99,
+    "organisations": 42
   },
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
