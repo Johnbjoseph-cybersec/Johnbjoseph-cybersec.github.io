@@ -343,8 +343,9 @@
       "title": "Live verdict line: a check skipped because the AI is busy reads \"Skipped: AI busy",
       "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/151",
       "date": "2026-12-08",
-      "status": "proposed",
-      "landed": false
+      "status": "merged",
+      "status_changed": "2026-12-22",
+      "landed": true
     },
     {
       "id": "nuclei-templates-18298",
@@ -2294,6 +2295,42 @@
         "date": "2026-11-17"
       },
       {
+        "key": "haziqahmedqasmi",
+        "name": "PeakCut",
+        "sub": "by haziqahmedqasmi on GitHub",
+        "logo": "assets/home/img/achievements/org-haziqahmedqasmi.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Live verdict line: a check skipped because the AI is busy reads \"Skipped: AI busy",
+            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/151",
+            "date": "2026-12-08",
+            "kind": "merged",
+            "project": "PeakCut"
+          },
+          {
+            "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
+            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
+            "date": "2026-11-30",
+            "kind": "merged",
+            "project": "PeakCut"
+          },
+          {
+            "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
+            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
+            "date": "2026-11-30",
+            "kind": "merged",
+            "project": "PeakCut"
+          }
+        ],
+        "merged": 3,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-12-08"
+      },
+      {
         "key": "h4ckf0r0day",
         "name": "obscura",
         "sub": "by h4ckf0r0day on GitHub",
@@ -2418,35 +2455,6 @@
         "accepted": 0,
         "recognised": 0,
         "date": "2026-12-13"
-      },
-      {
-        "key": "haziqahmedqasmi",
-        "name": "PeakCut",
-        "sub": "by haziqahmedqasmi on GitHub",
-        "logo": "assets/home/img/achievements/org-haziqahmedqasmi.jpg",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
-            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
-            "date": "2026-11-30",
-            "kind": "merged",
-            "project": "PeakCut"
-          },
-          {
-            "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
-            "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
-            "date": "2026-11-30",
-            "kind": "merged",
-            "project": "PeakCut"
-          }
-        ],
-        "merged": 2,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-30"
       },
       {
         "key": "opensetlabs",
@@ -3279,12 +3287,12 @@
   },
   "counts": {
     "contributions": 167,
-    "accepted": 64,
-    "merged": 49,
+    "accepted": 65,
+    "merged": 50,
     "issues_accepted": 15,
     "recognised": 1,
     "projects": 117,
-    "in_review": 102,
+    "in_review": 101,
     "organisations": 41
   },
   "updated": "2026-12-22"
