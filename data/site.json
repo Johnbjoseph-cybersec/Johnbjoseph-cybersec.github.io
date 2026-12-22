@@ -1973,8 +1973,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 53,
+    "published": 54,
     "latest": [
+      {
+        "edition": 67,
+        "date": "2026-12-22",
+        "title": "Supplier risk without the 300-question questionnaire: five questions and their proof",
+        "subtitle": "Tier suppliers by the duty they hold, ask five questions with a document behind each, and accept records, not replies",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 66,
         "date": "2026-12-21",
@@ -2009,22 +2016,15 @@
         "title": "Your email agent's \"ReadWrite\" includes delete: least privilege for AI agents",
         "subtitle": "Read the verbs behind every grant, give the agent its own name, and bind each approval to the exact action",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 60,
-        "date": "2026-12-16",
-        "title": "Evidence that survives an audit: ship the record, not the screenshot",
-        "subtitle": "Why a screenshot is only a copy, why your sample is only as good as its list, and why evidence about yourself is the weakest kind",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 446759061645,
-    "sessions": 23918,
-    "messages": 3091927,
-    "avg_30d": 3030752794,
-    "as_of": "2026-12-22 06:09 IST",
+    "tokens": 447501572782,
+    "sessions": 23959,
+    "messages": 3097302,
+    "avg_30d": 3052673294,
+    "as_of": "2026-12-22 08:07 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3246,7 +3246,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2575
+        "views": 2576
       },
       {
         "id": "NG2w4D6VPDw",
@@ -3275,7 +3275,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-22 06:56 IST"
+    "as_of": "2026-12-22 08:57 IST"
   },
   "counts": {
     "contributions": 167,
