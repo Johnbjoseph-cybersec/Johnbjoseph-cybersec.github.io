@@ -1976,8 +1976,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 54,
+    "published": 55,
     "latest": [
+      {
+        "edition": 68,
+        "date": "2026-12-23",
+        "title": "Your cookie banner fails in the layers nobody screenshots",
+        "subtitle": "Pre-ticked toggles, a hidden Reject and an \"essential\" bucket nobody can defend, under EU law and India's DPDP Act",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 67,
         "date": "2026-12-22",
@@ -2012,22 +2019,15 @@
         "title": "Evidence that collects itself: prove the system, not the screenshot",
         "subtitle": "NIST's six-field record, the US court test for a system-generated record, and the pointer, hash and retention clock that show where the original lives",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 61,
-        "date": "2026-12-17",
-        "title": "Your email agent's \"ReadWrite\" includes delete: least privilege for AI agents",
-        "subtitle": "Read the verbs behind every grant, give the agent its own name, and bind each approval to the exact action",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 463722675125,
-    "sessions": 24661,
-    "messages": 3212373,
-    "avg_30d": 3829265629,
-    "as_of": "2026-12-23 06:04 IST",
+    "tokens": 464134614668,
+    "sessions": 24687,
+    "messages": 3215450,
+    "avg_30d": 3832300708,
+    "as_of": "2026-12-23 08:06 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
