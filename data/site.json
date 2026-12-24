@@ -2023,11 +2023,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 483400449087,
-    "sessions": 26645,
-    "messages": 3368020,
-    "avg_30d": 4253661231,
-    "as_of": "2026-12-25 00:15 IST",
+    "tokens": 486642645723,
+    "sessions": 26795,
+    "messages": 3385401,
+    "avg_30d": 4336835836,
+    "as_of": "2026-12-25 04:09 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3265,7 +3265,7 @@
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
-        "views": 228
+        "views": 227
       },
       {
         "id": "jJhbZxygi1Q",
@@ -3285,7 +3285,7 @@
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2591
+        "views": 2592
       },
       {
         "id": "NG2w4D6VPDw",
@@ -3314,7 +3314,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-25 02:11 IST"
+    "as_of": "2026-12-25 04:14 IST"
   },
   "counts": {
     "contributions": 167,
