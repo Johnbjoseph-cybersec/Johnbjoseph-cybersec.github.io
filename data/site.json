@@ -1976,8 +1976,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 55,
+    "published": 56,
     "latest": [
+      {
+        "edition": 69,
+        "date": "2026-12-24",
+        "title": "Pre-approved is not untested, and approved is not deployed",
+        "subtitle": "What makes a standard change defensible, what an emergency change still owes, and the last link in the trail",
+        "url": "https://www.linkedin.com/pulse/pre-approved-untested-approved-deployed-john-bommeraveni-joseph-up6zc"
+      },
       {
         "edition": 68,
         "date": "2026-12-23",
@@ -2012,22 +2019,15 @@
         "title": "Hidden instructions in the files your AI reads, and why a filter alone is not enough",
         "subtitle": "Where indirect prompt injection hides (email, documents, web pages), why probabilistic filters miss it, and the one design question that stops a read from becoming an action",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 62,
-        "date": "2026-12-18",
-        "title": "Evidence that collects itself: prove the system, not the screenshot",
-        "subtitle": "NIST's six-field record, the US court test for a system-generated record, and the pointer, hash and retention clock that show where the original lives",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 468292631757,
-    "sessions": 25521,
-    "messages": 3257828,
-    "avg_30d": 3854162806,
-    "as_of": "2026-12-24 06:04 IST",
+    "tokens": 470543587185,
+    "sessions": 25917,
+    "messages": 3275839,
+    "avg_30d": 3907659875,
+    "as_of": "2026-12-24 10:07 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
