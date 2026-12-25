@@ -2023,11 +2023,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 493727947981,
-    "sessions": 27242,
-    "messages": 3435924,
-    "avg_30d": 4536034249,
-    "as_of": "2026-12-26 00:08 IST",
+    "tokens": 494561844040,
+    "sessions": 27265,
+    "messages": 3440654,
+    "avg_30d": 4550692572,
+    "as_of": "2026-12-26 02:10 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3314,7 +3314,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-26 00:42 IST"
+    "as_of": "2026-12-26 02:43 IST"
   },
   "counts": {
     "contributions": 167,
