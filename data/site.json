@@ -1983,7 +1983,7 @@
         "date": "2026-12-25",
         "title": "NIST's draft AI control overlays: the controls you already map, tailored for your models",
         "subtitle": "Why \"super intelligence\" means your CV screener, the five artefacts an overlay leaves behind, and what it doesn't cover",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+        "url": "https://www.linkedin.com/pulse/nists-draft-ai-control-overlays-controls-you-already-map-joseph-go90f"
       },
       {
         "edition": 69,
@@ -2023,11 +2023,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 489081282794,
-    "sessions": 26949,
-    "messages": 3403694,
-    "avg_30d": 4392082508,
-    "as_of": "2026-12-25 08:13 IST",
+    "tokens": 490574142576,
+    "sessions": 27130,
+    "messages": 3415793,
+    "avg_30d": 4428224876,
+    "as_of": "2026-12-25 10:16 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
