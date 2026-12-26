@@ -2025,9 +2025,9 @@
   "mindledger": {
     "tokens": 495553077662,
     "sessions": 27359,
-    "messages": 3446460,
-    "avg_30d": 4553750030,
-    "as_of": "2026-12-26 10:12 IST",
+    "messages": 3446462,
+    "avg_30d": 4541580516,
+    "as_of": "2026-12-26 12:11 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
