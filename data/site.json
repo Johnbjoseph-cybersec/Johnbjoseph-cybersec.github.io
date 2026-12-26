@@ -2026,8 +2026,8 @@
     "tokens": 495553077662,
     "sessions": 27360,
     "messages": 3446464,
-    "avg_30d": 4695162132,
-    "as_of": "2026-12-26 18:05 IST",
+    "avg_30d": 4681938478,
+    "as_of": "2026-12-26 20:06 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3303,7 +3303,7 @@
         "id": "4ftBGaUufA8",
         "title": "I Built the ISO 27001 Practical Course, I Wish Existed",
         "date": "2026-05-19",
-        "views": 1176
+        "views": 1178
       },
       {
         "id": "_8DzH-mjYug",
@@ -3314,7 +3314,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-26 19:15 IST"
+    "as_of": "2026-12-26 21:19 IST"
   },
   "counts": {
     "contributions": 167,
