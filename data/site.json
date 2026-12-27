@@ -1976,8 +1976,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 58,
+    "published": 59,
     "latest": [
+      {
+        "edition": 72,
+        "date": "2026-12-27",
+        "title": "The High Court said publishing AI guidance isn't enough. Write the policy that is",
+        "subtitle": "The enforcement levers behind an AI policy, the data rule that fits in one line, and why human review means the person who signs",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 71,
         "date": "2026-12-26",
@@ -2012,22 +2019,15 @@
         "title": "Supplier risk without the 300-question questionnaire: five questions and their proof",
         "subtitle": "Tier suppliers by the duty they hold, ask five questions with a document behind each, and accept records, not replies",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 66,
-        "date": "2026-12-21",
-        "title": "Plant asset inventory: listen first, then fill the columns no scanner can",
-        "subtitle": "Why passive discovery comes first, the fields that decide whether an advisory applies, and who signs off owner and safety",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 495553077662,
-    "sessions": 27360,
-    "messages": 3446464,
-    "avg_30d": 4643139376,
-    "as_of": "2026-12-27 02:05 IST",
+    "tokens": 496927385843,
+    "sessions": 27604,
+    "messages": 3457097,
+    "avg_30d": 4646774293,
+    "as_of": "2026-12-27 08:37 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
