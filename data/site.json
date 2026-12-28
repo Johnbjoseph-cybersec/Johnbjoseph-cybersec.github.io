@@ -31,6 +31,17 @@
   },
   "contributions": [
     {
+      "id": "oc-152",
+      "project": "oc",
+      "org": "only-cli",
+      "area": "AI security",
+      "title": "Proposed the fix for CVE-2026-160638: oc sends a cookie back only to the host that set it, with two tests",
+      "url": "https://github.com/only-cli/oc/pull/152",
+      "date": "2026-12-28",
+      "status": "proposed",
+      "landed": false
+    },
+    {
       "id": "smolagents-3477",
       "project": "smolagents",
       "org": "huggingface",
@@ -1813,6 +1824,19 @@
       "landed": true
     },
     {
+      "id": "oc-GHSA-h7ww-rm7j-xfmc",
+      "project": "oc",
+      "org": "only-cli",
+      "area": "AI security",
+      "title": "Reported CVE-2026-160638 (Low): the oc AI-agent web CLI sent a site's session cookie to its subdomains",
+      "url": "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc",
+      "date": "2026-11-11",
+      "status": "accepted",
+      "status_changed": "2026-11-18",
+      "note": "Advisory published by the maintainer 2026-11-18, John credited as reporter. CVE published 2026-12-27 by VulnCheck, John credited as finder. No fixed release yet.",
+      "landed": true
+    },
+    {
       "id": "grc-skills-62",
       "project": "Claude Skills for GRC",
       "org": "Sushegaad",
@@ -2023,11 +2047,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 504453894530,
-    "sessions": 28689,
-    "messages": 3533409,
-    "avg_30d": 5008131094,
-    "as_of": "2026-12-28 08:06 IST",
+    "tokens": 505089222454,
+    "sessions": 28987,
+    "messages": 3545713,
+    "avg_30d": 5015778662,
+    "as_of": "2026-12-28 10:04 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -2694,6 +2718,36 @@
         "date": "2026-11-14"
       },
       {
+        "key": "only-cli",
+        "name": "oc",
+        "sub": "by only-cli on GitHub",
+        "logo": "assets/home/img/achievements/org-only-cli.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "Fixed site-verb lookup in the oc AI-agent web CLI so inherited object names get the proper usage message, with a test",
+            "url": "https://github.com/only-cli/oc/pull/137",
+            "date": "2026-11-13",
+            "kind": "merged",
+            "project": "oc"
+          },
+          {
+            "title": "Reported CVE-2026-160638 (Low): the oc AI-agent web CLI sent a site's session cookie to its subdomains",
+            "url": "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc",
+            "date": "2026-11-11",
+            "kind": "accepted",
+            "project": "oc"
+          }
+        ],
+        "merged": 1,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-11-13"
+      },
+      {
         "key": "cdxgen",
         "name": "OWASP cdxgen",
         "sub": "github.com/cdxgen",
@@ -3031,28 +3085,6 @@
         "date": "2026-11-13"
       },
       {
-        "key": "only-cli",
-        "name": "oc",
-        "sub": "by only-cli on GitHub",
-        "logo": "assets/home/img/achievements/org-only-cli.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed site-verb lookup in the oc AI-agent web CLI so inherited object names get the proper usage message, with a test",
-            "url": "https://github.com/only-cli/oc/pull/137",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "oc"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-13"
-      },
-      {
         "key": "taylorwilsdon",
         "name": "google_workspace_mcp",
         "sub": "by taylorwilsdon on GitHub",
@@ -3317,13 +3349,13 @@
     "as_of": "2026-12-28 09:43 IST"
   },
   "counts": {
-    "contributions": 167,
-    "accepted": 67,
+    "contributions": 169,
+    "accepted": 68,
     "merged": 52,
-    "issues_accepted": 15,
+    "issues_accepted": 16,
     "recognised": 1,
     "projects": 117,
-    "in_review": 99,
+    "in_review": 100,
     "organisations": 42
   },
   "updated": "2026-12-28"
