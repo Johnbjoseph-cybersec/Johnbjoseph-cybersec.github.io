@@ -28,6 +28,10 @@ This file lists the pages on this site and the public records behind it.
 
 - [GRC Practice Lab](https://grclab.purplecop.io/): a GRC learning platform with hands-on practice
 
+## Security advisories
+
+- [CVE-2026-160638](https://www.cve.org/CVERecord?id=CVE-2026-160638): session cookie disclosure in oc (only-cli/oc) through 0.5.10, severity Low. John B Joseph is credited as finder. Published by VulnCheck on 27 December 2026. Maintainer advisory: [GHSA-h7ww-rm7j-xfmc](https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc)
+
 ## Merged open-source pull requests (author: Johnbjoseph-cybersec)
 
 - [sbom-tool/sbom-tools #450](https://github.com/sbom-tool/sbom-tools/pull/450): docs(standards): confirm EU AI Act Annex IV against the Official Journal text (merged 2026-11-06)

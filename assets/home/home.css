@@ -1006,3 +1006,12 @@ body { background: var(--bg); }
 .book__groups dd { margin-top: 8px; font-size: 14.5px; line-height: 1.5; color: var(--text); }
 @media (max-width: 900px) { .book__groups { grid-template-columns: 1fr; } .book__groups > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); } }
 @media (max-width: 1020px) { .stage { margin-inline: auto; } }
+
+/* First CVE note in #open (2026-12-28) */
+.cve{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;margin:0 0 34px;padding:22px 26px;background:#fff;border:1px solid rgba(15,25,37,.14);border-left:4px solid #febd59;border-radius:12px;color:#0f1925;text-decoration:none}
+.cve__id i{display:block;font-style:normal;font-size:13px;color:#7a5300;margin-bottom:4px}
+.cve__id b{font-size:21px;font-weight:600;white-space:nowrap}
+.cve__t{font-size:16px;line-height:1.55;color:#3a4552}
+.cve__go{font-size:15px;font-weight:600;white-space:nowrap;text-decoration:underline;text-decoration-color:#febd59;text-decoration-thickness:2px;text-underline-offset:5px}
+.cve:hover,.cve:focus-visible{border-color:#0f1925;border-left-color:#febd59}
+@media (max-width:900px){.cve{grid-template-columns:1fr;gap:12px;padding:20px}}

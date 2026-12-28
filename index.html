@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;650;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/home/home.css?v=202612190359">
+  <link rel="stylesheet" href="assets/home/home.css?v=202612281117cve">
   <script>document.documentElement.className += ' js';</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
@@ -226,6 +226,12 @@
         <div class="score__bar" aria-hidden="true"><i id="openBar" style="--p:0.401"></i></div>
         <p class="score__src">Status is taken from each public thread</p>
       </div>
+      <!-- First CVE (John, 2026-12-28). Source: cve.org record, credits John B Joseph as finder -->
+      <a class="cve" id="cve" href="https://www.cve.org/CVERecord?id=CVE-2026-160638">
+        <span class="cve__id"><i>First published CVE</i><b>CVE-2026-160638</b></span>
+        <span class="cve__t">I found a session cookie bug in oc, an open-source command-line web tool for AI agents. It could send a site's cookie to that site's subdomains. I reported it privately, and VulnCheck published the CVE on 27 December 2026, rated Low.</span>
+        <span class="cve__go">Read the record</span>
+      </a>
       <div class="tabs" role="tablist" aria-label="In the open">
         <button class="tab is-on" type="button" role="tab" id="t-ach" aria-controls="achievements" aria-selected="true">Accepted work<i>merged, accepted, recognised</i></button>
         <button class="tab" type="button" role="tab" id="t-ledger" aria-controls="ledgerPanel" aria-selected="false" tabindex="-1">Every contribution<i>newest first</i></button>
@@ -540,7 +546,7 @@
 <script src="vendor/gsap/ScrollTrigger.min.js"></script>
 <script src="vendor/gsap/SplitText.min.js"></script>
 <script src="vendor/lenis/lenis.min.js"></script>
-<script src="assets/home/home.js?v=202612190359"></script>
+<script src="assets/home/home.js?v=202612281117"></script>
 <script src="assets/home/motion.js?v=202612190500"></script>
 </body>
 </html>
