@@ -1976,8 +1976,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 59,
+    "published": 60,
     "latest": [
+      {
+        "edition": 73,
+        "date": "2026-12-28",
+        "title": "Can't reboot the industrial system? That changes how you patch, not whether",
+        "subtitle": "Urgency and difficulty are separate scores, the maintenance window is a plan, and an end-of-life product still needs someone to sign",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 72,
         "date": "2026-12-27",
@@ -2012,22 +2019,15 @@
         "title": "Your cookie banner fails in the layers nobody screenshots",
         "subtitle": "Pre-ticked toggles, a hidden Reject and an \"essential\" bucket nobody can defend, under EU law and India's DPDP Act",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 67,
-        "date": "2026-12-22",
-        "title": "Supplier risk without the 300-question questionnaire: five questions and their proof",
-        "subtitle": "Tier suppliers by the duty they hold, ask five questions with a document behind each, and accept records, not replies",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 503723851350,
-    "sessions": 28425,
-    "messages": 3520630,
-    "avg_30d": 4997321118,
-    "as_of": "2026-12-28 06:07 IST",
+    "tokens": 504453894530,
+    "sessions": 28689,
+    "messages": 3533409,
+    "avg_30d": 5008131094,
+    "as_of": "2026-12-28 08:06 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3314,7 +3314,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-28 07:25 IST"
+    "as_of": "2026-12-28 09:43 IST"
   },
   "counts": {
     "contributions": 167,
