@@ -2047,11 +2047,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 509545814091,
-    "sessions": 29956,
-    "messages": 3605310,
-    "avg_30d": 4997050029,
-    "as_of": "2026-12-29 10:07 IST",
+    "tokens": 510246186211,
+    "sessions": 29983,
+    "messages": 3608975,
+    "avg_30d": 5006588329,
+    "as_of": "2026-12-29 12:05 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3311,7 +3311,7 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2700
+        "views": 2701
       },
       {
         "id": "BGTiXGaMhLU",
@@ -3346,7 +3346,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-29 12:00 IST"
+    "as_of": "2026-12-29 13:55 IST"
   },
   "counts": {
     "contributions": 169,
