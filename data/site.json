@@ -2047,11 +2047,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 509130456398,
-    "sessions": 29850,
-    "messages": 3599944,
-    "avg_30d": 4997313905,
-    "as_of": "2026-12-29 08:05 IST",
+    "tokens": 509545814091,
+    "sessions": 29956,
+    "messages": 3605310,
+    "avg_30d": 4997050029,
+    "as_of": "2026-12-29 10:07 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3311,13 +3311,13 @@
         "id": "VsZ54SHovJU",
         "title": "How to Build a Practical GRC Program from Scratch | With Moses Omolaiye (Founder, MitigateIT)",
         "date": "2026-02-21",
-        "views": 2695
+        "views": 2700
       },
       {
         "id": "BGTiXGaMhLU",
         "title": "I Built a FREE GRC Practice Lab… You Won’t Believe What Happened Next...",
         "date": "2026-02-13",
-        "views": 2612
+        "views": 2614
       },
       {
         "id": "NG2w4D6VPDw",
@@ -3329,7 +3329,7 @@
         "id": "yo4xZccg940",
         "title": "Why GRC Jobs Are Recession-Proof (Even During Layoffs)",
         "date": "2025-12-19",
-        "views": 1488
+        "views": 1489
       },
       {
         "id": "4ftBGaUufA8",
@@ -3346,7 +3346,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-29 10:00 IST"
+    "as_of": "2026-12-29 12:00 IST"
   },
   "counts": {
     "contributions": 169,
