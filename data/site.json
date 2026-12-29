@@ -2000,8 +2000,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 60,
+    "published": 61,
     "latest": [
+      {
+        "edition": 74,
+        "date": "2026-12-29",
+        "title": "Mistral AI confirms intruders reached Vibe agent sandboxes created 3-4 November",
+        "subtitle": "Customers are told to revoke and replace any secret stored there. Plus Vodafone UK, SUEZ water portals, BOAD ransomware and the week's patches",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 73,
         "date": "2026-12-28",
@@ -2036,22 +2043,15 @@
         "title": "Pre-approved is not untested, and approved is not deployed",
         "subtitle": "What makes a standard change defensible, what an emergency change still owes, and the last link in the trail",
         "url": "https://www.linkedin.com/pulse/pre-approved-untested-approved-deployed-john-bommeraveni-joseph-up6zc"
-      },
-      {
-        "edition": 68,
-        "date": "2026-12-23",
-        "title": "Your cookie banner fails in the layers nobody screenshots",
-        "subtitle": "Pre-ticked toggles, a hidden Reject and an \"essential\" bucket nobody can defend, under EU law and India's DPDP Act",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
   },
   "mindledger": {
-    "tokens": 508860603754,
-    "sessions": 29586,
-    "messages": 3592942,
-    "avg_30d": 5002160306,
-    "as_of": "2026-12-29 06:05 IST",
+    "tokens": 509130456398,
+    "sessions": 29850,
+    "messages": 3599944,
+    "avg_30d": 4997313905,
+    "as_of": "2026-12-29 08:05 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3346,7 +3346,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-29 07:51 IST"
+    "as_of": "2026-12-29 10:00 IST"
   },
   "counts": {
     "contributions": 169,
