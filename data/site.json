@@ -2000,8 +2000,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 61,
+    "published": 62,
     "latest": [
+      {
+        "edition": 75,
+        "date": "2026-12-30",
+        "title": "A tabletop can't tell you your recovery time. Pick the test by its question",
+        "subtitle": "Match each continuity event to what it can prove, test the backup with the input that killed the primary, and write down the time you actually got",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 74,
         "date": "2026-12-29",
@@ -2036,22 +2043,15 @@
         "title": "NIST's draft AI control overlays: the controls you already map, tailored for your models",
         "subtitle": "Why \"super intelligence\" means your CV screener, the five artefacts an overlay leaves behind, and what it doesn't cover",
         "url": "https://www.linkedin.com/pulse/nists-draft-ai-control-overlays-controls-you-already-map-joseph-go90f"
-      },
-      {
-        "edition": 69,
-        "date": "2026-12-24",
-        "title": "Pre-approved is not untested, and approved is not deployed",
-        "subtitle": "What makes a standard change defensible, what an emergency change still owes, and the last link in the trail",
-        "url": "https://www.linkedin.com/pulse/pre-approved-untested-approved-deployed-john-bommeraveni-joseph-up6zc"
       }
     ]
   },
   "mindledger": {
-    "tokens": 511390528100,
-    "sessions": 30172,
-    "messages": 3622619,
-    "avg_30d": 4969607498,
-    "as_of": "2026-12-30 06:04 IST",
+    "tokens": 511634657441,
+    "sessions": 30514,
+    "messages": 3630515,
+    "avg_30d": 5125337330,
+    "as_of": "2026-12-30 10:05 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
