@@ -2047,11 +2047,11 @@
     ]
   },
   "mindledger": {
-    "tokens": 511641760894,
-    "sessions": 30524,
-    "messages": 3630663,
-    "avg_30d": 5111494479,
-    "as_of": "2026-12-30 12:04 IST",
+    "tokens": 511676962931,
+    "sessions": 30542,
+    "messages": 3631351,
+    "avg_30d": 5098541545,
+    "as_of": "2026-12-30 14:04 IST",
     "source": "My token ledger, synced every 2 hours"
   },
   "projects": [
@@ -3288,22 +3288,22 @@
     "url": "https://www.youtube.com/@GRCMadeSimple",
     "latest": [
       {
+        "id": "OrT_jrdzlv8",
+        "title": "Nobody Builds Alone | Thank You, 2026",
+        "date": "2026-12-30",
+        "views": 5
+      },
+      {
         "id": "4errQPTkgDA",
         "title": "ISO 27090 Explained: The 9 Ways Attackers Target Your AI",
         "date": "2026-10-26",
-        "views": 284
+        "views": 285
       },
       {
         "id": "K5dwdPedoMA",
         "title": "WHEN AI GOES WRONG, WHO'S RESPONSIBLE? | Deepika Sharma | GCS Unplugged Ep 01",
         "date": "2026-10-16",
         "views": 227
-      },
-      {
-        "id": "jJhbZxygi1Q",
-        "title": "CSAT Nigeria: Know Your Gap Before the CBN Does | MitigateIT × Purplecop Security",
-        "date": "2026-09-28",
-        "views": 153
       }
     ],
     "top": [
@@ -3346,7 +3346,7 @@
     ],
     "feed_n": 15,
     "source": "YouTube channel feed, views as YouTube reports them",
-    "as_of": "2026-12-30 07:59 IST"
+    "as_of": "2026-12-30 14:07 IST"
   },
   "counts": {
     "contributions": 169,
