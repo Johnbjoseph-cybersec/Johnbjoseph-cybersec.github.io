@@ -34,8 +34,8 @@
       "id": "microsoft-PyRIT-5364",
       "project": "PyRIT",
       "org": "microsoft",
-      "area": "",
-      "title": "FEAT: Add RomanizedHindiConverter for Devanagari to chat-style romanized Hindi",
+      "area": "AI security",
+      "title": "Added a converter that turns Hindi script into the Hindi people type in chat, for AI red teaming",
       "url": "https://github.com/microsoft/PyRIT/pull/5364",
       "date": "2026-12-31",
       "status": "merged",
@@ -57,8 +57,8 @@
       "id": "mlflow-mlflow-28970",
       "project": "mlflow",
       "org": "mlflow",
-      "area": "",
-      "title": "Add opt-in `in_aadhaar` and `in_pan` types to `PIIDetection`",
+      "area": "AI security",
+      "title": "Added opt-in Aadhaar and PAN checks to the PIIDetection scorer",
       "url": "https://github.com/mlflow/mlflow/pull/28970",
       "date": "2026-12-25",
       "status": "merged",
@@ -2355,7 +2355,7 @@
         ],
         "items": [
           {
-            "title": "FEAT: Add RomanizedHindiConverter for Devanagari to chat-style romanized Hindi",
+            "title": "Added a converter that turns Hindi script into the Hindi people type in chat, for AI red teaming",
             "url": "https://github.com/microsoft/PyRIT/pull/5364",
             "date": "2026-12-31",
             "kind": "merged",
@@ -2465,7 +2465,7 @@
         ],
         "items": [
           {
-            "title": "Add opt-in `in_aadhaar` and `in_pan` types to `PIIDetection`",
+            "title": "Added opt-in Aadhaar and PAN checks to the PIIDetection scorer",
             "url": "https://github.com/mlflow/mlflow/pull/28970",
             "date": "2026-12-25",
             "kind": "merged",
