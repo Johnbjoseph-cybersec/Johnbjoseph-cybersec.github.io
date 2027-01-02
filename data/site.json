@@ -66,6 +66,104 @@
       "landed": true
     },
     {
+      "id": "liboqs-2706",
+      "project": "liboqs",
+      "org": "open-quantum-safe",
+      "area": "Post-quantum cryptography",
+      "title": "Restored NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
+      "url": "https://github.com/open-quantum-safe/liboqs/pull/2706",
+      "date": "2026-12-22",
+      "status": "merged",
+      "status_changed": "2026-12-22",
+      "landed": true
+    },
+    {
+      "id": "liboqs-2707",
+      "project": "liboqs",
+      "org": "open-quantum-safe",
+      "area": "Post-quantum cryptography",
+      "title": "Fixed liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
+      "url": "https://github.com/open-quantum-safe/liboqs/pull/2707",
+      "date": "2026-12-22",
+      "status": "merged",
+      "status_changed": "2026-12-22",
+      "landed": true
+    },
+    {
+      "id": "PeakCut-151",
+      "project": "PeakCut",
+      "org": "haziqahmedqasmi",
+      "area": "Developer tooling",
+      "title": "Live verdict line: a check skipped because the AI is busy reads \"Skipped: AI busy",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/151",
+      "date": "2026-12-22",
+      "status": "merged",
+      "status_changed": "2026-12-22",
+      "landed": true
+    },
+    {
+      "id": "obscura-1530",
+      "project": "obscura",
+      "org": "h4ckf0r0day",
+      "area": "Developer tooling",
+      "title": "Reported that changing an element's opacity or colour in Obscura's renderer forces a full page relayout on the next size read, while a transform change does not",
+      "url": "https://github.com/h4ckf0r0day/obscura/issues/1530",
+      "date": "2026-12-20",
+      "status": "accepted",
+      "area_was": "AI governance",
+      "title_raw": "perf(render): opacity and color inline style writes force a full relayout on the next read, transform writes do not",
+      "status_changed": "2026-12-20",
+      "landed": true
+    },
+    {
+      "id": "mastra-33650",
+      "project": "mastra",
+      "org": "mastra-ai",
+      "area": "Developer tooling",
+      "title": "[BUG] PIIDetector streams custom detectionTypes (e.g. 'aadhaar') unredacted; redact/block only act after the stream ends",
+      "url": "https://github.com/mastra-ai/mastra/issues/33650",
+      "date": "2026-12-20",
+      "status": "accepted",
+      "status_changed": "2026-12-20",
+      "landed": true
+    },
+    {
+      "id": "PyRIT-5174",
+      "project": "PyRIT",
+      "org": "microsoft",
+      "area": "AI security",
+      "title": "FEAT: RomanizedHindiConverter - Devanagari Hindi to chat-style romanized Hindi",
+      "url": "https://github.com/microsoft/PyRIT/issues/5174",
+      "date": "2026-12-19",
+      "status": "accepted",
+      "status_changed": "2026-12-19",
+      "landed": true
+    },
+    {
+      "id": "wg-readiness-tracking-81",
+      "project": "wg-readiness-tracking",
+      "org": "PQCA",
+      "area": "PQC readiness tracking",
+      "title": "Fixed broken source links in the PQCA PQC readiness tracker",
+      "url": "https://github.com/PQCA/wg-readiness-tracking/pull/81",
+      "date": "2026-12-18",
+      "status": "merged",
+      "status_changed": "2026-12-18",
+      "landed": true
+    },
+    {
+      "id": "ntopng-11442",
+      "project": "ntopng",
+      "org": "ntop",
+      "area": "OT / industrial protocol monitoring (rogue OT server detection)",
+      "title": "Unexpected (Rogue) OT Server never fires for IEC 60870-5-104 or DNP3, which ntopng already detects",
+      "url": "https://github.com/ntop/ntopng/issues/11442",
+      "date": "2026-12-17",
+      "status": "accepted",
+      "status_changed": "2026-12-17",
+      "landed": true
+    },
+    {
       "id": "smolagents-3477",
       "project": "smolagents",
       "org": "huggingface",
@@ -111,18 +209,6 @@
       "landed": true
     },
     {
-      "id": "mastra-33650",
-      "project": "mastra",
-      "org": "mastra-ai",
-      "area": "Developer tooling",
-      "title": "[BUG] PIIDetector streams custom detectionTypes (e.g. 'aadhaar') unredacted; redact/block only act after the stream ends",
-      "url": "https://github.com/mastra-ai/mastra/issues/33650",
-      "date": "2026-12-16",
-      "status": "accepted",
-      "status_changed": "2026-12-20",
-      "landed": true
-    },
-    {
       "id": "ApplicationInspector-671",
       "project": "ApplicationInspector",
       "org": "microsoft",
@@ -132,18 +218,6 @@
       "date": "2026-12-16",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "ntopng-11442",
-      "project": "ntopng",
-      "org": "ntop",
-      "area": "OT / industrial protocol monitoring (rogue OT server detection)",
-      "title": "Unexpected (Rogue) OT Server never fires for IEC 60870-5-104 or DNP3, which ntopng already detects",
-      "url": "https://github.com/ntop/ntopng/issues/11442",
-      "date": "2026-12-16",
-      "status": "accepted",
-      "status_changed": "2026-12-17",
-      "landed": true
     },
     {
       "id": "mlflow-28956",
@@ -181,15 +255,27 @@
       "landed": true
     },
     {
-      "id": "wg-readiness-tracking-81",
-      "project": "wg-readiness-tracking",
-      "org": "PQCA",
-      "area": "PQC readiness tracking",
-      "title": "Fixed broken source links in the PQCA PQC readiness tracker",
-      "url": "https://github.com/PQCA/wg-readiness-tracking/pull/81",
-      "date": "2026-12-16",
+      "id": "ai-atlas-nexus-356",
+      "project": "ai-atlas-nexus",
+      "org": "IBM",
+      "area": "AI governance",
+      "title": "Added India's national AI principles (the seven sutras of MeitY's India AI Governance Guidelines) to IBM's AI Atlas Nexus knowledge graph, next to RBI FREE-AI, OECD, UN and Australia",
+      "url": "https://github.com/IBM/ai-atlas-nexus/pull/356",
+      "date": "2026-12-14",
       "status": "merged",
-      "status_changed": "2026-12-18",
+      "status_changed": "2026-12-14",
+      "landed": true
+    },
+    {
+      "id": "awesome-claude-code-subagents-344",
+      "project": "awesome-claude-code-subagents",
+      "org": "VoltAgent",
+      "area": "Security compliance",
+      "title": "Corrected the CCPA business thresholds in VoltAgent's GDPR/CCPA compliance subagent against Cal. Civ. Code 1798.140(d)(1)",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/pull/344",
+      "date": "2026-12-13",
+      "status": "merged",
+      "status_changed": "2026-12-13",
       "landed": true
     },
     {
@@ -224,18 +310,6 @@
       "date": "2026-12-13",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "PyRIT-5174",
-      "project": "PyRIT",
-      "org": "microsoft",
-      "area": "AI security",
-      "title": "FEAT: RomanizedHindiConverter - Devanagari Hindi to chat-style romanized Hindi",
-      "url": "https://github.com/microsoft/PyRIT/issues/5174",
-      "date": "2026-12-13",
-      "status": "accepted",
-      "status_changed": "2026-12-19",
-      "landed": true
     },
     {
       "id": "agent-framework-10681",
@@ -304,18 +378,6 @@
       "landed": false
     },
     {
-      "id": "ai-atlas-nexus-356",
-      "project": "ai-atlas-nexus",
-      "org": "IBM",
-      "area": "AI governance",
-      "title": "Added India's national AI principles (the seven sutras of MeitY's India AI Governance Guidelines) to IBM's AI Atlas Nexus knowledge graph, next to RBI FREE-AI, OECD, UN and Australia",
-      "url": "https://github.com/IBM/ai-atlas-nexus/pull/356",
-      "date": "2026-12-13",
-      "status": "merged",
-      "status_changed": "2026-12-14",
-      "landed": true
-    },
-    {
       "id": "specification-1271",
       "project": "specification",
       "org": "CycloneDX",
@@ -336,6 +398,18 @@
       "date": "2026-12-13",
       "status": "proposed",
       "landed": false
+    },
+    {
+      "id": "trivy-11635",
+      "project": "trivy",
+      "org": "aquasecurity",
+      "area": "Post-quantum",
+      "title": "Added ML-KEM, SLH-DSA and HashSLH-DSA (FIPS 203/205) to Trivy's cryptographic asset catalog, as agreed with the maintainers",
+      "url": "https://github.com/aquasecurity/trivy/pull/11635",
+      "date": "2026-12-09",
+      "status": "merged",
+      "status_changed": "2026-12-09",
+      "landed": true
     },
     {
       "id": "AI-Infra-Guard-873",
@@ -371,18 +445,6 @@
       "landed": false
     },
     {
-      "id": "PeakCut-151",
-      "project": "PeakCut",
-      "org": "haziqahmedqasmi",
-      "area": "Developer tooling",
-      "title": "Live verdict line: a check skipped because the AI is busy reads \"Skipped: AI busy",
-      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/151",
-      "date": "2026-12-08",
-      "status": "merged",
-      "status_changed": "2026-12-22",
-      "landed": true
-    },
-    {
       "id": "nuclei-templates-18298",
       "project": "nuclei-templates",
       "org": "projectdiscovery",
@@ -405,15 +467,40 @@
       "landed": false
     },
     {
-      "id": "webhook-777",
-      "project": "webhook",
-      "org": "adnanh",
-      "area": "PQC / TLS",
-      "title": "Turned on hybrid post-quantum key exchange (X25519MLKEM768) in webhook's HTTPS mode, which had pinned classical NIST curves and rejected PQ and X25519 clients",
-      "url": "https://github.com/adnanh/webhook/pull/777",
-      "date": "2026-12-03",
-      "status": "proposed",
-      "landed": false
+      "id": "w3c-vc-data-integrity-340",
+      "project": "vc-data-integrity",
+      "org": "w3c",
+      "area": "Post-quantum cryptography",
+      "title": "Added threat T6 (hardware key stores limited to classical cryptosuites, post-quantum migration) to the W3C VC Data Integrity threat model, at the editor's request (#340)",
+      "url": "https://github.com/w3c/vc-data-integrity/pull/382",
+      "date": "2026-12-05",
+      "status": "merged",
+      "status_changed": "2026-12-05",
+      "landed": true
+    },
+    {
+      "id": "PeakCut-136",
+      "project": "PeakCut",
+      "org": "haziqahmedqasmi",
+      "area": "AI clipping tool (live streams)",
+      "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
+      "date": "2026-12-05",
+      "status": "merged",
+      "status_changed": "2026-12-05",
+      "landed": true
+    },
+    {
+      "id": "PeakCut-137",
+      "project": "PeakCut",
+      "org": "haziqahmedqasmi",
+      "area": "AI clipping tool (local AI, Ollama)",
+      "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
+      "date": "2026-12-05",
+      "status": "merged",
+      "status_changed": "2026-12-05",
+      "landed": true
     },
     {
       "id": "specification-1263",
@@ -422,7 +509,7 @@
       "area": "Developer tooling",
       "title": "[FEATURE]: Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
       "url": "https://github.com/CycloneDX/specification/issues/1263",
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "status": "accepted",
       "status_changed": "2026-12-04",
       "landed": true
@@ -434,9 +521,106 @@
       "area": "Developer tooling",
       "title": "Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
       "url": "https://github.com/CycloneDX/specification/pull/1264",
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "status": "merged",
       "status_changed": "2026-12-04",
+      "landed": true
+    },
+    {
+      "id": "specification-1214",
+      "project": "specification",
+      "org": "CycloneDX",
+      "area": "Post-quantum",
+      "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
+      "url": "https://github.com/CycloneDX/specification/issues/1214",
+      "date": "2026-12-03",
+      "status": "accepted",
+      "status_changed": "2026-12-03",
+      "landed": true
+    },
+    {
+      "id": "webhook-777",
+      "project": "webhook",
+      "org": "adnanh",
+      "area": "PQC / TLS",
+      "title": "Turned on hybrid post-quantum key exchange (X25519MLKEM768) in webhook's HTTPS mode, which had pinned classical NIST curves and rejected PQ and X25519 clients",
+      "url": "https://github.com/adnanh/webhook/pull/777",
+      "date": "2026-12-03",
+      "status": "proposed",
+      "landed": false
+    },
+    {
+      "id": "awesome-copilot-6451",
+      "project": "awesome-copilot",
+      "org": "github",
+      "area": "AI security",
+      "title": "Corrected GitHub awesome-copilot's OWASP agent compliance skill to the published OWASP Top 10 for Agentic Applications 2026",
+      "url": "https://github.com/github/awesome-copilot/pull/6451",
+      "date": "2026-12-01",
+      "status": "merged",
+      "status_changed": "2026-12-01",
+      "landed": true
+    },
+    {
+      "id": "zeek-6128",
+      "project": "zeek",
+      "org": "zeek",
+      "area": "OT security",
+      "title": "Fixed Zeek's DNP3 analyzer so device attributes (configuration ID, position, operator and owner names) reach scripts instead of silently corrupting the rest of the response",
+      "url": "https://github.com/zeek/zeek/pull/6128",
+      "date": "2026-12-01",
+      "status": "merged",
+      "status_changed": "2026-12-01",
+      "landed": true
+    },
+    {
+      "id": "cybernetic-agent-governance-engine-962",
+      "project": "cybernetic-agent-governance-engine",
+      "org": "google",
+      "area": "AI governance",
+      "title": "Fixed IBAN redaction in Google's CAGE agent-governance engine so bank account numbers written in print form no longer reach the audit ledger unredacted",
+      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/962",
+      "date": "2026-12-01",
+      "status": "merged",
+      "status_changed": "2026-12-01",
+      "landed": true
+    },
+    {
+      "id": "google-adk-python-8237",
+      "project": "adk-python",
+      "org": "google",
+      "area": "AI agent security",
+      "title": "Stopped Google ADK's AutoTracingPlugin from writing secret_key, aws_secret_access_key and passwd argument values into OpenTelemetry spans, with a drift guard against the debug logger's redaction list",
+      "url": "https://github.com/google/adk-python/pull/8237",
+      "date": "2026-11-30",
+      "status": "merged",
+      "status_changed": "2026-11-30",
+      "note": "Merged into google/adk-python main via Google's Copybara import as commit e3dbdc1 (2026-11-24), authored by John B Joseph.",
+      "merge_commit": "https://github.com/google/adk-python/commit/e3dbdc1726bed0bfc3d2e3f335fc7c0dcdf6b9c5",
+      "landed": true
+    },
+    {
+      "id": "gosec-g402-curvepreferences",
+      "project": "gosec",
+      "org": "securego",
+      "area": "PQC / security tooling",
+      "title": "gosec G402: flag TLS CurvePreferences lists that disable Go's post-quantum key exchange (tests verified fail-before/pass-after on go1.27.4)",
+      "url": "https://github.com/securego/gosec/pull/1844",
+      "date": "2026-11-30",
+      "status": "merged",
+      "status_changed": "2026-11-30",
+      "landed": true
+    },
+    {
+      "id": "app-store-compliance-2435",
+      "project": "app-store-compliance",
+      "org": "mjmirza",
+      "area": "app store compliance tooling (Google Play target API)",
+      "title": "Fixed the App Store Compliance guard (7k stars) so a Google Play target API below the floor, set with targetSdkVersion(35), is no longer passed as clear",
+      "url": "https://github.com/mjmirza/app-store-compliance/pull/2435",
+      "date": "2026-11-30",
+      "status": "merged",
+      "status_changed": "2026-11-30",
       "landed": true
     },
     {
@@ -451,30 +635,6 @@
       "landed": false
     },
     {
-      "id": "PeakCut-136",
-      "project": "PeakCut",
-      "org": "haziqahmedqasmi",
-      "area": "AI clipping tool (live streams)",
-      "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
-      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
-      "date": "2026-11-30",
-      "status": "merged",
-      "status_changed": "2026-12-05",
-      "landed": true
-    },
-    {
-      "id": "PeakCut-137",
-      "project": "PeakCut",
-      "org": "haziqahmedqasmi",
-      "area": "AI clipping tool (local AI, Ollama)",
-      "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
-      "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
-      "date": "2026-11-30",
-      "status": "merged",
-      "status_changed": "2026-12-05",
-      "landed": true
-    },
-    {
       "id": "AI-Infra-Guard-845",
       "project": "AI-Infra-Guard",
       "org": "Tencent",
@@ -486,37 +646,13 @@
       "landed": false
     },
     {
-      "id": "app-store-compliance-2435",
-      "project": "app-store-compliance",
-      "org": "mjmirza",
-      "area": "app store compliance tooling (Google Play target API)",
-      "title": "Fixed the App Store Compliance guard (7k stars) so a Google Play target API below the floor, set with targetSdkVersion(35), is no longer passed as clear",
-      "url": "https://github.com/mjmirza/app-store-compliance/pull/2435",
-      "date": "2026-11-29",
-      "status": "merged",
-      "status_changed": "2026-11-30",
-      "landed": true
-    },
-    {
-      "id": "cybernetic-agent-governance-engine-962",
-      "project": "cybernetic-agent-governance-engine",
-      "org": "google",
-      "area": "AI governance",
-      "title": "Fixed IBAN redaction in Google's CAGE agent-governance engine so bank account numbers written in print form no longer reach the audit ledger unredacted",
-      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/962",
-      "date": "2026-11-29",
-      "status": "merged",
-      "status_changed": "2026-12-01",
-      "landed": true
-    },
-    {
       "id": "stitch-skills-115",
       "project": "stitch-skills",
       "org": "google-labs-code",
       "area": "AI agent skills",
       "title": "Fixed the React and React Native validators in Google Labs' Stitch agent skills so colors and web tags inside StyleSheet.create, map callbacks and wrapped components are checked again",
       "url": "https://github.com/google-labs-code/stitch-skills/pull/115",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "status": "merged",
       "note": "Merged by Google Labs (google-labs-code).",
       "status_changed": "2026-11-28",
@@ -529,7 +665,7 @@
       "area": "AI coding agent desktop UI (Antigravity plugin)",
       "title": "Fixed Obsidian Prism (2.2k stars, Trendshift number 1 on 2026-11-27) so a Thought Translator style preset is saved when it is clicked instead of being lost when the settings sheet closes (issue #105)",
       "url": "https://github.com/RMvdesi/obsidian-prism/pull/119",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "status": "merged",
       "note": "Integrated by the maintainer into their own commit with Co-authored-by John B Joseph and a credit in docs/CONTRIBUTORS.md (resolves their open issue #105).",
       "status_changed": "2026-11-28",
@@ -542,10 +678,22 @@
       "area": "local LLM inference",
       "title": "Reported that the openset-llm installer fails at the model graft step on machines where numpy is installed per user",
       "url": "https://github.com/opensetlabs/openset-llm/issues/77",
-      "date": "2026-11-27",
+      "date": "2026-11-28",
       "status": "accepted",
       "note": "Issue John opened; closed as completed via merged PR #78.",
       "status_changed": "2026-11-28",
+      "landed": true
+    },
+    {
+      "id": "cybernetic-agent-governance-engine-812",
+      "project": "cybernetic-agent-governance-engine",
+      "org": "google",
+      "area": "AI agent security",
+      "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
+      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
+      "date": "2026-11-27",
+      "status": "merged",
+      "status_changed": "2026-11-27",
       "landed": true
     },
     {
@@ -558,7 +706,7 @@
       "date": "2026-11-27",
       "status": "merged",
       "note": "Merged; closes issue #77.",
-      "status_changed": "2026-11-28",
+      "status_changed": "2026-11-27",
       "landed": true
     },
     {
@@ -573,6 +721,42 @@
       "landed": false
     },
     {
+      "id": "google_workspace_mcp-1390",
+      "project": "google_workspace_mcp",
+      "org": "taylorwilsdon",
+      "area": "AI security",
+      "title": "Closed a credential-file gap in the Google Workspace MCP server: Docker registry credentials (.docker/config.json) were never blocked from file reads",
+      "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1390",
+      "date": "2026-11-24",
+      "status": "merged",
+      "status_changed": "2026-11-24",
+      "landed": true
+    },
+    {
+      "id": "fprime-6395",
+      "project": "fprime",
+      "org": "nasa",
+      "area": "Space systems security",
+      "title": "Reported to NASA JPL F Prime that its CCSDS TM framer lets an out-of-range virtual channel ID silently overwrite the spacecraft ID in telemetry frames, and proposed a tested fix",
+      "url": "https://github.com/nasa/fprime/issues/6395",
+      "date": "2026-11-24",
+      "status": "accepted",
+      "status_changed": "2026-11-24",
+      "landed": true
+    },
+    {
+      "id": "fprime-6400",
+      "project": "fprime",
+      "org": "nasa",
+      "area": "Space systems security",
+      "title": "Fixed NASA JPL F Prime's CCSDS TM framer so an out-of-range virtual channel ID can no longer silently corrupt the spacecraft ID in downlinked telemetry frames",
+      "url": "https://github.com/nasa/fprime/pull/6400",
+      "date": "2026-11-24",
+      "status": "merged",
+      "status_changed": "2026-11-24",
+      "landed": true
+    },
+    {
       "id": "agent-control-standard-33",
       "project": "agent-control-standard",
       "org": "GenAI-Security-Project",
@@ -582,18 +766,6 @@
       "date": "2026-11-24",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "gosec-g402-curvepreferences",
-      "project": "gosec",
-      "org": "securego",
-      "area": "PQC / security tooling",
-      "title": "gosec G402: flag TLS CurvePreferences lists that disable Go's post-quantum key exchange (tests verified fail-before/pass-after on go1.27.4)",
-      "url": "https://github.com/securego/gosec/pull/1844",
-      "date": "2026-11-24",
-      "status": "merged",
-      "status_changed": "2026-11-30",
-      "landed": true
     },
     {
       "id": "icsnpp-opcua-call-service",
@@ -629,27 +801,86 @@
       "landed": false
     },
     {
-      "id": "zeek-6128",
-      "project": "zeek",
-      "org": "zeek",
-      "area": "OT security",
-      "title": "Fixed Zeek's DNP3 analyzer so device attributes (configuration ID, position, operator and owner names) reach scripts instead of silently corrupting the rest of the response",
-      "url": "https://github.com/zeek/zeek/pull/6128",
-      "date": "2026-11-24",
+      "id": "mcp-for-beginners-1255",
+      "project": "mcp-for-beginners",
+      "org": "microsoft",
+      "area": "AI security",
+      "title": "Corrected Microsoft's MCP for Beginners security lesson, which quoted a retired 2025-11-25 session rule as a requirement of MCP spec 2026-07-28",
+      "url": "https://github.com/microsoft/mcp-for-beginners/pull/1255",
+      "date": "2026-11-20",
       "status": "merged",
-      "status_changed": "2026-12-01",
+      "status_changed": "2026-11-20",
       "landed": true
     },
     {
-      "id": "awesome-claude-code-subagents-344",
-      "project": "awesome-claude-code-subagents",
-      "org": "VoltAgent",
-      "area": "Security compliance",
-      "title": "Corrected the CCPA business thresholds in VoltAgent's GDPR/CCPA compliance subagent against Cal. Civ. Code 1798.140(d)(1)",
-      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/pull/344",
-      "date": "2026-11-21",
+      "id": "mcp-scanner-308",
+      "project": "mcp-scanner",
+      "org": "cisco-ai-defense",
+      "area": "AI security",
+      "title": "Fixed Cisco mcp-scanner's credential-harvesting YARA rule so it detects RSA, OpenSSH, EC and DSA private key headers, with tests",
+      "url": "https://github.com/cisco-ai-defense/mcp-scanner/pull/308",
+      "date": "2026-11-19",
       "status": "merged",
-      "status_changed": "2026-12-13",
+      "status_changed": "2026-11-19",
+      "landed": true
+    },
+    {
+      "id": "github-mcp-server-3825",
+      "project": "github-mcp-server",
+      "org": "github",
+      "area": "AI governance",
+      "title": "Corrected the GitHub MCP Server governance guide's description of organization controls for fine-grained personal access tokens against GitHub's own PAT policy documentation",
+      "url": "https://github.com/github/github-mcp-server/pull/3825",
+      "date": "2026-11-19",
+      "status": "merged",
+      "merged": "2026-11-19",
+      "note": "Approved by GitHub maintainer @SamMorrowDrums and merged into main 2026-11-19. Copilot review had flagged that the original policy text implied token approval applies to ALL org-member-created tokens; correction landed against GitHub own PAT policy documentation. Marquee: github/github-mcp-server is GitHub official MCP server.",
+      "status_changed": "2026-11-19",
+      "landed": true
+    },
+    {
+      "id": "packages-285",
+      "project": "packages",
+      "org": "zeek",
+      "area": "OT security",
+      "title": "Listed the SLMP analyzer in the Zeek package index",
+      "url": "https://github.com/zeek/packages/pull/285",
+      "date": "2026-11-19",
+      "status": "merged",
+      "approved": "2026-11-19",
+      "note": "Merged into master by maintainer bbannier 2026-11-19. zeek-slmp now in the official Zeek package source.",
+      "merged": "2026-11-19",
+      "status_changed": "2026-11-19",
+      "landed": true
+    },
+    {
+      "id": "skillspector-1134",
+      "project": "SkillSpector",
+      "org": "NVIDIA",
+      "area": "AI security",
+      "title": "Fixed NVIDIA SkillSpector's MCP tool-poisoning rules to tag findings with the correct MITRE ATLAS technique (AML.T0110, not AML.T0080), with a regression test",
+      "url": "https://github.com/NVIDIA/SkillSpector/pull/1134",
+      "date": "2026-11-19",
+      "status": "merged",
+      "maintainer_engaged": "2026-11-19",
+      "approved": "2026-11-19",
+      "note": "Merged into main by maintainer rng1995. Tool-poisoning findings (TP1-TP4) now tagged MITRE ATLAS AML.T0110 across all 16 finding sites. NVIDIA repo, AI-security lane.",
+      "merged": "2026-11-19",
+      "status_changed": "2026-11-19",
+      "landed": true
+    },
+    {
+      "id": "cyclonedx-spec-1219",
+      "project": "specification",
+      "org": "CycloneDX",
+      "area": "Post-quantum cryptography",
+      "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
+      "url": "https://github.com/CycloneDX/specification/pull/1219",
+      "date": "2026-11-19",
+      "status": "merged",
+      "merged": "2026-11-19",
+      "note": "Merged into master by Steve Springett (CycloneDX lead); approved by Basil Hess + Springett. Adds Composite ML-DSA (RFC 10073, post-quantum) to the CycloneDX cryptography registry.",
+      "status_changed": "2026-11-19",
       "landed": true
     },
     {
@@ -746,6 +977,7 @@
       "note": "Maintainer ingelise (Inge) approved then MERGED into main 2026-11-19 (compilation + tests passing). India's RBI FREE-AI Seven Sutras now in IBM AI Atlas Nexus beside OECD/UN/Australian AI principles. Inge invited a follow-on issue linking the Sutras to OECD principles via sssom.tsv + the Recommendation class.",
       "merged": "2026-11-19",
       "followon_status": "Issue #336 opened 2026-11-20 at maintainer @ingelise's invitation: https://github.com/IBM/ai-atlas-nexus/issues/336 - SSSOM crosswalk + Recommendation-class question. Fact-gate CLEAR.",
+      "status_changed": "2026-11-19",
       "landed": true
     },
     {
@@ -758,6 +990,44 @@
       "date": "2026-11-19",
       "status": "proposed",
       "landed": false
+    },
+    {
+      "id": "wshobson-agents-821",
+      "project": "agents",
+      "org": "wshobson",
+      "area": "Security compliance",
+      "title": "Flagged PCI DSS requirement titles in the pci-compliance skill that are no longer current",
+      "url": "https://github.com/wshobson/agents/issues/821",
+      "date": "2026-11-18",
+      "status": "accepted",
+      "status_changed": "2026-11-18",
+      "landed": true
+    },
+    {
+      "id": "cybernetic-agent-governance-engine-763",
+      "project": "cybernetic-agent-governance-engine",
+      "org": "google",
+      "area": "AI governance",
+      "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
+      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
+      "date": "2026-11-18",
+      "status": "merged",
+      "merged": "2026-11-18",
+      "status_changed": "2026-11-18",
+      "landed": true
+    },
+    {
+      "id": "cybernetic-agent-governance-engine-777",
+      "project": "cybernetic-agent-governance-engine",
+      "org": "google",
+      "area": "AI governance",
+      "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
+      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
+      "date": "2026-11-18",
+      "status": "merged",
+      "merged": "2026-11-18",
+      "status_changed": "2026-11-18",
+      "landed": true
     },
     {
       "id": "openssl-33179",
@@ -780,18 +1050,7 @@
       "date": "2026-11-18",
       "status": "merged",
       "merged": "2026-11-18",
-      "landed": true
-    },
-    {
-      "id": "cybernetic-agent-governance-engine-812",
-      "project": "cybernetic-agent-governance-engine",
-      "org": "google",
-      "area": "AI agent security",
-      "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
-      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
-      "date": "2026-11-18",
-      "status": "merged",
-      "status_changed": "2026-11-27",
+      "status_changed": "2026-11-18",
       "landed": true
     },
     {
@@ -815,18 +1074,6 @@
       "date": "2026-11-18",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "w3c-vc-data-integrity-340",
-      "project": "vc-data-integrity",
-      "org": "w3c",
-      "area": "Post-quantum cryptography",
-      "title": "Added threat T6 (hardware key stores limited to classical cryptosuites, post-quantum migration) to the W3C VC Data Integrity threat model, at the editor's request (#340)",
-      "url": "https://github.com/w3c/vc-data-integrity/pull/382",
-      "date": "2026-11-18",
-      "status": "merged",
-      "status_changed": "2026-12-05",
-      "landed": true
     },
     {
       "id": "w3c-did-resolution-360",
@@ -864,17 +1111,67 @@
       "landed": false
     },
     {
-      "id": "google-adk-python-8237",
-      "project": "adk-python",
-      "org": "google",
-      "area": "AI agent security",
-      "title": "Stopped Google ADK's AutoTracingPlugin from writing secret_key, aws_secret_access_key and passwd argument values into OpenTelemetry spans, with a drift guard against the debug logger's redaction list",
-      "url": "https://github.com/google/adk-python/pull/8237",
+      "id": "oc-GHSA-h7ww-rm7j-xfmc",
+      "project": "oc",
+      "org": "only-cli",
+      "area": "AI security",
+      "title": "Reported CVE-2026-160638 (Low): the oc AI-agent web CLI sent a site's session cookie to its subdomains",
+      "url": "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc",
       "date": "2026-11-18",
+      "status": "accepted",
+      "status_changed": "2026-11-18",
+      "note": "Advisory published by the maintainer 2026-11-18, John credited as reporter. CVE published 2026-12-27 by VulnCheck, John credited as finder. No fixed release yet.",
+      "landed": true
+    },
+    {
+      "id": "obscura-1531",
+      "project": "obscura",
+      "org": "h4ckf0r0day",
+      "area": "Developer tooling",
+      "title": "Reported that Obscura's fetch command crashes with exit code 1 when its output is piped to a command that stops reading early, such as head or grep -q",
+      "url": "https://github.com/h4ckf0r0day/obscura/issues/1531",
+      "date": "2026-11-17",
+      "status": "accepted",
+      "area_was": "AI governance",
+      "title_raw": "fetch: writing to a closed pipe panics and exits 1 (| head, | grep -q)",
+      "status_changed": "2026-11-17",
+      "note": "closed as completed by maintainer SGavrl via fix PR #1607 (merged 2026-11-17)",
+      "landed": true
+    },
+    {
+      "id": "oc-137",
+      "project": "oc",
+      "org": "only-cli",
+      "area": "AI security",
+      "title": "Fixed site-verb lookup in the oc AI-agent web CLI so inherited object names get the proper usage message, with a test",
+      "url": "https://github.com/only-cli/oc/pull/137",
+      "date": "2026-11-17",
       "status": "merged",
-      "status_changed": "2026-11-30",
-      "note": "Merged into google/adk-python main via Google's Copybara import as commit e3dbdc1 (2026-11-24), authored by John B Joseph.",
-      "merge_commit": "https://github.com/google/adk-python/commit/e3dbdc1726bed0bfc3d2e3f335fc7c0dcdf6b9c5",
+      "status_changed": "2026-11-17",
+      "landed": true
+    },
+    {
+      "id": "wstg-1680",
+      "project": "wstg",
+      "org": "OWASP",
+      "area": "Post-quantum cryptography",
+      "title": "Corrected the OWASP Web Security Testing Guide's post-quantum certificate advice against the CA/Browser Forum Baseline Requirements",
+      "url": "https://github.com/OWASP/wstg/pull/1680",
+      "date": "2026-11-17",
+      "status": "merged",
+      "status_changed": "2026-11-17",
+      "landed": true
+    },
+    {
+      "id": "AI-Infra-Guard-768",
+      "project": "AI-Infra-Guard",
+      "org": "Tencent",
+      "area": "AI security",
+      "title": "Added MCP Inspector detection and its critical CVE-2025-49596 rule to Tencent's AI-Infra-Guard scanner",
+      "url": "https://github.com/Tencent/AI-Infra-Guard/pull/768",
+      "date": "2026-11-17",
+      "status": "merged",
+      "status_changed": "2026-11-17",
       "landed": true
     },
     {
@@ -900,18 +1197,6 @@
       "landed": false
     },
     {
-      "id": "www-project-ai-security-and-privacy-guide-285",
-      "project": "www-project-ai-security-and-privacy-guide",
-      "org": "OWASP",
-      "area": "AI governance and privacy",
-      "title": "Corrected the OWASP AI Exchange privacy page to the adopted EU AI Act (Regulation (EU) 2024/1689) and fixed EDPB and Article 29 Working Party attributions",
-      "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/285",
-      "date": "2026-11-17",
-      "status": "merged",
-      "status_changed": "2026-11-16",
-      "landed": true
-    },
-    {
       "id": "agent-governance-toolkit-4581",
       "project": "agent-governance-toolkit",
       "org": "microsoft",
@@ -923,15 +1208,16 @@
       "landed": false
     },
     {
-      "id": "AI-Infra-Guard-768",
-      "project": "AI-Infra-Guard",
-      "org": "Tencent",
+      "id": "fastmcp-526",
+      "project": "fastmcp",
+      "org": "punkpeye",
       "area": "AI security",
-      "title": "Added MCP Inspector detection and its critical CVE-2025-49596 rule to Tencent's AI-Infra-Guard scanner",
-      "url": "https://github.com/Tencent/AI-Infra-Guard/pull/768",
+      "title": "Capped the EdgeFastMCP request body at 4 MiB so an unauthenticated caller cannot make the MCP server buffer an unbounded body",
+      "url": "https://github.com/punkpeye/fastmcp/pull/526",
       "date": "2026-11-16",
       "status": "merged",
-      "status_changed": "2026-11-17",
+      "merged": "2026-11-17",
+      "status_changed": "2026-11-16",
       "landed": true
     },
     {
@@ -969,58 +1255,6 @@
       "landed": true
     },
     {
-      "id": "fprime-6400",
-      "project": "fprime",
-      "org": "nasa",
-      "area": "Space systems security",
-      "title": "Fixed NASA JPL F Prime's CCSDS TM framer so an out-of-range virtual channel ID can no longer silently corrupt the spacecraft ID in downlinked telemetry frames",
-      "url": "https://github.com/nasa/fprime/pull/6400",
-      "date": "2026-11-16",
-      "status": "merged",
-      "status_changed": "2026-11-24",
-      "landed": true
-    },
-    {
-      "id": "skillspector-1134",
-      "project": "SkillSpector",
-      "org": "NVIDIA",
-      "area": "AI security",
-      "title": "Fixed NVIDIA SkillSpector's MCP tool-poisoning rules to tag findings with the correct MITRE ATLAS technique (AML.T0110, not AML.T0080), with a regression test",
-      "url": "https://github.com/NVIDIA/SkillSpector/pull/1134",
-      "date": "2026-11-16",
-      "status": "merged",
-      "maintainer_engaged": "2026-11-19",
-      "approved": "2026-11-19",
-      "note": "Merged into main by maintainer rng1995. Tool-poisoning findings (TP1-TP4) now tagged MITRE ATLAS AML.T0110 across all 16 finding sites. NVIDIA repo, AI-security lane.",
-      "merged": "2026-11-19",
-      "landed": true
-    },
-    {
-      "id": "awesome-copilot-6451",
-      "project": "awesome-copilot",
-      "org": "github",
-      "area": "AI security",
-      "title": "Corrected GitHub awesome-copilot's OWASP agent compliance skill to the published OWASP Top 10 for Agentic Applications 2026",
-      "url": "https://github.com/github/awesome-copilot/pull/6451",
-      "date": "2026-11-16",
-      "status": "merged",
-      "status_changed": "2026-12-01",
-      "landed": true
-    },
-    {
-      "id": "cyclonedx-spec-1219",
-      "project": "specification",
-      "org": "CycloneDX",
-      "area": "Post-quantum cryptography",
-      "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
-      "url": "https://github.com/CycloneDX/specification/pull/1219",
-      "date": "2026-11-16",
-      "status": "merged",
-      "merged": "2026-11-19",
-      "note": "Merged into master by Steve Springett (CycloneDX lead); approved by Basil Hess + Springett. Adds Composite ML-DSA (RFC 10073, post-quantum) to the CycloneDX cryptography registry.",
-      "landed": true
-    },
-    {
       "id": "agent-control-standard-566",
       "project": "agent-control-standard",
       "org": "GenAI-Security-Project",
@@ -1032,15 +1266,27 @@
       "landed": false
     },
     {
-      "id": "cybernetic-agent-governance-engine-777",
-      "project": "cybernetic-agent-governance-engine",
-      "org": "google",
-      "area": "AI governance",
-      "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
-      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
+      "id": "www-project-ai-security-and-privacy-guide-285",
+      "project": "www-project-ai-security-and-privacy-guide",
+      "org": "OWASP",
+      "area": "AI governance and privacy",
+      "title": "Corrected the OWASP AI Exchange privacy page to the adopted EU AI Act (Regulation (EU) 2024/1689) and fixed EDPB and Article 29 Working Party attributions",
+      "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/285",
       "date": "2026-11-16",
       "status": "merged",
-      "merged": "2026-11-18",
+      "status_changed": "2026-11-16",
+      "landed": true
+    },
+    {
+      "id": "CheatSheetSeries-2963",
+      "project": "CheatSheetSeries",
+      "org": "OWASP",
+      "area": "Post-quantum",
+      "title": "TLS Cheat Sheet: post-quantum X25519MLKEM768 configs need OpenSSL 3.5+; reproduced the failure on OpenSSL 3.0 for NGINX, Apache and openssl.cnf",
+      "url": "https://github.com/OWASP/CheatSheetSeries/pull/2963",
+      "date": "2026-11-15",
+      "status": "merged",
+      "status_changed": "2026-11-15",
       "landed": true
     },
     {
@@ -1066,18 +1312,6 @@
       "landed": false
     },
     {
-      "id": "cybernetic-agent-governance-engine-763",
-      "project": "cybernetic-agent-governance-engine",
-      "org": "google",
-      "area": "AI governance",
-      "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
-      "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
-      "date": "2026-11-15",
-      "status": "merged",
-      "merged": "2026-11-18",
-      "landed": true
-    },
-    {
       "id": "common-cloud-controls-1316",
       "project": "common-cloud-controls",
       "org": "finos",
@@ -1087,54 +1321,6 @@
       "date": "2026-11-15",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "fprime-6395",
-      "project": "fprime",
-      "org": "nasa",
-      "area": "Space systems security",
-      "title": "Reported to NASA JPL F Prime that its CCSDS TM framer lets an out-of-range virtual channel ID silently overwrite the spacecraft ID in telemetry frames, and proposed a tested fix",
-      "url": "https://github.com/nasa/fprime/issues/6395",
-      "date": "2026-11-15",
-      "status": "accepted",
-      "status_changed": "2026-11-24",
-      "landed": true
-    },
-    {
-      "id": "liboqs-2706",
-      "project": "liboqs",
-      "org": "open-quantum-safe",
-      "area": "Post-quantum cryptography",
-      "title": "Restored NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
-      "url": "https://github.com/open-quantum-safe/liboqs/pull/2706",
-      "date": "2026-11-15",
-      "status": "merged",
-      "status_changed": "2026-12-22",
-      "landed": true
-    },
-    {
-      "id": "liboqs-2707",
-      "project": "liboqs",
-      "org": "open-quantum-safe",
-      "area": "Post-quantum cryptography",
-      "title": "Fixed liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
-      "url": "https://github.com/open-quantum-safe/liboqs/pull/2707",
-      "date": "2026-11-15",
-      "status": "merged",
-      "status_changed": "2026-12-22",
-      "landed": true
-    },
-    {
-      "id": "wstg-1680",
-      "project": "wstg",
-      "org": "OWASP",
-      "area": "Post-quantum cryptography",
-      "title": "Corrected the OWASP Web Security Testing Guide's post-quantum certificate advice against the CA/Browser Forum Baseline Requirements",
-      "url": "https://github.com/OWASP/wstg/pull/1680",
-      "date": "2026-11-14",
-      "status": "merged",
-      "status_changed": "2026-11-17",
-      "landed": true
     },
     {
       "id": "uncut-8",
@@ -1170,18 +1356,6 @@
       "date": "2026-11-13",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "mcp-for-beginners-1255",
-      "project": "mcp-for-beginners",
-      "org": "microsoft",
-      "area": "AI security",
-      "title": "Corrected Microsoft's MCP for Beginners security lesson, which quoted a retired 2025-11-25 session rule as a requirement of MCP spec 2026-07-28",
-      "url": "https://github.com/microsoft/mcp-for-beginners/pull/1255",
-      "date": "2026-11-13",
-      "status": "merged",
-      "status_changed": "2026-11-20",
-      "landed": true
     },
     {
       "id": "ai-engineering-from-scratch-794",
@@ -1229,18 +1403,6 @@
       "landed": true
     },
     {
-      "id": "trivy-11635",
-      "project": "trivy",
-      "org": "aquasecurity",
-      "area": "Post-quantum",
-      "title": "Added ML-KEM, SLH-DSA and HashSLH-DSA (FIPS 203/205) to Trivy's cryptographic asset catalog, as agreed with the maintainers",
-      "url": "https://github.com/aquasecurity/trivy/pull/11635",
-      "date": "2026-11-13",
-      "status": "merged",
-      "status_changed": "2026-12-09",
-      "landed": true
-    },
-    {
       "id": "oscal-content-358",
       "project": "oscal-content",
       "org": "usnistgov",
@@ -1263,30 +1425,6 @@
       "date": "2026-11-13",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "oc-137",
-      "project": "oc",
-      "org": "only-cli",
-      "area": "AI security",
-      "title": "Fixed site-verb lookup in the oc AI-agent web CLI so inherited object names get the proper usage message, with a test",
-      "url": "https://github.com/only-cli/oc/pull/137",
-      "date": "2026-11-13",
-      "status": "merged",
-      "status_changed": "2026-11-17",
-      "landed": true
-    },
-    {
-      "id": "CheatSheetSeries-2963",
-      "project": "CheatSheetSeries",
-      "org": "OWASP",
-      "area": "Post-quantum",
-      "title": "TLS Cheat Sheet: post-quantum X25519MLKEM768 configs need OpenSSL 3.5+; reproduced the failure on OpenSSL 3.0 for NGINX, Apache and openssl.cnf",
-      "url": "https://github.com/OWASP/CheatSheetSeries/pull/2963",
-      "date": "2026-11-13",
-      "status": "merged",
-      "status_changed": "2026-11-15",
-      "landed": true
     },
     {
       "id": "agent-governance-toolkit-4541-ans",
@@ -1325,30 +1463,6 @@
       "date": "2026-11-13",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "google_workspace_mcp-1390",
-      "project": "google_workspace_mcp",
-      "org": "taylorwilsdon",
-      "area": "AI security",
-      "title": "Closed a credential-file gap in the Google Workspace MCP server: Docker registry credentials (.docker/config.json) were never blocked from file reads",
-      "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1390",
-      "date": "2026-11-13",
-      "status": "merged",
-      "status_changed": "2026-11-24",
-      "landed": true
-    },
-    {
-      "id": "fastmcp-526",
-      "project": "fastmcp",
-      "org": "punkpeye",
-      "area": "AI security",
-      "title": "Capped the EdgeFastMCP request body at 4 MiB so an unauthenticated caller cannot make the MCP server buffer an unbounded body",
-      "url": "https://github.com/punkpeye/fastmcp/pull/526",
-      "date": "2026-11-13",
-      "status": "merged",
-      "merged": "2026-11-17",
-      "landed": true
     },
     {
       "id": "crosswalk-378",
@@ -1430,18 +1544,6 @@
       "landed": false
     },
     {
-      "id": "specification-1214",
-      "project": "specification",
-      "org": "CycloneDX",
-      "area": "Post-quantum",
-      "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
-      "url": "https://github.com/CycloneDX/specification/issues/1214",
-      "date": "2026-11-13",
-      "status": "accepted",
-      "status_changed": "2026-12-03",
-      "landed": true
-    },
-    {
       "id": "zeek-slmp",
       "project": "zeek-slmp",
       "org": "Johnbjoseph-cybersec",
@@ -1453,20 +1555,6 @@
       "approved": "2026-11-19",
       "note": "Maintainer bbannier (Benjamin Bannier) approved; awaiting merge.",
       "landed": false
-    },
-    {
-      "id": "packages-285",
-      "project": "packages",
-      "org": "zeek",
-      "area": "OT security",
-      "title": "Listed the SLMP analyzer in the Zeek package index",
-      "url": "https://github.com/zeek/packages/pull/285",
-      "date": "2026-11-13",
-      "status": "merged",
-      "approved": "2026-11-19",
-      "note": "Merged into master by maintainer bbannier 2026-11-19. zeek-slmp now in the official Zeek package source.",
-      "merged": "2026-11-19",
-      "landed": true
     },
     {
       "id": "Malcolm-1302",
@@ -1505,6 +1593,18 @@
       "landed": true
     },
     {
+      "id": "stack-diagram-8",
+      "project": "stack-diagram",
+      "org": "caru-ini",
+      "area": "Developer tooling",
+      "title": "Fixed a proof-of-work parity bug in stack-diagram's gallery (server clamped to 32 bits while its own Python client refuses over 26); added a regression test, full suite green",
+      "url": "https://github.com/caru-ini/stack-diagram/pull/8",
+      "date": "2026-11-12",
+      "status": "merged",
+      "status_changed": "2026-11-12",
+      "landed": true
+    },
+    {
       "id": "claude-code-templates-1521",
       "project": "claude-code-templates",
       "org": "davila7",
@@ -1525,31 +1625,6 @@
       "date": "2026-11-12",
       "status": "proposed",
       "landed": false
-    },
-    {
-      "id": "mcp-scanner-308",
-      "project": "mcp-scanner",
-      "org": "cisco-ai-defense",
-      "area": "AI security",
-      "title": "Fixed Cisco mcp-scanner's credential-harvesting YARA rule so it detects RSA, OpenSSH, EC and DSA private key headers, with tests",
-      "url": "https://github.com/cisco-ai-defense/mcp-scanner/pull/308",
-      "date": "2026-11-12",
-      "status": "merged",
-      "status_changed": "2026-11-19",
-      "landed": true
-    },
-    {
-      "id": "github-mcp-server-3825",
-      "project": "github-mcp-server",
-      "org": "github",
-      "area": "AI governance",
-      "title": "Corrected the GitHub MCP Server governance guide's description of organization controls for fine-grained personal access tokens against GitHub's own PAT policy documentation",
-      "url": "https://github.com/github/github-mcp-server/pull/3825",
-      "date": "2026-11-12",
-      "status": "merged",
-      "merged": "2026-11-19",
-      "note": "Approved by GitHub maintainer @SamMorrowDrums and merged into main 2026-11-19. Copilot review had flagged that the original policy text implied token approval applies to ALL org-member-created tokens; correction landed against GitHub own PAT policy documentation. Marquee: github/github-mcp-server is GitHub official MCP server.",
-      "landed": true
     },
     {
       "id": "promptfoo-12396",
@@ -1773,18 +1848,6 @@
       "landed": false
     },
     {
-      "id": "stack-diagram-8",
-      "project": "stack-diagram",
-      "org": "caru-ini",
-      "area": "Developer tooling",
-      "title": "Fixed a proof-of-work parity bug in stack-diagram's gallery (server clamped to 32 bits while its own Python client refuses over 26); added a regression test, full suite green",
-      "url": "https://github.com/caru-ini/stack-diagram/pull/8",
-      "date": "2026-11-11",
-      "status": "merged",
-      "status_changed": "2026-11-12",
-      "landed": true
-    },
-    {
       "id": "trivy-11528",
       "project": "trivy",
       "org": "aquasecurity",
@@ -1819,45 +1882,15 @@
       "landed": false
     },
     {
-      "id": "obscura-1530",
-      "project": "obscura",
-      "org": "h4ckf0r0day",
-      "area": "Developer tooling",
-      "title": "Reported that changing an element's opacity or colour in Obscura's renderer forces a full page relayout on the next size read, while a transform change does not",
-      "url": "https://github.com/h4ckf0r0day/obscura/issues/1530",
-      "date": "2026-11-11",
-      "status": "accepted",
-      "area_was": "AI governance",
-      "title_raw": "perf(render): opacity and color inline style writes force a full relayout on the next read, transform writes do not",
-      "status_changed": "2026-12-20",
-      "landed": true
-    },
-    {
-      "id": "obscura-1531",
-      "project": "obscura",
-      "org": "h4ckf0r0day",
-      "area": "Developer tooling",
-      "title": "Reported that Obscura's fetch command crashes with exit code 1 when its output is piped to a command that stops reading early, such as head or grep -q",
-      "url": "https://github.com/h4ckf0r0day/obscura/issues/1531",
-      "date": "2026-11-11",
-      "status": "accepted",
-      "area_was": "AI governance",
-      "title_raw": "fetch: writing to a closed pipe panics and exits 1 (| head, | grep -q)",
-      "status_changed": "2026-11-17",
-      "note": "closed as completed by maintainer SGavrl via fix PR #1607 (merged 2026-11-17)",
-      "landed": true
-    },
-    {
-      "id": "oc-GHSA-h7ww-rm7j-xfmc",
-      "project": "oc",
-      "org": "only-cli",
-      "area": "AI security",
-      "title": "Reported CVE-2026-160638 (Low): the oc AI-agent web CLI sent a site's session cookie to its subdomains",
-      "url": "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc",
-      "date": "2026-11-11",
-      "status": "accepted",
-      "status_changed": "2026-11-18",
-      "note": "Advisory published by the maintainer 2026-11-18, John credited as reporter. CVE published 2026-12-27 by VulnCheck, John credited as finder. No fixed release yet.",
+      "id": "qrp-mcp-15",
+      "project": "qrp-mcp",
+      "org": "quantumreadiness.eu (Apache-2.0)",
+      "area": "Post-quantum cryptography",
+      "title": "Made the scanner read a post-quantum key's parameter set (ML-KEM-768, ML-DSA-65) from its identifier, so CNSA 2.0 and national profile checks see key and certificate files",
+      "url": "https://github.com/StanimirTenev/qrp-mcp/pull/15",
+      "date": "2026-11-10",
+      "status": "merged",
+      "status_changed": "2026-11-10",
       "landed": true
     },
     {
@@ -1896,18 +1929,6 @@
       "landed": false
     },
     {
-      "id": "wshobson-agents-821",
-      "project": "agents",
-      "org": "wshobson",
-      "area": "Security compliance",
-      "title": "Flagged PCI DSS requirement titles in the pci-compliance skill that are no longer current",
-      "url": "https://github.com/wshobson/agents/issues/821",
-      "date": "2026-11-10",
-      "status": "accepted",
-      "status_changed": "2026-11-18",
-      "landed": true
-    },
-    {
       "id": "shorlist-2",
       "project": "ShorList",
       "org": "shorlist (CC BY 4.0 / Apache-2.0)",
@@ -1915,18 +1936,6 @@
       "title": "Added 11 rows to ShorList for generic PEM keys and certificates and for ML-KEM-768 and ML-DSA-65 key files as OpenSSL writes them, each with a primary source",
       "url": "https://github.com/shorlist/shorlist/pull/2",
       "date": "2026-11-10",
-      "status": "merged",
-      "status_changed": "2026-11-10",
-      "landed": true
-    },
-    {
-      "id": "qrp-mcp-15",
-      "project": "qrp-mcp",
-      "org": "quantumreadiness.eu (Apache-2.0)",
-      "area": "Post-quantum cryptography",
-      "title": "Made the scanner read a post-quantum key's parameter set (ML-KEM-768, ML-DSA-65) from its identifier, so CNSA 2.0 and national profile checks see key and certificate files",
-      "url": "https://github.com/StanimirTenev/qrp-mcp/pull/15",
-      "date": "2026-11-09",
       "status": "merged",
       "status_changed": "2026-11-10",
       "landed": true
@@ -1960,9 +1969,9 @@
       "area": "AI governance",
       "title": "Confirmed EU AI Act Annex IV against the Official Journal text of Regulation (EU) 2026/1744, closing an open item in the project's standards record",
       "url": "https://github.com/sbom-tool/sbom-tools/pull/450",
-      "date": "2026-11-04",
+      "date": "2026-11-06",
       "status": "merged",
-      "status_changed": "2026-11-09",
+      "status_changed": "2026-11-06",
       "landed": true
     },
     {
@@ -2219,35 +2228,35 @@
           {
             "title": "Fixed IBAN redaction in Google's CAGE agent-governance engine so bank account numbers written in print form no longer reach the audit ledger unredacted",
             "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/962",
-            "date": "2026-11-29",
-            "kind": "merged",
-            "project": "cybernetic-agent-governance-engine"
-          },
-          {
-            "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
-            "date": "2026-11-18",
+            "date": "2026-12-01",
             "kind": "merged",
             "project": "cybernetic-agent-governance-engine"
           },
           {
             "title": "Stopped Google ADK's AutoTracingPlugin from writing secret_key, aws_secret_access_key and passwd argument values into OpenTelemetry spans, with a drift guard against the debug logger's redaction list",
             "url": "https://github.com/google/adk-python/pull/8237",
-            "date": "2026-11-18",
+            "date": "2026-11-30",
             "kind": "merged",
             "project": "adk-python"
           },
           {
-            "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
-            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
-            "date": "2026-11-16",
+            "title": "Fixed Google CAGE's routing seal so an HMAC seal is rejected at its exact expiry second, matching the JWT branch",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/812",
+            "date": "2026-11-27",
             "kind": "merged",
             "project": "cybernetic-agent-governance-engine"
           },
           {
             "title": "Fixed card-number redaction in Google's CAGE agent-governance engine so JCB, Diners and Discover 644-649 numbers no longer reach the audit ledger unredacted",
             "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/763",
-            "date": "2026-11-15",
+            "date": "2026-11-18",
+            "kind": "merged",
+            "project": "cybernetic-agent-governance-engine"
+          },
+          {
+            "title": "Fixed an expiry boundary in Google's CAGE engine so a single-use authority token is refused at its expiry second, matching RFC 7519",
+            "url": "https://github.com/google/cybernetic-agent-governance-engine/pull/777",
+            "date": "2026-11-18",
             "kind": "merged",
             "project": "cybernetic-agent-governance-engine"
           }
@@ -2255,7 +2264,7 @@
         "merged": 5,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-29"
+        "date": "2026-12-01"
       },
       {
         "key": "cyclonedx",
@@ -2270,36 +2279,36 @@
           {
             "title": "[FEATURE]: Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
             "url": "https://github.com/CycloneDX/specification/issues/1263",
-            "date": "2026-12-01",
+            "date": "2026-12-04",
             "kind": "accepted",
             "project": "specification"
           },
           {
             "title": "Add HQC, FrodoKEM, FN-DSA, Classic McEliece and BIKE to the cryptography registry",
             "url": "https://github.com/CycloneDX/specification/pull/1264",
-            "date": "2026-12-01",
-            "kind": "merged",
-            "project": "specification"
-          },
-          {
-            "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
-            "url": "https://github.com/CycloneDX/specification/pull/1219",
-            "date": "2026-11-16",
+            "date": "2026-12-04",
             "kind": "merged",
             "project": "specification"
           },
           {
             "title": "Proposed adding composite ML-DSA (RFC 10073) to the CycloneDX cryptography registry used by CBOM tools",
             "url": "https://github.com/CycloneDX/specification/issues/1214",
-            "date": "2026-11-13",
+            "date": "2026-12-03",
             "kind": "accepted",
+            "project": "specification"
+          },
+          {
+            "title": "Added the Composite ML-DSA signature family (RFC 10073, all 18 registered combinations) to the CycloneDX cryptography registry so a CBOM can name composite post-quantum certificates instead of recording them as other",
+            "url": "https://github.com/CycloneDX/specification/pull/1219",
+            "date": "2026-11-19",
+            "kind": "merged",
             "project": "specification"
           }
         ],
         "merged": 2,
         "accepted": 2,
         "recognised": 0,
-        "date": "2026-12-01"
+        "date": "2026-12-04"
       },
       {
         "key": "owasp",
@@ -2311,18 +2320,25 @@
         ],
         "items": [
           {
+            "title": "Corrected the OWASP Web Security Testing Guide's post-quantum certificate advice against the CA/Browser Forum Baseline Requirements",
+            "url": "https://github.com/OWASP/wstg/pull/1680",
+            "date": "2026-11-17",
+            "kind": "merged",
+            "project": "wstg"
+          },
+          {
             "title": "Corrected the OWASP AI Exchange privacy page to the adopted EU AI Act (Regulation (EU) 2024/1689) and fixed EDPB and Article 29 Working Party attributions",
             "url": "https://github.com/OWASP/www-project-ai-security-and-privacy-guide/pull/285",
-            "date": "2026-11-17",
+            "date": "2026-11-16",
             "kind": "merged",
             "project": "www-project-ai-security-and-privacy-guide"
           },
           {
-            "title": "Corrected the OWASP Web Security Testing Guide's post-quantum certificate advice against the CA/Browser Forum Baseline Requirements",
-            "url": "https://github.com/OWASP/wstg/pull/1680",
-            "date": "2026-11-14",
+            "title": "TLS Cheat Sheet: post-quantum X25519MLKEM768 configs need OpenSSL 3.5+; reproduced the failure on OpenSSL 3.0 for NGINX, Apache and openssl.cnf",
+            "url": "https://github.com/OWASP/CheatSheetSeries/pull/2963",
+            "date": "2026-11-15",
             "kind": "merged",
-            "project": "wstg"
+            "project": "CheatSheetSeries"
           },
           {
             "title": "Add LLM10: personal data retained by a third-party LLM provider (new pytm threat + 3 tests; makes LLM.retainsUserData produce a finding)",
@@ -2330,13 +2346,6 @@
             "date": "2026-11-14",
             "kind": "merged",
             "project": "pytm"
-          },
-          {
-            "title": "TLS Cheat Sheet: post-quantum X25519MLKEM768 configs need OpenSSL 3.5+; reproduced the failure on OpenSSL 3.0 for NGINX, Apache and openssl.cnf",
-            "url": "https://github.com/OWASP/CheatSheetSeries/pull/2963",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "CheatSheetSeries"
           }
         ],
         "merged": 4,
@@ -2364,14 +2373,14 @@
           {
             "title": "FEAT: RomanizedHindiConverter - Devanagari Hindi to chat-style romanized Hindi",
             "url": "https://github.com/microsoft/PyRIT/issues/5174",
-            "date": "2026-12-13",
+            "date": "2026-12-19",
             "kind": "accepted",
             "project": "PyRIT"
           },
           {
             "title": "Corrected Microsoft's MCP for Beginners security lesson, which quoted a retired 2025-11-25 session rule as a requirement of MCP spec 2026-07-28",
             "url": "https://github.com/microsoft/mcp-for-beginners/pull/1255",
-            "date": "2026-11-13",
+            "date": "2026-11-20",
             "kind": "merged",
             "project": "mcp-for-beginners"
           }
@@ -2393,21 +2402,21 @@
           {
             "title": "Live verdict line: a check skipped because the AI is busy reads \"Skipped: AI busy",
             "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/151",
-            "date": "2026-12-08",
+            "date": "2026-12-22",
             "kind": "merged",
             "project": "PeakCut"
           },
           {
             "title": "Added an \"Open at localhost\" link to PeakCut's Twitch card, so a page opened by 127.0.0.1 can reach the Twitch player without moving everyone's sign-in (split from #60 at the owner's request)",
             "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/136",
-            "date": "2026-11-30",
+            "date": "2026-12-05",
             "kind": "merged",
             "project": "PeakCut"
           },
           {
             "title": "Made PeakCut's live AI checks wait for a free Ollama slot instead of timing out as \"couldn't reach Ollama\" with many live recordings, with ordinary videos never gated (split from #60 at the owner's request)",
             "url": "https://github.com/haziqahmedqasmi/PeakCut/pull/137",
-            "date": "2026-11-30",
+            "date": "2026-12-05",
             "kind": "merged",
             "project": "PeakCut"
           }
@@ -2415,7 +2424,7 @@
         "merged": 3,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-12-08"
+        "date": "2026-12-22"
       },
       {
         "key": "h4ckf0r0day",
@@ -2428,31 +2437,31 @@
         ],
         "items": [
           {
-            "title": "Corrected Obscura's documented SSRF deny-set against the engine's is_forbidden_ip, adding the CGNAT, IPv6 link-local and special-purpose ranges it actually blocks",
-            "url": "https://github.com/h4ckf0r0day/obscura/pull/1513",
-            "date": "2026-11-11",
-            "kind": "merged",
-            "project": "obscura"
-          },
-          {
             "title": "Reported that changing an element's opacity or colour in Obscura's renderer forces a full page relayout on the next size read, while a transform change does not",
             "url": "https://github.com/h4ckf0r0day/obscura/issues/1530",
-            "date": "2026-11-11",
+            "date": "2026-12-20",
             "kind": "accepted",
             "project": "obscura"
           },
           {
             "title": "Reported that Obscura's fetch command crashes with exit code 1 when its output is piped to a command that stops reading early, such as head or grep -q",
             "url": "https://github.com/h4ckf0r0day/obscura/issues/1531",
-            "date": "2026-11-11",
+            "date": "2026-11-17",
             "kind": "accepted",
+            "project": "obscura"
+          },
+          {
+            "title": "Corrected Obscura's documented SSRF deny-set against the engine's is_forbidden_ip, adding the CGNAT, IPv6 link-local and special-purpose ranges it actually blocks",
+            "url": "https://github.com/h4ckf0r0day/obscura/pull/1513",
+            "date": "2026-11-11",
+            "kind": "merged",
             "project": "obscura"
           }
         ],
         "merged": 1,
         "accepted": 2,
         "recognised": 0,
-        "date": "2026-11-11"
+        "date": "2026-12-20"
       },
       {
         "key": "mlflow",
@@ -2483,6 +2492,35 @@
         "accepted": 1,
         "recognised": 0,
         "date": "2026-12-25"
+      },
+      {
+        "key": "open-quantum-safe",
+        "name": "Open Quantum Safe",
+        "sub": "github.com/open-quantum-safe",
+        "logo": "assets/home/img/achievements/org-open-quantum-safe.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Restored NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
+            "url": "https://github.com/open-quantum-safe/liboqs/pull/2706",
+            "date": "2026-12-22",
+            "kind": "merged",
+            "project": "liboqs"
+          },
+          {
+            "title": "Fixed liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
+            "url": "https://github.com/open-quantum-safe/liboqs/pull/2707",
+            "date": "2026-12-22",
+            "kind": "merged",
+            "project": "liboqs"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-12-22"
       },
       {
         "key": "langfuse",
@@ -2526,7 +2564,7 @@
           {
             "title": "Added India's national AI principles (the seven sutras of MeitY's India AI Governance Guidelines) to IBM's AI Atlas Nexus knowledge graph, next to RBI FREE-AI, OECD, UN and Australia",
             "url": "https://github.com/IBM/ai-atlas-nexus/pull/356",
-            "date": "2026-12-13",
+            "date": "2026-12-14",
             "kind": "merged",
             "project": "ai-atlas-nexus"
           },
@@ -2541,96 +2579,7 @@
         "merged": 2,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-12-13"
-      },
-      {
-        "key": "opensetlabs",
-        "name": "Open Set Labs",
-        "sub": "github.com/opensetlabs",
-        "logo": "assets/home/img/achievements/org-opensetlabs.png",
-        "kinds": [
-          "merged",
-          "accepted"
-        ],
-        "items": [
-          {
-            "title": "Reported that the openset-llm installer fails at the model graft step on machines where numpy is installed per user",
-            "url": "https://github.com/opensetlabs/openset-llm/issues/77",
-            "date": "2026-11-27",
-            "kind": "accepted",
-            "project": "openset-llm"
-          },
-          {
-            "title": "Fixed the openset-llm installer so a machine with numpy installed per user no longer fails at the model graft step after the weights are downloaded",
-            "url": "https://github.com/opensetlabs/openset-llm/pull/78",
-            "date": "2026-11-27",
-            "kind": "merged",
-            "project": "openset-llm"
-          }
-        ],
-        "merged": 1,
-        "accepted": 1,
-        "recognised": 0,
-        "date": "2026-11-27"
-      },
-      {
-        "key": "zeek",
-        "name": "Zeek Network Monitoring Project",
-        "sub": "github.com/zeek",
-        "logo": "assets/home/img/achievements/org-zeek.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed Zeek's DNP3 analyzer so device attributes (configuration ID, position, operator and owner names) reach scripts instead of silently corrupting the rest of the response",
-            "url": "https://github.com/zeek/zeek/pull/6128",
-            "date": "2026-11-24",
-            "kind": "merged",
-            "project": "zeek"
-          },
-          {
-            "title": "Listed the SLMP analyzer in the Zeek package index",
-            "url": "https://github.com/zeek/packages/pull/285",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "packages"
-          }
-        ],
-        "merged": 2,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-24"
-      },
-      {
-        "key": "wshobson",
-        "name": "agents",
-        "sub": "by wshobson on GitHub",
-        "logo": "assets/home/img/achievements/org-wshobson.png",
-        "kinds": [
-          "merged",
-          "accepted"
-        ],
-        "items": [
-          {
-            "title": "Updated the pci-compliance skill in wshobson/agents to the PCI DSS v4.0.1 requirement titles and goal headings, at the maintainer's request",
-            "url": "https://github.com/wshobson/agents/pull/831",
-            "date": "2026-11-18",
-            "kind": "merged",
-            "project": "agents"
-          },
-          {
-            "title": "Flagged PCI DSS requirement titles in the pci-compliance skill that are no longer current",
-            "url": "https://github.com/wshobson/agents/issues/821",
-            "date": "2026-11-10",
-            "kind": "accepted",
-            "project": "agents"
-          }
-        ],
-        "merged": 1,
-        "accepted": 1,
-        "recognised": 0,
-        "date": "2026-11-18"
+        "date": "2026-12-14"
       },
       {
         "key": "w3c",
@@ -2644,7 +2593,7 @@
           {
             "title": "Added threat T6 (hardware key stores limited to classical cryptosuites, post-quantum migration) to the W3C VC Data Integrity threat model, at the editor's request (#340)",
             "url": "https://github.com/w3c/vc-data-integrity/pull/382",
-            "date": "2026-11-18",
+            "date": "2026-12-05",
             "kind": "merged",
             "project": "vc-data-integrity"
           },
@@ -2659,7 +2608,7 @@
         "merged": 2,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-18"
+        "date": "2026-12-05"
       },
       {
         "key": "github",
@@ -2673,14 +2622,14 @@
           {
             "title": "Corrected GitHub awesome-copilot's OWASP agent compliance skill to the published OWASP Top 10 for Agentic Applications 2026",
             "url": "https://github.com/github/awesome-copilot/pull/6451",
-            "date": "2026-11-16",
+            "date": "2026-12-01",
             "kind": "merged",
             "project": "awesome-copilot"
           },
           {
             "title": "Corrected the GitHub MCP Server governance guide's description of organization controls for fine-grained personal access tokens against GitHub's own PAT policy documentation",
             "url": "https://github.com/github/github-mcp-server/pull/3825",
-            "date": "2026-11-12",
+            "date": "2026-11-19",
             "kind": "merged",
             "project": "github-mcp-server"
           }
@@ -2688,7 +2637,66 @@
         "merged": 2,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-16"
+        "date": "2026-12-01"
+      },
+      {
+        "key": "zeek",
+        "name": "Zeek Network Monitoring Project",
+        "sub": "github.com/zeek",
+        "logo": "assets/home/img/achievements/org-zeek.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed Zeek's DNP3 analyzer so device attributes (configuration ID, position, operator and owner names) reach scripts instead of silently corrupting the rest of the response",
+            "url": "https://github.com/zeek/zeek/pull/6128",
+            "date": "2026-12-01",
+            "kind": "merged",
+            "project": "zeek"
+          },
+          {
+            "title": "Listed the SLMP analyzer in the Zeek package index",
+            "url": "https://github.com/zeek/packages/pull/285",
+            "date": "2026-11-19",
+            "kind": "merged",
+            "project": "packages"
+          }
+        ],
+        "merged": 2,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-12-01"
+      },
+      {
+        "key": "opensetlabs",
+        "name": "Open Set Labs",
+        "sub": "github.com/opensetlabs",
+        "logo": "assets/home/img/achievements/org-opensetlabs.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "Reported that the openset-llm installer fails at the model graft step on machines where numpy is installed per user",
+            "url": "https://github.com/opensetlabs/openset-llm/issues/77",
+            "date": "2026-11-28",
+            "kind": "accepted",
+            "project": "openset-llm"
+          },
+          {
+            "title": "Fixed the openset-llm installer so a machine with numpy installed per user no longer fails at the model graft step after the weights are downloaded",
+            "url": "https://github.com/opensetlabs/openset-llm/pull/78",
+            "date": "2026-11-27",
+            "kind": "merged",
+            "project": "openset-llm"
+          }
+        ],
+        "merged": 1,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-11-28"
       },
       {
         "key": "nasa",
@@ -2701,53 +2709,84 @@
         ],
         "items": [
           {
-            "title": "Fixed NASA JPL F Prime's CCSDS TM framer so an out-of-range virtual channel ID can no longer silently corrupt the spacecraft ID in downlinked telemetry frames",
-            "url": "https://github.com/nasa/fprime/pull/6400",
-            "date": "2026-11-16",
-            "kind": "merged",
+            "title": "Reported to NASA JPL F Prime that its CCSDS TM framer lets an out-of-range virtual channel ID silently overwrite the spacecraft ID in telemetry frames, and proposed a tested fix",
+            "url": "https://github.com/nasa/fprime/issues/6395",
+            "date": "2026-11-24",
+            "kind": "accepted",
             "project": "fprime"
           },
           {
-            "title": "Reported to NASA JPL F Prime that its CCSDS TM framer lets an out-of-range virtual channel ID silently overwrite the spacecraft ID in telemetry frames, and proposed a tested fix",
-            "url": "https://github.com/nasa/fprime/issues/6395",
-            "date": "2026-11-15",
-            "kind": "accepted",
+            "title": "Fixed NASA JPL F Prime's CCSDS TM framer so an out-of-range virtual channel ID can no longer silently corrupt the spacecraft ID in downlinked telemetry frames",
+            "url": "https://github.com/nasa/fprime/pull/6400",
+            "date": "2026-11-24",
+            "kind": "merged",
             "project": "fprime"
           }
         ],
         "merged": 1,
         "accepted": 1,
         "recognised": 0,
-        "date": "2026-11-16"
+        "date": "2026-11-24"
       },
       {
-        "key": "open-quantum-safe",
-        "name": "Open Quantum Safe",
-        "sub": "github.com/open-quantum-safe",
-        "logo": "assets/home/img/achievements/org-open-quantum-safe.png",
+        "key": "wshobson",
+        "name": "agents",
+        "sub": "by wshobson on GitHub",
+        "logo": "assets/home/img/achievements/org-wshobson.png",
         "kinds": [
-          "merged"
+          "merged",
+          "accepted"
         ],
         "items": [
           {
-            "title": "Restored NIST ACVP test coverage for 24 SLH-DSA (FIPS 205) pre-hash parameter sets in liboqs that had been running zero vectors while reporting green",
-            "url": "https://github.com/open-quantum-safe/liboqs/pull/2706",
-            "date": "2026-11-15",
-            "kind": "merged",
-            "project": "liboqs"
+            "title": "Flagged PCI DSS requirement titles in the pci-compliance skill that are no longer current",
+            "url": "https://github.com/wshobson/agents/issues/821",
+            "date": "2026-11-18",
+            "kind": "accepted",
+            "project": "agents"
           },
           {
-            "title": "Fixed liboqs's ACVP harness so external-interface SLH-DSA (FIPS 205) signature-verification vectors actually verify in builds without ML-DSA, instead of exiting 0 untested",
-            "url": "https://github.com/open-quantum-safe/liboqs/pull/2707",
-            "date": "2026-11-15",
+            "title": "Updated the pci-compliance skill in wshobson/agents to the PCI DSS v4.0.1 requirement titles and goal headings, at the maintainer's request",
+            "url": "https://github.com/wshobson/agents/pull/831",
+            "date": "2026-11-18",
             "kind": "merged",
-            "project": "liboqs"
+            "project": "agents"
           }
         ],
-        "merged": 2,
-        "accepted": 0,
+        "merged": 1,
+        "accepted": 1,
         "recognised": 0,
-        "date": "2026-11-15"
+        "date": "2026-11-18"
+      },
+      {
+        "key": "only-cli",
+        "name": "oc",
+        "sub": "by only-cli on GitHub",
+        "logo": "assets/home/img/achievements/org-only-cli.png",
+        "kinds": [
+          "merged",
+          "accepted"
+        ],
+        "items": [
+          {
+            "title": "Reported CVE-2026-160638 (Low): the oc AI-agent web CLI sent a site's session cookie to its subdomains",
+            "url": "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc",
+            "date": "2026-11-18",
+            "kind": "accepted",
+            "project": "oc"
+          },
+          {
+            "title": "Fixed site-verb lookup in the oc AI-agent web CLI so inherited object names get the proper usage message, with a test",
+            "url": "https://github.com/only-cli/oc/pull/137",
+            "date": "2026-11-17",
+            "kind": "merged",
+            "project": "oc"
+          }
+        ],
+        "merged": 1,
+        "accepted": 1,
+        "recognised": 0,
+        "date": "2026-11-18"
       },
       {
         "key": "balanov",
@@ -2777,36 +2816,6 @@
         "accepted": 0,
         "recognised": 0,
         "date": "2026-11-14"
-      },
-      {
-        "key": "only-cli",
-        "name": "oc",
-        "sub": "by only-cli on GitHub",
-        "logo": "assets/home/img/achievements/org-only-cli.png",
-        "kinds": [
-          "merged",
-          "accepted"
-        ],
-        "items": [
-          {
-            "title": "Fixed site-verb lookup in the oc AI-agent web CLI so inherited object names get the proper usage message, with a test",
-            "url": "https://github.com/only-cli/oc/pull/137",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "oc"
-          },
-          {
-            "title": "Reported CVE-2026-160638 (Low): the oc AI-agent web CLI sent a site's session cookie to its subdomains",
-            "url": "https://github.com/only-cli/oc/security/advisories/GHSA-h7ww-rm7j-xfmc",
-            "date": "2026-11-11",
-            "kind": "accepted",
-            "project": "oc"
-          }
-        ],
-        "merged": 1,
-        "accepted": 1,
-        "recognised": 0,
-        "date": "2026-11-13"
       },
       {
         "key": "cdxgen",
@@ -2849,7 +2858,7 @@
           {
             "title": "[BUG] PIIDetector streams custom detectionTypes (e.g. 'aadhaar') unredacted; redact/block only act after the stream ends",
             "url": "https://github.com/mastra-ai/mastra/issues/33650",
-            "date": "2026-12-16",
+            "date": "2026-12-20",
             "kind": "accepted",
             "project": "mastra"
           }
@@ -2857,29 +2866,7 @@
         "merged": 0,
         "accepted": 1,
         "recognised": 0,
-        "date": "2026-12-16"
-      },
-      {
-        "key": "ntop",
-        "name": "ntop",
-        "sub": "github.com/ntop",
-        "logo": "assets/home/img/achievements/org-ntop.png",
-        "kinds": [
-          "accepted"
-        ],
-        "items": [
-          {
-            "title": "Unexpected (Rogue) OT Server never fires for IEC 60870-5-104 or DNP3, which ntopng already detects",
-            "url": "https://github.com/ntop/ntopng/issues/11442",
-            "date": "2026-12-16",
-            "kind": "accepted",
-            "project": "ntopng"
-          }
-        ],
-        "merged": 0,
-        "accepted": 1,
-        "recognised": 0,
-        "date": "2026-12-16"
+        "date": "2026-12-20"
       },
       {
         "key": "pqca",
@@ -2893,7 +2880,7 @@
           {
             "title": "Fixed broken source links in the PQCA PQC readiness tracker",
             "url": "https://github.com/PQCA/wg-readiness-tracking/pull/81",
-            "date": "2026-12-16",
+            "date": "2026-12-18",
             "kind": "merged",
             "project": "wg-readiness-tracking"
           }
@@ -2901,95 +2888,29 @@
         "merged": 1,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-12-16"
+        "date": "2026-12-18"
       },
       {
-        "key": "mjmirza",
-        "name": "app-store-compliance",
-        "sub": "by mjmirza on GitHub",
-        "logo": "assets/home/img/achievements/org-mjmirza.jpg",
+        "key": "ntop",
+        "name": "ntop",
+        "sub": "github.com/ntop",
+        "logo": "assets/home/img/achievements/org-ntop.png",
         "kinds": [
-          "merged"
+          "accepted"
         ],
         "items": [
           {
-            "title": "Fixed the App Store Compliance guard (7k stars) so a Google Play target API below the floor, set with targetSdkVersion(35), is no longer passed as clear",
-            "url": "https://github.com/mjmirza/app-store-compliance/pull/2435",
-            "date": "2026-11-29",
-            "kind": "merged",
-            "project": "app-store-compliance"
+            "title": "Unexpected (Rogue) OT Server never fires for IEC 60870-5-104 or DNP3, which ntopng already detects",
+            "url": "https://github.com/ntop/ntopng/issues/11442",
+            "date": "2026-12-17",
+            "kind": "accepted",
+            "project": "ntopng"
           }
         ],
-        "merged": 1,
-        "accepted": 0,
+        "merged": 0,
+        "accepted": 1,
         "recognised": 0,
-        "date": "2026-11-29"
-      },
-      {
-        "key": "google-labs-code",
-        "name": "Google Labs Code",
-        "sub": "github.com/google-labs-code",
-        "logo": "assets/home/img/achievements/org-google-labs-code.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed the React and React Native validators in Google Labs' Stitch agent skills so colors and web tags inside StyleSheet.create, map callbacks and wrapped components are checked again",
-            "url": "https://github.com/google-labs-code/stitch-skills/pull/115",
-            "date": "2026-11-27",
-            "kind": "merged",
-            "project": "stitch-skills"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-27"
-      },
-      {
-        "key": "rmvdesi",
-        "name": "obsidian-prism",
-        "sub": "by RMvdesi on GitHub",
-        "logo": "assets/home/img/achievements/org-rmvdesi.jpg",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed Obsidian Prism (2.2k stars, Trendshift number 1 on 2026-11-27) so a Thought Translator style preset is saved when it is clicked instead of being lost when the settings sheet closes (issue #105)",
-            "url": "https://github.com/RMvdesi/obsidian-prism/pull/119",
-            "date": "2026-11-27",
-            "kind": "merged",
-            "project": "obsidian-prism"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-27"
-      },
-      {
-        "key": "securego",
-        "name": "Secure Go",
-        "sub": "github.com/securego",
-        "logo": "assets/home/img/achievements/org-securego.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "gosec G402: flag TLS CurvePreferences lists that disable Go's post-quantum key exchange (tests verified fail-before/pass-after on go1.27.4)",
-            "url": "https://github.com/securego/gosec/pull/1844",
-            "date": "2026-11-24",
-            "kind": "merged",
-            "project": "gosec"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-24"
+        "date": "2026-12-17"
       },
       {
         "key": "voltagent",
@@ -3003,7 +2924,7 @@
           {
             "title": "Corrected the CCPA business thresholds in VoltAgent's GDPR/CCPA compliance subagent against Cal. Civ. Code 1798.140(d)(1)",
             "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/pull/344",
-            "date": "2026-11-21",
+            "date": "2026-12-13",
             "kind": "merged",
             "project": "awesome-claude-code-subagents"
           }
@@ -3011,7 +2932,183 @@
         "merged": 1,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-21"
+        "date": "2026-12-13"
+      },
+      {
+        "key": "aquasecurity",
+        "name": "Aqua Security",
+        "sub": "github.com/aquasecurity",
+        "logo": "assets/home/img/achievements/org-aquasecurity.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Added ML-KEM, SLH-DSA and HashSLH-DSA (FIPS 203/205) to Trivy's cryptographic asset catalog, as agreed with the maintainers",
+            "url": "https://github.com/aquasecurity/trivy/pull/11635",
+            "date": "2026-12-09",
+            "kind": "merged",
+            "project": "trivy"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-12-09"
+      },
+      {
+        "key": "securego",
+        "name": "Secure Go",
+        "sub": "github.com/securego",
+        "logo": "assets/home/img/achievements/org-securego.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "gosec G402: flag TLS CurvePreferences lists that disable Go's post-quantum key exchange (tests verified fail-before/pass-after on go1.27.4)",
+            "url": "https://github.com/securego/gosec/pull/1844",
+            "date": "2026-11-30",
+            "kind": "merged",
+            "project": "gosec"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-30"
+      },
+      {
+        "key": "mjmirza",
+        "name": "app-store-compliance",
+        "sub": "by mjmirza on GitHub",
+        "logo": "assets/home/img/achievements/org-mjmirza.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed the App Store Compliance guard (7k stars) so a Google Play target API below the floor, set with targetSdkVersion(35), is no longer passed as clear",
+            "url": "https://github.com/mjmirza/app-store-compliance/pull/2435",
+            "date": "2026-11-30",
+            "kind": "merged",
+            "project": "app-store-compliance"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-30"
+      },
+      {
+        "key": "google-labs-code",
+        "name": "Google Labs Code",
+        "sub": "github.com/google-labs-code",
+        "logo": "assets/home/img/achievements/org-google-labs-code.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed the React and React Native validators in Google Labs' Stitch agent skills so colors and web tags inside StyleSheet.create, map callbacks and wrapped components are checked again",
+            "url": "https://github.com/google-labs-code/stitch-skills/pull/115",
+            "date": "2026-11-28",
+            "kind": "merged",
+            "project": "stitch-skills"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-28"
+      },
+      {
+        "key": "rmvdesi",
+        "name": "obsidian-prism",
+        "sub": "by RMvdesi on GitHub",
+        "logo": "assets/home/img/achievements/org-rmvdesi.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed Obsidian Prism (2.2k stars, Trendshift number 1 on 2026-11-27) so a Thought Translator style preset is saved when it is clicked instead of being lost when the settings sheet closes (issue #105)",
+            "url": "https://github.com/RMvdesi/obsidian-prism/pull/119",
+            "date": "2026-11-28",
+            "kind": "merged",
+            "project": "obsidian-prism"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-28"
+      },
+      {
+        "key": "taylorwilsdon",
+        "name": "google_workspace_mcp",
+        "sub": "by taylorwilsdon on GitHub",
+        "logo": "assets/home/img/achievements/org-taylorwilsdon.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Closed a credential-file gap in the Google Workspace MCP server: Docker registry credentials (.docker/config.json) were never blocked from file reads",
+            "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1390",
+            "date": "2026-11-24",
+            "kind": "merged",
+            "project": "google_workspace_mcp"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-24"
+      },
+      {
+        "key": "cisco-ai-defense",
+        "name": "Cisco AI Defense",
+        "sub": "github.com/cisco-ai-defense",
+        "logo": "assets/home/img/achievements/org-cisco-ai-defense.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed Cisco mcp-scanner's credential-harvesting YARA rule so it detects RSA, OpenSSH, EC and DSA private key headers, with tests",
+            "url": "https://github.com/cisco-ai-defense/mcp-scanner/pull/308",
+            "date": "2026-11-19",
+            "kind": "merged",
+            "project": "mcp-scanner"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-19"
+      },
+      {
+        "key": "nvidia",
+        "name": "NVIDIA Corporation",
+        "sub": "github.com/NVIDIA",
+        "logo": "assets/home/img/achievements/org-nvidia.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Fixed NVIDIA SkillSpector's MCP tool-poisoning rules to tag findings with the correct MITRE ATLAS technique (AML.T0110, not AML.T0080), with a regression test",
+            "url": "https://github.com/NVIDIA/SkillSpector/pull/1134",
+            "date": "2026-11-19",
+            "kind": "merged",
+            "project": "SkillSpector"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-19"
       },
       {
         "key": "tencent",
@@ -3025,9 +3122,31 @@
           {
             "title": "Added MCP Inspector detection and its critical CVE-2025-49596 rule to Tencent's AI-Infra-Guard scanner",
             "url": "https://github.com/Tencent/AI-Infra-Guard/pull/768",
-            "date": "2026-11-16",
+            "date": "2026-11-17",
             "kind": "merged",
             "project": "AI-Infra-Guard"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-17"
+      },
+      {
+        "key": "punkpeye",
+        "name": "fastmcp",
+        "sub": "by punkpeye on GitHub",
+        "logo": "assets/home/img/achievements/org-punkpeye.png",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Capped the EdgeFastMCP request body at 4 MiB so an unauthenticated caller cannot make the MCP server buffer an unbounded body",
+            "url": "https://github.com/punkpeye/fastmcp/pull/526",
+            "date": "2026-11-16",
+            "kind": "merged",
+            "project": "fastmcp"
           }
         ],
         "merged": 1,
@@ -3058,28 +3177,6 @@
         "date": "2026-11-16"
       },
       {
-        "key": "nvidia",
-        "name": "NVIDIA Corporation",
-        "sub": "github.com/NVIDIA",
-        "logo": "assets/home/img/achievements/org-nvidia.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed NVIDIA SkillSpector's MCP tool-poisoning rules to tag findings with the correct MITRE ATLAS technique (AML.T0110, not AML.T0080), with a regression test",
-            "url": "https://github.com/NVIDIA/SkillSpector/pull/1134",
-            "date": "2026-11-16",
-            "kind": "merged",
-            "project": "SkillSpector"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-16"
-      },
-      {
         "key": "ukgovernmentbeis",
         "name": "UK AI Security Institute",
         "sub": "github.com/UKGovernmentBEIS",
@@ -3102,94 +3199,6 @@
         "date": "2026-11-13"
       },
       {
-        "key": "aquasecurity",
-        "name": "Aqua Security",
-        "sub": "github.com/aquasecurity",
-        "logo": "assets/home/img/achievements/org-aquasecurity.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Added ML-KEM, SLH-DSA and HashSLH-DSA (FIPS 203/205) to Trivy's cryptographic asset catalog, as agreed with the maintainers",
-            "url": "https://github.com/aquasecurity/trivy/pull/11635",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "trivy"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-13"
-      },
-      {
-        "key": "taylorwilsdon",
-        "name": "google_workspace_mcp",
-        "sub": "by taylorwilsdon on GitHub",
-        "logo": "assets/home/img/achievements/org-taylorwilsdon.jpg",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Closed a credential-file gap in the Google Workspace MCP server: Docker registry credentials (.docker/config.json) were never blocked from file reads",
-            "url": "https://github.com/taylorwilsdon/google_workspace_mcp/pull/1390",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "google_workspace_mcp"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-13"
-      },
-      {
-        "key": "punkpeye",
-        "name": "fastmcp",
-        "sub": "by punkpeye on GitHub",
-        "logo": "assets/home/img/achievements/org-punkpeye.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Capped the EdgeFastMCP request body at 4 MiB so an unauthenticated caller cannot make the MCP server buffer an unbounded body",
-            "url": "https://github.com/punkpeye/fastmcp/pull/526",
-            "date": "2026-11-13",
-            "kind": "merged",
-            "project": "fastmcp"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-13"
-      },
-      {
-        "key": "cisco-ai-defense",
-        "name": "Cisco AI Defense",
-        "sub": "github.com/cisco-ai-defense",
-        "logo": "assets/home/img/achievements/org-cisco-ai-defense.png",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Fixed Cisco mcp-scanner's credential-harvesting YARA rule so it detects RSA, OpenSSH, EC and DSA private key headers, with tests",
-            "url": "https://github.com/cisco-ai-defense/mcp-scanner/pull/308",
-            "date": "2026-11-12",
-            "kind": "merged",
-            "project": "mcp-scanner"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-12"
-      },
-      {
         "key": "caru-ini",
         "name": "stack-diagram",
         "sub": "by caru-ini on GitHub",
@@ -3201,7 +3210,7 @@
           {
             "title": "Fixed a proof-of-work parity bug in stack-diagram's gallery (server clamped to 32 bits while its own Python client refuses over 26); added a regression test, full suite green",
             "url": "https://github.com/caru-ini/stack-diagram/pull/8",
-            "date": "2026-11-11",
+            "date": "2026-11-12",
             "kind": "merged",
             "project": "stack-diagram"
           }
@@ -3209,7 +3218,29 @@
         "merged": 1,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-11"
+        "date": "2026-11-12"
+      },
+      {
+        "key": "stanimirtenev",
+        "name": "qrp-mcp",
+        "sub": "by StanimirTenev on GitHub",
+        "logo": "assets/home/img/achievements/org-stanimirtenev.jpg",
+        "kinds": [
+          "merged"
+        ],
+        "items": [
+          {
+            "title": "Made the scanner read a post-quantum key's parameter set (ML-KEM-768, ML-DSA-65) from its identifier, so CNSA 2.0 and national profile checks see key and certificate files",
+            "url": "https://github.com/StanimirTenev/qrp-mcp/pull/15",
+            "date": "2026-11-10",
+            "kind": "merged",
+            "project": "qrp-mcp"
+          }
+        ],
+        "merged": 1,
+        "accepted": 0,
+        "recognised": 0,
+        "date": "2026-11-10"
       },
       {
         "key": "sushegaad",
@@ -3278,28 +3309,6 @@
         "date": "2026-11-10"
       },
       {
-        "key": "stanimirtenev",
-        "name": "qrp-mcp",
-        "sub": "by StanimirTenev on GitHub",
-        "logo": "assets/home/img/achievements/org-stanimirtenev.jpg",
-        "kinds": [
-          "merged"
-        ],
-        "items": [
-          {
-            "title": "Made the scanner read a post-quantum key's parameter set (ML-KEM-768, ML-DSA-65) from its identifier, so CNSA 2.0 and national profile checks see key and certificate files",
-            "url": "https://github.com/StanimirTenev/qrp-mcp/pull/15",
-            "date": "2026-11-09",
-            "kind": "merged",
-            "project": "qrp-mcp"
-          }
-        ],
-        "merged": 1,
-        "accepted": 0,
-        "recognised": 0,
-        "date": "2026-11-09"
-      },
-      {
         "key": "sbom-tool",
         "name": "SBOM-Tools",
         "sub": "github.com/sbom-tool",
@@ -3311,7 +3320,7 @@
           {
             "title": "Confirmed EU AI Act Annex IV against the Official Journal text of Regulation (EU) 2026/1744, closing an open item in the project's standards record",
             "url": "https://github.com/sbom-tool/sbom-tools/pull/450",
-            "date": "2026-11-04",
+            "date": "2026-11-06",
             "kind": "merged",
             "project": "sbom-tools"
           }
@@ -3319,7 +3328,7 @@
         "merged": 1,
         "accepted": 0,
         "recognised": 0,
-        "date": "2026-11-04"
+        "date": "2026-11-06"
       }
     ]
   },
