@@ -1,6 +1,6 @@
 # John B Joseph
 
-> John Bommeraveni Joseph (John B Joseph) is the author of I Knew Nothing About Quantum (2026) and Co-founder and Chief Product and Technology Officer of Purplecop Security, working across cybersecurity, GRC, AI security and post-quantum cryptography. He built the GRC Practice Lab: 13,000+ active users across 34 countries, acquired by Purplecop Security in August 2026. He publishes the GRC Made Simple Daily newsletter and leads the Dubai chapter of the GRC Engineering Club.
+> John Bommeraveni Joseph (John B Joseph) is the author of I Knew Nothing About Quantum (2026) and Founder and CEO of GRC Made Simple, working across cybersecurity, GRC, AI security and post-quantum cryptography. He built the GRC Practice Lab: 13,000+ active users across 34 countries, acquired by Purplecop Security in August 2026. He publishes the GRC Made Simple Daily newsletter and leads the Dubai chapter of the GRC Engineering Club.
 
 This file lists the pages on this site and the public records behind it.
 
@@ -17,7 +17,7 @@ This file lists the pages on this site and the public records behind it.
 ## Profiles and channels
 
 - [LinkedIn](https://www.linkedin.com/in/john-bj/)
-- [Purplecop Security team page](https://purplecop.com/team/)
+- [GRC Made Simple](https://www.grcmadesimple.io/): the company John founded and runs
 - [GitHub](https://github.com/Johnbjoseph-cybersec)
 - [GRC Made Simple Daily newsletter](https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/)
 - [rewindagents](https://rewindagents.com/): open-source undo for AI coding agents
