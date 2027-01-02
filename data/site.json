@@ -2000,8 +2000,15 @@
   "newsletter": {
     "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/",
     "name": "GRC Made Simple Daily",
-    "published": 64,
+    "published": 65,
     "latest": [
+      {
+        "edition": 78,
+        "date": "2027-01-02",
+        "title": "Backups that say \"successful\": the clock, the lock and the proof an auditor will ask for",
+        "subtitle": "Time the restore to business back, check who can undo \"immutable\", and build the evidence pack",
+        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
+      },
       {
         "edition": 77,
         "date": "2027-01-01",
@@ -2035,13 +2042,6 @@
         "date": "2026-12-28",
         "title": "Can't reboot the industrial system? That changes how you patch, not whether",
         "subtitle": "Urgency and difficulty are separate scores, the maintenance window is a plan, and an end-of-life product still needs someone to sign",
-        "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
-      },
-      {
-        "edition": 72,
-        "date": "2026-12-27",
-        "title": "The High Court said publishing AI guidance isn't enough. Write the policy that is",
-        "subtitle": "The enforcement levers behind an AI policy, the data rule that fits in one line, and why human review means the person who signs",
         "url": "https://www.linkedin.com/newsletters/grc-made-simple-7493284804747251713/"
       }
     ]
